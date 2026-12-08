@@ -124,6 +124,7 @@ export const walkingPadKneePain: ArticleExport = {
         <p>Do not aim for a rigid photographic pose all afternoon. Workstation guidance supports changing position, and the point of an adjustable desk is to make different positions available. If comfortable keyboard placement and comfortable walking cannot coexist in your space, separate those tasks. Walking without typing is still a useful option.</p>
 
         <h2>Choose a pace that allows your own stride</h2>
+        <p>If you are still choosing equipment, <Link to="/guides/walking-pad-vs-under-desk-bike" className={linkClass}>compare the space a walking pad and a seated pedal bike actually need</Link> before changing your desk.</p>
         <p>There is no single knee-friendly walking-pad speed. The useful speed is one at which you can stay centered, place your feet naturally, and stop safely. Begin slowly enough to learn the controls, then assess whether the pace feels smooth. Very slow walking can also feel artificial; simply choosing the smallest number on the display is not a complete solution.</p>
         <h3>Measure the walking surface, not the frame</h3>
         <p>The advertised machine width can include rails and casing. Mark out the usable belt length and width beneath your desk while the machine is off. Does the keyboard position pull you toward the front edge? At a supervised demonstration or permitted trial, check your natural stride without typing first. If you must keep watching the edge, do not speed up to compensate.</p>

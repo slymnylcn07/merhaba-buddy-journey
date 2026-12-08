@@ -88,6 +88,7 @@ const massagerStoryVisuals = [
 ];
 
 const productFaqs = [
+  { question: "How do I clean the heated knee wrap?", answer: "Switch it off and disconnect the charging cable. Check the care instructions supplied with this exact model before using any liquid or detaching a part. If you no longer have the instructions, contact FlexiKnee support for a copy before cleaning. Do not assume the complete device is washable." },
   { question: "Is FlexiKnee wireless?", answer: "Yes. It is rechargeable and designed for simple, cord-free daily routines, use it on the couch, at your desk, or anywhere at home." },
   { question: "How long should I use it per session?", answer: "A 15-minute session is the sweet spot for most people, 1-3 times daily. Consistency over weeks matters more than long single sessions." },
   { question: "What warranty is included?", answer: `The main FlexiKnee device includes a ${LIMITED_WARRANTY_YEARS}-year limited warranty covering eligible manufacturing faults. Accidental damage, misuse and normal wear are not covered.` },

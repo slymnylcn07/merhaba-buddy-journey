@@ -1,3 +1,4 @@
+import { WinterWorksheet } from "@/components/WinterWorksheet";
 import { useState, type ReactNode } from "react";
 import { Link } from "react-router-dom";
 import type { ArticleExport } from "./types";
@@ -261,7 +262,7 @@ export const kneePainLocationsVisualGuide: ArticleExport = {
       "Use this visual knee pain location chart to compare front, inner, outer, back, kneecap and joint-line pain, plus warning signs and next steps.",
     heroImage,
     publishedDate: "February 25, 2026",
-    lastUpdated: "July 29, 2026",
+    lastUpdated: "December 8, 2026",
     nextSlug: "runners-knee-pain-location",
     nextTitle: "Runner's Knee Pain Location: Causes & Patterns",
     seoTags:
@@ -309,6 +310,8 @@ export const kneePainLocationsVisualGuide: ArticleExport = {
         </p>
 
         <ZoneExplorer />
+        <WinterWorksheet kind="map" />
+        <p>To record when the marked area bothers you and what changes afterward, use the <Link to="/guides/knee-pain-diary-printable" className="text-primary underline">printable seven-day knee diary</Link>.</p>
 
         <NoteBox tone="amber">
           <strong>Important:</strong> The interactive map is a communication tool. It
@@ -531,6 +534,8 @@ export const kneePainLocationsVisualGuide: ArticleExport = {
 
         <section id="above-kneecap" className="scroll-mt-24">
           <h2>Pain Above the Kneecap: Quadriceps Tendon Area</h2>
+        <h3>Above or below the kneecap: describe the landmark</h3>
+        <p>The quadriceps tendon meets the upper edge of the kneecap; the patellar tendon runs from the lower edge toward the bump at the top of the shin. “Just above my right kneecap when I rise from a chair” gives a clinician more to work with than “front of knee.” A spot on a diagram does not establish a tendon injury.</p>
           <VisualFigure
             src={diagramAboveKneecap}
             alt="Knee pain diagram highlighting the quadriceps tendon area above the kneecap"

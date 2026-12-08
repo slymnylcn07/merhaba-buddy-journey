@@ -338,6 +338,8 @@ export const bestRunningShoesKneePain: ArticleExport = {
         <p>
           Foot shape varies enormously between individuals. Wide feet, narrow feet, high arches, flat arches, bunions, and other structural differences all affect which shoes feel comfortable. Some brands naturally accommodate certain foot shapes better than others, which is why trying multiple brands is valuable regardless of reputation.
         </p>
+        <h4>Flat feet: width, guidance or an insole?</h4>
+        <p>An arch that sits low does not tell you which shoe to buy. First separate pressure at the sides of the forefoot from a heel that shifts when you turn. Compare the same model in two widths before changing the support category. If you use a prescribed insole, try it in the shoe: removing the stock liner may make enough room, but the heel must still sit inside the heel cup.</p>
 
         <InfoBox title="Brand Does Not Equal Comfort">
           <p>No brand guarantees knee comfort. The right shoe for you is determined by your individual foot shape, gait pattern, cushioning preference, and running surfaces. Use brand reputations as a starting point for exploration, not as a final answer.</p>

@@ -50,7 +50,7 @@ export const kneePainAfterCarRides: ArticleExport = {
     metaDescription: "Why does a knee hurt when driving or after a long car ride? Compare right-knee pedal load, bent-knee stiffness, seat setup and travel warning signs.",
     heroImage,
     publishedDate: "March 8, 2026",
-    lastUpdated: "August 29, 2026",
+    lastUpdated: "December 8, 2026",
     nextSlug: "knee-pain-getting-up-after-sitting",
     nextTitle: "Knee Pain When Getting Up After Sitting",
     faqs,
@@ -89,6 +89,8 @@ export const kneePainAfterCarRides: ArticleExport = {
 
         <h2>Car Seat Setup: A Practical Check</h2>
         <p>There is no single knee-angle number that fits every body and vehicle. Adjust the seat while parked, then confirm that you can control the car safely.</p>
+        <h3>Getting in and out of a parked car</h3>
+        <p>With the vehicle parked securely, notice which step is difficult: lowering to the seat, bringing the legs inside or standing up to leave. If space allows, try sitting first and then turning your body and legs together rather than twisting on a planted foot. Restore the correct driving position and belt fit before starting. After surgery, follow your own transfer and driving instructions.</p>
         <ol><li><strong>Reach every pedal without stretching.</strong> The knee should retain a comfortable bend when a pedal is fully pressed.</li><li><strong>Keep the pelvis against the seat.</strong> Sliding or rotating to reach a pedal transfers the problem elsewhere.</li><li><strong>Support the thighs without pressure behind the knees.</strong> The seat edge should not dig into the back of the leg.</li><li><strong>Keep the knee and foot broadly aligned.</strong> Avoid repeatedly twisting the leg in or out to reach a pedal.</li><li><strong>Check steering-wheel reach and visibility.</strong> A knee-friendly position is not useful if it compromises safe control.</li></ol>
         <figure className="my-8"><img src={imgLegPosition} alt="Car seat position showing a comfortably bent knee reaching the pedals" className="w-full rounded-xl" loading="lazy" /><figcaption className="mt-3 text-center text-sm text-muted-foreground">The goal is comfortable pedal control without reaching, locking, or crowding the knee.</figcaption></figure>
 

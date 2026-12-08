@@ -1,3 +1,4 @@
+import rockerProfiles from "@/assets/article-photos/rocker-sole-side-profiles.webp";
 import winterDetail24 from "@/assets/article-photos/winter-details/running-shoe-outsole-midsole-wear.webp";
 import { Link } from "react-router-dom";
 import type { ArticleExport } from "./types";
@@ -316,6 +317,9 @@ export const canRunningShoesCauseKneePain: ArticleExport = {
         <p>
           Heel-to-toe drop is the difference in height between the heel and forefoot inside the shoe. It is not the same as total stack height. A shoe can be tall and low-drop, or relatively low and high-drop. Drop can influence joint angles and where the runner feels demand, but it does not dictate foot strike or symptoms on its own.
         </p>
+        <h3>A rocker sole is not the same as heel drop</h3>
+        <figure><img src={rockerProfiles} width={900} height={500} alt="Side view: a rocker curves upward toward the toes; a flatter forefoot stays closer to the ground." loading="lazy" className="w-full rounded-xl" /></figure>
+        <p>Drop is a height difference between heel and forefoot. A rocker describes the curve of the sole toward the toes. Two shoes can have similar drop but roll forward differently during a step. When comparing them in a shop, walk straight and then turn on the same level surface. A smooth roll forward is not a good trade if the shoe feels unstable when you turn.</p>
 
         <figure className="my-8">
           <picture>

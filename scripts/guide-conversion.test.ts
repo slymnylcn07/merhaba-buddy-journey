@@ -17,8 +17,6 @@ const targets = [
   "knee-compression-sleeve-sizing-guide",
 ];
 const videoTargets = [
-  "flying-with-rechargeable-knee-massager",
-  "tens-unit-vs-knee-massager",
   "gifts-for-parents-with-knee-pain",
   "turkey-trot-guide-sensitive-knees",
   "turkey-trot-run-walk-preparation",
