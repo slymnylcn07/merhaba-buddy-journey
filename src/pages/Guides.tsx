@@ -610,6 +610,10 @@ const selectPopularSlugs = (
 };
 
 const locationSlugs = [
+  "knee-flexion-extension-visual-guide",
+  "knee-mri-report-glossary",
+  "patellar-vs-quadriceps-tendon-location",
+  "knee-pain-body-map-printable",
   "pes-anserine-bursitis",
   "gout-vs-pseudogout-knee",
   "hyperextended-knee-injury",
@@ -651,6 +655,17 @@ const locationSlugs = [
 ];
 
 const activitySlugs = [
+  "running-shoes-flat-feet-sensitive-knees",
+  "walking-pad-vs-under-desk-bike",
+  "snowshoeing-sensitive-knees",
+  "snowboarding-front-back-knee-stance",
+  "cross-country-skiing-classic-vs-skate-knees",
+  "ice-skating-knees-sore",
+  "snow-shoveling-sensitive-knees",
+  "ice-cleats-vs-winter-boots-sidewalks",
+  "forward-vs-reverse-lunge-knee",
+  "leg-press-knee-pain-seat-depth",
+  "car-entry-exit-stiff-knees",
   "knee-pain-after-marathon",
   "turkey-trot-guide-sensitive-knees",
   "turkey-trot-run-walk-preparation",
@@ -771,6 +786,10 @@ const lifeStageSlugs = [
 ];
 
 const methodsSlugs = [
+  "knee-pain-diary-printable",
+  "knee-pain-appointment-checklist",
+  "accessible-home-cardio-corner",
+  "compression-socks-limited-reach",
   "massage-gun-knee-pain",
   "walking-cane-knee-pain",
   "tai-chi-knee-osteoarthritis",
@@ -813,6 +832,11 @@ const supplementSlugs = [
 ];
 
 const deviceSlugs = [
+  "flying-with-rechargeable-knee-massager",
+  "clean-heated-knee-wrap",
+  "tens-unit-vs-knee-massager",
+  "bombas-vs-oofos-house-slippers",
+  "rocker-sole-vs-traditional-walking-shoes",
   "indoor-vs-outdoor-slippers-winter",
   "knee-braces-for-skiing",
   "gifts-for-parents-with-knee-pain",
