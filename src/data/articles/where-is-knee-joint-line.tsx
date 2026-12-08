@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 import { ArticleTable } from "@/components/ArticleTable";
 import heroImage from "@/assets/article-photos/wave-3-61-65/meniscus-medial-lateral-joint-line.jpg";
 import photo0 from "@/assets/article-photos/wave-3-61-65/meniscus-medial-lateral-joint-line.jpg";
-import photo1 from "@/assets/guide-thumbnails/winter-field/where-is-knee-joint-line-field.webp";
+import photo1 from "@/assets/article-photos/winter-details/where-is-knee-joint-line.webp";
 import photo2 from "@/assets/article-photos/wave-3-61-65/meniscus-mimics-comparison.jpg";
 
 export const guide: ArticleExport = {cta: "", article: {
@@ -17,7 +17,11 @@ export const guide: ArticleExport = {cta: "", article: {
   publishedDate: "December 8, 2026",
   lastUpdated: "December 8, 2026",
   medicalReviewPending: true, heroImage,
-  faqs: [{ question: "Is the joint line the same as the crease behind my knee?", answer: "No. The crease is a skin fold; it is not a reliable outline of the joint surfaces." }],
+  faqs: [
+    { question: "Is the joint line the same as the crease behind my knee?", answer: "No. The crease is a skin fold; it is not a reliable outline of the joint surfaces." },
+    { question: "When I say “inside,” do I mean the side facing my other leg?", answer: "Yes. On either knee, medial means toward the other leg and lateral means away from it. Write down left or right as well: “inside of my right knee” is clearer than pointing to the left edge of a picture." },
+    { question: "Does tenderness at the joint line identify a meniscus tear?", answer: "No. The joint line is a landmark, not a test result. Describe the area and what happened, including swelling or trouble straightening the knee. You do not need to twist the knee or press repeatedly to make the description useful." },
+  ],
   sources: [{"title":"Common knee injuries and knee anatomy","publisher":"AAOS OrthoInfo","url":"https://www.orthoinfo.org/bodypart/kneelower-leg/common-knee-injuries/"},{"title":"Meniscus Tears","publisher":"American Academy of Orthopaedic Surgeons","url":"https://orthoinfo.aaos.org/en/diseases--conditions/meniscus-tears/"}],
   content: <>
 <section><h2>Find the level, not a painful spot</h2>
@@ -27,7 +31,7 @@ export const guide: ArticleExport = {cta: "", article: {
 <section><h2>Name the side from your own point of view</h2>
 <p>Place the knees next to each other. The facing surfaces are medial; the outside surfaces are lateral. On a front-facing picture the person's right knee appears on the viewer's left. Start a note with your own side: right knee, inner edge, level with the joint. That avoids the surprisingly common confusion of describing the picture instead of the person.</p>
 <ArticleTable caption="Where Is the Knee Joint Line? Inner and Outer Landmarks"><thead><tr><th scope="col">Check</th><th scope="col">What to look for</th></tr></thead><tbody><tr><th scope="row">Front middle</th><td>Kneecap and the tendon below it are separate landmarks.</td></tr><tr><th scope="row">Inside edge</th><td>Medial describes the side facing the other leg.</td></tr><tr><th scope="row">Outside edge</th><td>Lateral describes the side away from the other leg.</td></tr></tbody></ArticleTable>
-<figure><img loading="lazy" decoding="async" className="w-full rounded-xl" src={photo1} alt="Where Is the Knee Joint Line? Inner and Outer Landmarks checklist: Front middle, Inside edge, Outside edge" /></figure></section>
+<figure><img loading="lazy" decoding="async" className="w-full rounded-xl" src={photo1} alt="Clinician pointing to the inside of a seated patient's bent knee" /></figure></section>
 <section><h2>What the landmark cannot tell you</h2>
 <p>A meniscus lies within the joint, but tenderness along that level does not identify a meniscal tear. Ligaments and other tissues are nearby. Tell a clinician whether the area is a fingertip-sized point or a broad band, when you notice it and whether motion has changed. A newly locked knee or inability to bear weight after injury deserves assessment rather than more palpation.</p>
 

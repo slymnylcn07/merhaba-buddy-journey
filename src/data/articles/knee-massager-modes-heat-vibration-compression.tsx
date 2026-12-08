@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 import { ArticleTable } from "@/components/ArticleTable";
 import heroImage from "@/assets/article-knee-massager-lifestyle.jpg";
 import photo0 from "@/assets/article-knee-massager-lifestyle.jpg";
-import photo1 from "@/assets/guide-thumbnails/winter-field/knee-massager-modes-heat-vibration-compression-field.webp";
+import photo1 from "@/assets/article-photos/winter-details/knee-massager-modes-heat-vibration-compression.webp";
 import photo2 from "@/assets/article-heat-vs-redlight-knee.jpg";
 
 export const guide: ArticleExport = {cta: "", article: {
@@ -17,7 +17,11 @@ export const guide: ArticleExport = {cta: "", article: {
   publishedDate: "December 8, 2026",
   lastUpdated: "December 8, 2026",
   medicalReviewPending: true, heroImage,
-  faqs: [{ question: "Does red light mean the wrap is hot?", answer: "Not necessarily. Light and surface heat are separate features. Use the model's control guide rather than judging temperature by color." }],
+  faqs: [
+    { question: "Does red light mean the wrap is hot?", answer: "Not necessarily. Light and surface heat are separate features. Use the model's control guide rather than judging temperature by color." },
+    { question: "How can I tell air compression from vibration on a product listing?", answer: "Look for inflatable chambers, an air pump or a description of inflation and release. A motor that buzzes inside a snug wrap can feel like pressure, but a tight strap alone is not an adjustable air-compression system." },
+    { question: "Can I use just one function instead of a preset routine?", answer: "Look for a separate off setting for each function in the model manual. A button that cycles through routines may switch several features together. If you want vibration without warmth, confirm that exact combination before buying." },
+  ],
   sources: [{"title":"Heat and ice treatment","publisher":"Gloucestershire Hospitals NHS","url":"https://www.gloshospitals.nhs.uk/your-visit/patient-information-leaflets/ice-and-heat-treatment/"},{"title":"Photobiomodulation and Exercise for Knee Osteoarthritis: Systematic Review","publisher":"Lasers in Medical Science via PubMed","url":"https://pubmed.ncbi.nlm.nih.gov/33392780/"}],
   content: <>
 <section><h2>Read the manual before counting modes</h2>
@@ -27,7 +31,7 @@ export const guide: ArticleExport = {cta: "", article: {
 <section><h2>Match the feature to the sensation you want</h2>
 <p>If the appeal is quiet warmth while reading, an independently adjustable heat control matters more than a long list of programs. If the appeal is a changing squeeze, look for a documented inflation cycle and the intended body region. FlexiKnee's main knee device lists adjustable heat, red light and vibration. Air compression is not one of its listed knee-device features. The calf device is a different product for a different body region.</p>
 <ArticleTable caption="Knee Massager Modes: Heat, Vibration or Air Compression?"><thead><tr><th scope="col">Check</th><th scope="col">What to look for</th></tr></thead><tbody><tr><th scope="row">Heat</th><td>Look for independent temperature control.</td></tr><tr><th scope="row">Vibration</th><td>Check whether modes change rhythm, strength or both.</td></tr><tr><th scope="row">Air compression</th><td>Confirm inflatable chambers, body region and restrictions.</td></tr></tbody></ArticleTable>
-<figure><img loading="lazy" decoding="async" className="w-full rounded-xl" src={photo1} alt="Knee Massager Modes: Heat, Vibration or Air Compression? checklist: Heat, Vibration, Air compression" /></figure></section>
+<figure><img loading="lazy" decoding="async" className="w-full rounded-xl" src={photo1} alt="Physical controls on an illustrative knee massager" /></figure></section>
 <section><h2>Make the first decision with the unit off</h2>
 <p>Check the fit, locate the stop button and confirm you can release the wrap promptly. Stronger is not necessarily better. Do not apply heat to an acutely hot or swollen knee or use pressure on unexplained one-sided swelling to see if it subsides. Ask for individual advice if sensation or circulation is impaired. A comfortable session tells you how a setting feels, not why your knee hurts.</p>
 

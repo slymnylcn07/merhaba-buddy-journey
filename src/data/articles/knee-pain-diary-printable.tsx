@@ -4,7 +4,7 @@ import { ArticleTable } from "@/components/ArticleTable";
 import { WinterWorksheet } from "@/components/WinterWorksheet";
 import heroImage from "@/assets/article-hero-knee-swelling-exercise.jpg";
 import photo0 from "@/assets/article-knee-swelling-fluid.jpg";
-import photo1 from "@/assets/guide-thumbnails/winter-field/knee-pain-diary-printable-field.webp";
+import photo1 from "@/assets/article-photos/winter-details/knee-pain-diary-printable.webp";
 import photo2 from "@/assets/article-knee-recovery-swelling.jpg";
 
 export const guide: ArticleExport = {cta: "", article: {
@@ -18,7 +18,11 @@ export const guide: ArticleExport = {cta: "", article: {
   publishedDate: "December 8, 2026",
   lastUpdated: "December 8, 2026",
   medicalReviewPending: true, heroImage,
-  faqs: [{ question: "Do I need to fill in every box?", answer: "No. Leave a gap if you do not remember. An honest blank is more useful than a reconstructed score." }],
+  faqs: [
+    { question: "Do I need to fill in every box?", answer: "No. Leave a gap if you do not remember. An honest blank is more useful than a reconstructed score." },
+    { question: "What does a useful diary entry look like if I don't know my pain score?", answer: "“Walked to the bus stop; no trouble on the way there; needed the handrail coming home” records a task, timing and consequence. That is more useful than choosing a number you cannot remember the next day." },
+    { question: "Should I record a day when the knee felt fine?", answer: "Yes, especially if you did something that had bothered it before. Recording an uneventful grocery trip gives you and your clinician a comparison day; a diary containing only bad days can hide how variable the week was." },
+  ],
   sources: [{"title":"Activity diary guidance","publisher":"Cambridge University Hospitals","url":"https://www.cuh.nhs.uk/patient-information/activity-diary/"},{"title":"Knee pain: swelling, self-care, and warning signs","publisher":"NHS","url":"https://www.nhs.uk/symptoms/knee-pain/"}],
   content: <>
 <section><h2>Start with a repeatable task</h2>
@@ -28,7 +32,7 @@ export const guide: ArticleExport = {cta: "", article: {
 <section><h2>A filled-in example</h2>
 <p>Monday: walked from bus stop with groceries; right knee felt usual at first. Ache started near the last corner. At home I used the rail on the stairs. Tuesday morning I could use the stairs in my usual way. This entry does not prove groceries caused pain. It captures a starting point, a change in function and recovery. A quiet day belongs in the record too: unchanged after an ordinary walk is useful information.</p>
 <ArticleTable caption="7-Day Knee Pain Diary: Printable Tracker and Example"><thead><tr><th scope="col">Check</th><th scope="col">What to look for</th></tr></thead><tbody><tr><th scope="row">Activity</th><td>What did you actually do, and for roughly how long?</td></tr><tr><th scope="row">Function</th><td>Did you stop, use a rail or change the route?</td></tr><tr><th scope="row">Later</th><td>How was the same task that evening or the next morning?</td></tr></tbody></ArticleTable>
-<figure><img loading="lazy" decoding="async" className="w-full rounded-xl" src={photo1} alt="7-Day Knee Pain Diary: Printable Tracker and Example checklist: Activity, Function, Later" /></figure></section>
+<figure><img loading="lazy" decoding="async" className="w-full rounded-xl" src={photo1} alt="Weekly planner and pen beside walking shoes" /></figure></section>
 <section><h2>Make the diary worth bringing</h2>
 <p>At the end, circle the activity that repeatedly changed what you did. Mark the most unusual day separately instead of treating it as typical. Bring the sheet and a single question, for example whether a recurring next-day change should alter your plan. Do not wait to finish a week if a knee becomes hot and red with fever, suddenly cannot bear weight, or is badly swollen after injury.</p>
 

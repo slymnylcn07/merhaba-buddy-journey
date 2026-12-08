@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 import { ArticleTable } from "@/components/ArticleTable";
 import heroImage from "@/assets/article-hero-do-massagers-work-v2.webp";
 import photo0 from "@/assets/article-knee-massager-lifestyle.jpg";
-import photo1 from "@/assets/guide-thumbnails/winter-field/heated-knee-massager-fit-field.webp";
+import photo1 from "@/assets/article-photos/winter-details/heated-knee-massager-fit.webp";
 const photo2 = "/images/product-stories/massager-closeup-comfort.webp";
 
 export const guide: ArticleExport = {cta: "", article: {
@@ -17,7 +17,12 @@ export const guide: ArticleExport = {cta: "", article: {
   publishedDate: "December 8, 2026",
   lastUpdated: "December 8, 2026",
   medicalReviewPending: true, heroImage,
-  faqs: [{ question: "Can I use my compression sleeve size?", answer: "No. Stretch fabric and a rigid wrap close differently. Even two wraps sold as adjustable may place the straps at different heights." }],
+  faqs: [
+    { question: "Can I use my compression sleeve size?", answer: "No. Stretch fabric and a rigid wrap close differently. Even two wraps sold as adjustable may place the straps at different heights." },
+    { question: "Where exactly should I put the measuring tape?", answer: "Use the points in the diagram for the wrap you want to buy. A measurement around the kneecap will not tell you whether a strap that closes above it will reach. If the diagram gives no landmarks, ask the seller before ordering." },
+    { question: "What if the top strap fits but the bottom strap is at its limit?", answer: "Treat them as two separate measurements. Ask for the usable fastening range of the shorter strap, not the total length of loose fabric. Extra length at the thigh cannot compensate for an insecure calf closure." },
+    { question: "Should I measure over my jeans if that is how I want to wear the wrap?", answer: "Check the model's intended contact surface first. If its instructions specify bare skin or a thin layer, a circumference over jeans is not the relevant fit measurement. Do not assume a longer strap makes a thick clothing layer appropriate." },
+  ],
   sources: [{"title":"Heat and ice treatment","publisher":"Gloucestershire Hospitals NHS","url":"https://www.gloshospitals.nhs.uk/your-visit/patient-information-leaflets/ice-and-heat-treatment/"},{"title":"Photobiomodulation and Exercise for Knee Osteoarthritis: Systematic Review","publisher":"Lasers in Medical Science via PubMed","url":"https://pubmed.ncbi.nlm.nih.gov/33392780/"}],
   content: <>
 <section><h2>Measure the leg, not the strap</h2>
@@ -27,7 +32,7 @@ export const guide: ArticleExport = {cta: "", article: {
 <section><h2>Ask for the usable range</h2>
 <p>The full length of an open strap is not its usable circumference: part is fixed to the housing and part must overlap to fasten securely. Ask for the fitted range of each strap and whether that range assumes an accessory extender. FlexiKnee lists wraparound straps for either knee. That description is not a verified maximum thigh or calf measurement. If the seller cannot confirm your numbers, do not rely on a promise of universal fit.</p>
 <ArticleTable caption="Will a Heated Knee Massager Fit My Leg?"><thead><tr><th scope="col">Check</th><th scope="col">What to look for</th></tr></thead><tbody><tr><th scope="row">Upper strap</th><td>Record the circumference at the upper attachment.</td></tr><tr><th scope="row">Lower strap</th><td>Measure where it closes, not automatically the widest calf.</td></tr><tr><th scope="row">Rigid panel</th><td>Check edge pressure and room behind the knee while seated.</td></tr></tbody></ArticleTable>
-<figure><img loading="lazy" decoding="async" className="w-full rounded-xl" src={photo1} alt="Will a Heated Knee Massager Fit My Leg? checklist: Upper strap, Lower strap, Rigid panel" /></figure></section>
+<figure><img loading="lazy" decoding="async" className="w-full rounded-xl" src={photo1} alt="Measuring the thigh beside an unfastened knee wrap" /></figure></section>
 <section><h2>Try the shell before the heat</h2>
 <p>Rest the leg comfortably. Close the device without switching it on and make sure the fasteners engage across their intended surfaces. The panel should not rock, pinch the edge of the kneecap or press into the crease behind the knee. Can you reach the release yourself? A wrap that holds only when pulled painfully tight is a poor fit, not a reason to buy a stronger fastener.</p>
 

@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 import { ArticleTable } from "@/components/ArticleTable";
 import heroImage from "@/assets/article-photos/further-15/thirty-second-chair-stand-test-01.webp";
 import photo0 from "@/assets/article-photos/further-15/thirty-second-chair-stand-test-01.webp";
-import photo1 from "@/assets/guide-thumbnails/winter-field/five-times-vs-thirty-second-chair-stand-field.webp";
+import photo1 from "@/assets/article-photos/winter-details/five-times-vs-thirty-second-chair-stand.webp";
 import photo2 from "@/assets/article-photos/further-15/thirty-second-chair-stand-test-03.webp";
 
 export const guide: ArticleExport = {cta: "", article: {
@@ -17,7 +17,12 @@ export const guide: ArticleExport = {cta: "", article: {
   publishedDate: "December 8, 2026",
   lastUpdated: "December 8, 2026",
   medicalReviewPending: true, heroImage,
-  faqs: [{ question: "Can I double a 15-second count?", answer: "No. It is not the standardized 30-second result. Fatigue, pacing and completion rules make that shortcut misleading." }],
+  faqs: [
+    { question: "Can I double a 15-second count?", answer: "No. It is not the standardized 30-second result. Fatigue, pacing and completion rules make that shortcut misleading." },
+    { question: "My therapist recorded seconds, but my home sheet asks for a count. Are those comparable?", answer: "They are different outcomes. In a five-times test you time a set number of rises; in a 30-second test you count rises during a fixed period. Record the test name and units, then compare results within that protocol rather than converting between them." },
+    { question: "Can I use my arms and still compare my count with the CDC chart?", answer: "No. In the CDC 30-second protocol, needing the arms is a reason to stop and score according to its instructions. Using armrests for everyday transfers is a separate practical choice; it does not create a comparable standardized test result." },
+    { question: "Can I use my low couch for a repeat test next month?", answer: "A couch and a firm test chair are not interchangeable. Seat height, softness and arm support change the task. Use the same specified setup for a comparable result, or label the couch attempt as a separate functional observation." },
+  ],
   sources: [{"title":"Five Times Sit to Stand Test","publisher":"Shirley Ryan AbilityLab","url":"https://www.sralab.org/rehabilitation-measures/five-times-sit-stand-test"},{"title":"30-second chair stand protocol","publisher":"CDC STEADI","url":"https://stacks.cdc.gov/view/cdc/157303"}],
   content: <>
 <section><h2>The stopwatch answers different questions</h2>
@@ -27,7 +32,7 @@ export const guide: ArticleExport = {cta: "", article: {
 <section><h2>Why the furniture matters</h2>
 <p>Seat height, arm use, footwear, pacing instructions and the endpoint of timing can change results. Even two five-repetition tests can differ if one times the final stand and the other includes sitting. Record the protocol alongside the result. If armrests were needed for safety, that observation matters; it does not become a standard result simply because someone started a stopwatch.</p>
 <ArticleTable caption="Five Times Sit-to-Stand vs the 30-Second Chair Stand"><thead><tr><th scope="col">Check</th><th scope="col">What to look for</th></tr></thead><tbody><tr><th scope="row">Five times</th><td>Time a specified series using one protocol.</td></tr><tr><th scope="row">Thirty seconds</th><td>Count qualifying stands in a fixed interval.</td></tr><tr><th scope="row">Interpretation</th><td>Check chair, instructions, assistance and population.</td></tr></tbody></ArticleTable>
-<figure><img loading="lazy" decoding="async" className="w-full rounded-xl" src={photo1} alt="Five Times Sit-to-Stand vs the 30-Second Chair Stand checklist: Five times, Thirty seconds, Interpretation" /></figure></section>
+<figure><img loading="lazy" decoding="async" className="w-full rounded-xl" src={photo1} alt="Stopwatch on a straight-backed armless chair set against a wall" /></figure></section>
 <section><h2>What to compare over time</h2>
 <p>Bring dated results from the same setup to the clinician interpreting them. A change in chair or use of hands can be a useful functional observation without being a valid comparison to a published threshold. A person with falls, dizziness or difficulty rising should not run either test alone to establish a score.</p>
 

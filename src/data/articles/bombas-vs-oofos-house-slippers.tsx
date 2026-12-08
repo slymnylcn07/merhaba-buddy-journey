@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 import { ArticleTable } from "@/components/ArticleTable";
 import heroImage from "@/assets/guide-thumbnails/seasonal-2026/indoor-vs-outdoor-slippers-winter-hero.webp";
 import photo0 from "@/assets/article-photos/seasonal-2026/indoor-vs-outdoor-slippers-winter-1.webp";
-import photo1 from "@/assets/guide-thumbnails/winter-field/bombas-vs-oofos-house-slippers-field.webp";
+import photo1 from "@/assets/article-photos/winter-details/bombas-vs-oofos-house-slippers.webp";
 import photo2 from "@/assets/article-photos/next-15/best-slippers-knee-pain-02.webp";
 
 export const guide: ArticleExport = {cta: "", article: {
@@ -17,7 +17,12 @@ export const guide: ArticleExport = {cta: "", article: {
   publishedDate: "December 8, 2026",
   lastUpdated: "December 8, 2026",
   medicalReviewPending: true, heroImage,
-  faqs: [{ question: "Which one wins?", answer: "There is no defensible universal winner. Choose the construction you need; if neither stays securely on your feet, choose neither." }],
+  faqs: [
+    { question: "Which one wins?", answer: "There is no defensible universal winner. Choose the construction you need; if neither stays securely on your feet, choose neither." },
+    { question: "Is comparing the two brands enough to decide what to buy?", answer: "Compare two named models and the intended use. Note whether each has a back, the type of footbed, its care instructions and indoor return terms. A brand can sell different constructions; a verdict about its entire range obscures those differences." },
+    { question: "What can I learn from a product page if I cannot try either pair locally?", answer: "Look for a rear view, an outsole view and the exact model's size chart. Those can show whether the heel is enclosed and how sizing is listed. They cannot tell you how a particular arch contour will feel under your own foot." },
+    { question: "Are our photos evidence that one brand has better traction on tile?", answer: "No. The equipment images illustrate construction; they are not photographs of a controlled traction test. Use model-specific specifications where available and treat unsupported claims about wet grip as unknown rather than assigning a winner." },
+  ],
   sources: [{"title":"Women's Gripper Slipper with Double Cushion","publisher":"Bombas","url":"https://bombas.com/products/womens-gripper-slipper-double-cushion"},{"title":"Women's OOcoozie Sport Mule","publisher":"OOFOS","url":"https://www.oofos.com/products/womens-oocoozie-sport-mule-black"},{"title":"10 points of proper shoe fit","publisher":"American Orthopaedic Foot & Ankle Society","url":"https://www.footcaremd.org/resources/how-to-help/10-points-of-proper-shoe-fit/"},{"title":"Footwear Guide","publisher":"Bexley Musculoskeletal Service, NHS","url":"https://msk-bexley.nhs.uk/conditions/foot-and-ankle-pain/footwear-guide"}],
   content: <>
 <section><h2>Start with the named models</h2>
@@ -27,7 +32,7 @@ export const guide: ArticleExport = {cta: "", article: {
 <section><h2>How each design changes the choice</h2>
 <p>If slipping a foot in without reaching down matters, examine the mule opening and whether your heel stays over the platform. If a soft covering behind the heel matters, look at the Bombas opening and whether you can pull it on without standing on the fabric. These observations follow from the shapes. They do not tell us which has more traction on a wet tile or which will change your knee pain.</p>
 <ArticleTable caption="Bombas Gripper Slipper vs OOFOS OOcoozie Sport Mule"><thead><tr><th scope="col">Check</th><th scope="col">What to look for</th></tr></thead><tbody><tr><th scope="row">Bombas Double Cushion</th><td>Soft enclosed slipper with grips underneath.</td></tr><tr><th scope="row">OOFOS Sport Mule</th><td>Step-in mule with a shaped platform.</td></tr><tr><th scope="row">Unknown from listings</th><td>Relative wet traction and individual knee comfort.</td></tr></tbody></ArticleTable>
-<figure><img loading="lazy" decoding="async" className="w-full rounded-xl" src={photo1} alt="Bombas Gripper Slipper vs OOFOS OOcoozie Sport Mule checklist: Bombas Double Cushion, OOFOS Sport Mule, Unknown from listings" /></figure></section>
+<figure><img loading="lazy" decoding="async" className="w-full rounded-xl" src={photo1} alt="Illustrative textile slipper and molded foam slide, not branded test samples" /><figcaption>Illustrative constructions, not photographs or traction tests of the named models.</figcaption></figure></section>
 <section><h2>What we would not score</h2>
 <p>There is no shared independent slip-test result in this comparison. Grips under fabric and a molded sole are not interchangeable measurements. Neither brand's product language establishes a treatment effect. Check the precise model and size range on the linked manufacturer pages, then make any permitted trial on dry level flooring before deciding.</p>
 

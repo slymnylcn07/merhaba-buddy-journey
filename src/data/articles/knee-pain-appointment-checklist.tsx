@@ -4,7 +4,7 @@ import { ArticleTable } from "@/components/ArticleTable";
 import { WinterWorksheet } from "@/components/WinterWorksheet";
 import heroImage from "@/assets/article-hero-knee-pain-getting-up-sitting.jpg";
 import photo0 from "@/assets/article-section-stiffness-pattern-knee.jpg";
-import photo1 from "@/assets/guide-thumbnails/winter-field/knee-pain-appointment-checklist-field.webp";
+import photo1 from "@/assets/article-photos/winter-details/knee-pain-appointment-checklist.webp";
 import photo2 from "@/assets/article-section-standup-sequence.jpg";
 
 export const guide: ArticleExport = {cta: "", article: {
@@ -18,7 +18,11 @@ export const guide: ArticleExport = {cta: "", article: {
   publishedDate: "December 8, 2026",
   lastUpdated: "December 8, 2026",
   medicalReviewPending: true, heroImage,
-  faqs: [{ question: "Do I need a perfect pain score?", answer: "No. A clear functional example can be useful even when a number is hard to choose." }],
+  faqs: [
+    { question: "Do I need a perfect pain score?", answer: "No. A clear functional example can be useful even when a number is hard to choose." },
+    { question: "If I only have a minute to explain why I came, what should I say first?", answer: "Start with the change that brought you in: “I used to walk down the stairs normally; since last week I need the rail.” Then give the side, onset and any injury. Keep the longer timeline on your sheet for follow-up questions." },
+    { question: "Do I need to repeat an activity that hurts so I can demonstrate it?", answer: "No. Describe it in ordinary terms and let the clinician decide what is safe to examine. If you already have records, list what you tried and how you responded rather than provoking symptoms to make your notes more precise." },
+  ],
   sources: [{"title":"Activity diary guidance","publisher":"Cambridge University Hospitals","url":"https://www.cuh.nhs.uk/patient-information/activity-diary/"},{"title":"Knee pain and when to get help","publisher":"NHS","url":"https://www.nhs.uk/symptoms/knee-pain/"},{"title":"Osteoarthritis","publisher":"National Institute of Arthritis and Musculoskeletal and Skin Diseases","url":"https://www.niams.nih.gov/health-topics/osteoarthritis"}],
   content: <>
 <section><h2>Choose the right part of the task</h2>
@@ -28,7 +32,7 @@ export const guide: ArticleExport = {cta: "", article: {
 <section><h2>Record something another person could observe</h2>
 <p>Used the rail and took one step at a time is easier to interpret than knee felt weak. If an episode involved a fall, a twist, rapid swelling, giving way or loss of movement, put that near the top. Note the medicines or aids already used and any existing surgical restrictions rather than guessing which detail matters.</p>
 <ArticleTable caption="Knee Pain Appointment Checklist: Stairs, Squats and Sitting"><thead><tr><th scope="col">Check</th><th scope="col">What to look for</th></tr></thead><tbody><tr><th scope="row">Stairs</th><td>Direction, rail and number of steps.</td></tr><tr><th scope="row">Squat</th><td>Lowering, holding or standing back up.</td></tr><tr><th scope="row">Sitting</th><td>Minutes seated versus the first steps afterward.</td></tr></tbody></ArticleTable>
-<figure><img loading="lazy" decoding="async" className="w-full rounded-xl" src={photo1} alt="Knee Pain Appointment Checklist: Stairs, Squats and Sitting checklist: Stairs, Squat, Sitting" /></figure></section>
+<figure><img loading="lazy" decoding="async" className="w-full rounded-xl" src={photo1} alt="Patient sharing written questions during an appointment" /></figure></section>
 <section><h2>Leave room for the answer</h2>
 <p>Write one question about function: how can I manage the stairs to my apartment while we assess this? Before leaving, record what to do if the pattern changes and whom to contact. New severe injury, a hot red knee with fever, or inability to bear weight needs appropriate prompt care, not a routine appointment checklist.</p>
 

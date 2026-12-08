@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 import { ArticleTable } from "@/components/ArticleTable";
 import heroImage from "@/assets/guide-thumbnails/winter-field/ice-cleats-vs-winter-boots-sidewalks-hero.webp";
 import photo0 from "@/assets/guide-thumbnails/winter-field/snow-shoveling-sensitive-knees-hero.webp";
-import photo1 from "@/assets/guide-thumbnails/winter-field/ice-cleats-vs-winter-boots-sidewalks-field.webp";
+import photo1 from "@/assets/article-photos/winter-details/ice-cleats-vs-winter-boots-sidewalks.webp";
 import photo2 from "@/assets/article-photos/seasonal-2026/indoor-vs-outdoor-slippers-winter-3.webp";
 
 export const guide: ArticleExport = {cta: "", article: {
@@ -17,7 +17,11 @@ export const guide: ArticleExport = {cta: "", article: {
   publishedDate: "December 8, 2026",
   lastUpdated: "December 8, 2026",
   medicalReviewPending: true, heroImage,
-  faqs: [{ question: "Do deep lugs guarantee grip on smooth ice?", answer: "No. A tread pattern alone does not establish performance on a specific icy surface or temperature." }],
+  faqs: [
+    { question: "Do deep lugs guarantee grip on smooth ice?", answer: "No. A tread pattern alone does not establish performance on a specific icy surface or temperature." },
+    { question: "What should I do with removable traction cleats when I reach a shop entrance?", answer: "Plan the transition before stepping onto smooth indoor flooring. Follow the device instructions and remove it from a stable spot if it is unsuitable indoors. Carry a small bag so you do not need to balance on one leg in a doorway." },
+    { question: "How do I know a traction attachment actually fits my winter boot?", answer: "Fit it to the boot you intend to wear, not a shoe with the same size number. Check that the harness is centered and cannot slip sideways across the sole. Recheck after a few steps on an appropriate outdoor surface." },
+  ],
   sources: [{"title":"Footwear wisdom for snowmakers","publisher":"NIOSH","url":"https://stacks.cdc.gov/view/cdc/223186"},{"title":"Safety during and after a winter storm","publisher":"CDC","url":"https://www.cdc.gov/winter-weather/safety/stay-safe-during-after-a-winter-storm-safety.html"},{"title":"Footwear Guide","publisher":"Bexley Musculoskeletal Service, NHS","url":"https://msk-bexley.nhs.uk/conditions/foot-and-ankle-pain/footwear-guide"}],
   content: <>
 <section><h2>Map the transitions on your route</h2>
@@ -27,7 +31,7 @@ export const guide: ArticleExport = {cta: "", article: {
 <section><h2>Fit the attachment to the actual boot</h2>
 <p>Check the maker's size chart for your boot shape. The heel and forefoot sections should stay positioned rather than twisting to one side. Inspect bands and worn or missing traction elements before leaving. A boot with a worn outsole or loose heel remains a problem even with metal underfoot.</p>
 <ArticleTable caption="Ice Cleats vs Winter Boots for Icy Sidewalks"><thead><tr><th scope="col">Check</th><th scope="col">What to look for</th></tr></thead><tbody><tr><th scope="row">Ice</th><td>Check whether the attachment is rated for the surface.</td></tr><tr><th scope="row">Bare flooring</th><td>Follow removal instructions before transition.</td></tr><tr><th scope="row">Changing surfaces</th><td>Choose a cleared route if switching is unsafe.</td></tr></tbody></ArticleTable>
-<figure><img loading="lazy" decoding="async" className="w-full rounded-xl" src={photo1} alt="Ice Cleats vs Winter Boots for Icy Sidewalks checklist: Ice, Bare flooring, Changing surfaces" /></figure></section>
+<figure><img loading="lazy" decoding="async" className="w-full rounded-xl" src={photo1} alt="Plain lugged boot outsole beside a boot fitted with a removable traction harness" /></figure></section>
 <section><h2>Use the option not on the shelf</h2>
 <p>An alternative cleared route, different time of day or someone to carry a load can matter more than an accessory. Keep a hand available for a rail. If standing balance is limited or a slip would have serious consequences, choose the maintained entrance even if the icy shortcut looks manageable.</p>
 

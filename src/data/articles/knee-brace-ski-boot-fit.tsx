@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 import { ArticleTable } from "@/components/ArticleTable";
 import heroImage from "@/assets/guide-thumbnails/seasonal-2026/knee-braces-for-skiing-hero.webp";
 import photo0 from "@/assets/article-photos/seasonal-2026/knee-braces-for-skiing-1.webp";
-import photo1 from "@/assets/guide-thumbnails/winter-field/knee-brace-ski-boot-fit-field.webp";
+import photo1 from "@/assets/article-photos/winter-details/knee-brace-ski-boot-fit.webp";
 import photo2 from "@/assets/article-photos/seasonal-2026/knee-braces-for-skiing-3.webp";
 
 export const guide: ArticleExport = {cta: "", article: {
@@ -17,7 +17,11 @@ export const guide: ArticleExport = {cta: "", article: {
   publishedDate: "December 8, 2026",
   lastUpdated: "December 8, 2026",
   medicalReviewPending: true, heroImage,
-  faqs: [{ question: "Should I buy a soft sleeve if the prescribed brace hits the boot?", answer: "Not as a substitute. Bring the equipment conflict to the person who prescribed or fitted the brace." }],
+  faqs: [
+    { question: "Should I buy a soft sleeve if the prescribed brace hits the boot?", answer: "Not as a substitute. Bring the equipment conflict to the person who prescribed or fitted the brace." },
+    { question: "Should I take my ski pants to the brace fitting?", answer: "Take the boot, brace, sock, base layer and pants you actually ski in. A buckle can close normally on a bare leg yet press a strap once the layers are in place. Show the fitter the contact point with everything fastened." },
+    { question: "Can I move the brace hinge higher to clear the cuff?", answer: "Not just to create a gap. The hinge position is part of the brace fitting. If the cuff and brace meet in your skiing stance, have the brace clinician and boot fitter assess the combination before skiing in it." },
+  ],
   sources: [{"title":"Orthotics: knee braces","publisher":"Northern Care Alliance NHS","url":"https://www.northerncarealliance.nhs.uk/patient-information/patient-leaflets/orthotics-knee-braces"},{"title":"Management of Anterior Cruciate Ligament Injuries: Clinical Practice Guideline","publisher":"American Academy of Orthopaedic Surgeons","url":"https://www.aaos.org/aclcpg"}],
   content: <>
 <section><h2>First isolate the point of contact</h2>
@@ -27,7 +31,7 @@ export const guide: ArticleExport = {cta: "", article: {
 <section><h2>Repeat with the trousers closed</h2>
 <p>Note where the hinge sits before and after closing the outer layer. If the trousers slide easily over the hinge while standing but pull it forward when sitting down, more strap tension is unlikely to solve the clothing conflict. A fabric fold behind the knee is a different problem from contact between two rigid parts. Photograph the interference for your fitter rather than trimming the brace or loosening a boot arbitrarily.</p>
 <ArticleTable caption="Knee Brace and Ski Boot Fit: A Dressing-Room Check"><thead><tr><th scope="col">Check</th><th scope="col">What to look for</th></tr></thead><tbody><tr><th scope="row">Bare equipment</th><td>Locate the hinge and top edge of the boot.</td></tr><tr><th scope="row">Full clothing</th><td>Sit and check for a fold, pull or migrating strap.</td></tr><tr><th scope="row">Before skiing</th><td>Resolve rigid contact with the fitter, not on a run.</td></tr></tbody></ArticleTable>
-<figure><img loading="lazy" decoding="async" className="w-full rounded-xl" src={photo1} alt="Knee Brace and Ski Boot Fit: A Dressing-Room Check checklist: Bare equipment, Full clothing, Before skiing" /></figure></section>
+<figure><img loading="lazy" decoding="async" className="w-full rounded-xl" src={photo1} alt="A knee brace hinge and ski boot cuff on the same leg" /></figure></section>
 <section><h2>Decide before the lift</h2>
 <p>A successful bench check answers an equipment question only. It does not clear a return to skiing. If you need to change prescribed hinge settings, cannot close the boot normally, or develop numbness or skin pressure, leave the equipment off the hill and bring the combination to the fitting team. Ask someone to check the back of the leg if you cannot see it yourself.</p>
 

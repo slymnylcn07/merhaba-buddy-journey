@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 import { ArticleTable } from "@/components/ArticleTable";
 import heroImage from "@/assets/guide-thumbnails/winter-field/cross-country-skiing-classic-vs-skate-knees-hero.webp";
 import photo0 from "@/assets/winter-field-equipment.webp";
-import photo1 from "@/assets/guide-thumbnails/winter-field/cross-country-skiing-classic-vs-skate-knees-field.webp";
+import photo1 from "@/assets/article-photos/winter-details/cross-country-skiing-classic-vs-skate-knees.webp";
 import photo2 from "@/assets/article-photos/further-15/knee-pain-after-skiing-03.webp";
 
 export const guide: ArticleExport = {cta: "", article: {
@@ -17,7 +17,11 @@ export const guide: ArticleExport = {cta: "", article: {
   publishedDate: "December 8, 2026",
   lastUpdated: "December 8, 2026",
   medicalReviewPending: true, heroImage,
-  faqs: [{ question: "Can I learn skate technique on narrow classic tracks?", answer: "Choose a trail groomed and permitted for skating. Skating on set classic tracks can damage them and leaves little room." }],
+  faqs: [
+    { question: "Can I learn skate technique on narrow classic tracks?", answer: "Choose a trail groomed and permitted for skating. Skating on set classic tracks can damage them and leaves little room." },
+    { question: "Can I compare classic and skate skiing by doing the same distance?", answer: "Not fairly if one technique is new or the tracks differ. Compare short outings on suitable groomed terrain and note the time, hills and how much balance work each required. Distance alone hides differences in skill and effort." },
+    { question: "What should I ask at the rental counter if I am choosing between techniques?", answer: "Ask which trails are groomed for each style that day and whether a beginner lesson is available. Pick equipment for that technique. An easy lesson on suitable terrain tells you more than trying to skate on classic equipment in a narrow track." },
+  ],
   sources: [{"title":"Cross-country ski touring gear","publisher":"REI Expert Advice","url":"https://www.rei.com/learn/expert-advice/crosscountry-ski-touring-gear.html"},{"title":"How to choose skate skiing gear","publisher":"REI Expert Advice","url":"https://www.rei.com/learn/expert-advice/skate-skiing-gear.html"}],
   content: <>
 <section><h2>Ask about the track, not just the distance</h2>
@@ -27,7 +31,7 @@ export const guide: ArticleExport = {cta: "", article: {
 <section><h2>Rent the matching system</h2>
 <p>Classic and skate skis, boots and poles are made for different tasks. Do not assume a pair of downhill boots or skis works for Nordic skiing. Tell the rental staff which lesson you booked, your experience and any difficulty with balance. Practice clipping in, stepping out and stopping where instruction is available.</p>
 <ArticleTable caption="Classic vs Skate Skiing With Sensitive Knees"><thead><tr><th scope="col">Check</th><th scope="col">What to look for</th></tr></thead><tbody><tr><th scope="row">Classic</th><td>Parallel tracks and forward glide.</td></tr><tr><th scope="row">Skate</th><td>Open groomed lane and lateral transfer.</td></tr><tr><th scope="row">Both</th><td>Check hills, braking skills and exit routes.</td></tr></tbody></ArticleTable>
-<figure><img loading="lazy" decoding="async" className="w-full rounded-xl" src={photo1} alt="Classic vs Skate Skiing With Sensitive Knees checklist: Classic, Skate, Both" /></figure></section>
+<figure><img loading="lazy" decoding="async" className="w-full rounded-xl" src={photo1} alt="Parallel classic ski tracks beside the wider groomed skate lane" /></figure></section>
 <section><h2>Compare a realistic session</h2>
 <p>A short lesson with rests gives more useful feedback than a first day spent chasing a faster group. Record whether discomfort appeared while gliding, stepping sideways, herringboning uphill or getting up after a fall. That description is more useful for an instructor than deciding one entire discipline is bad for knees.</p>
 

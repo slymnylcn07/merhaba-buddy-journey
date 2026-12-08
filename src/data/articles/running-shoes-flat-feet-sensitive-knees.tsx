@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 import { ArticleTable } from "@/components/ArticleTable";
 import heroImage from "@/assets/article-photos/wave-3-66-70/running-shoe-fit-check.webp";
 import photo0 from "@/assets/article-photos/wave-3-66-70/running-shoe-fit-check.webp";
-import photo1 from "@/assets/guide-thumbnails/winter-field/running-shoes-flat-feet-sensitive-knees-field.webp";
+import photo1 from "@/assets/article-photos/winter-details/running-shoes-flat-feet-sensitive-knees.webp";
 import photo2 from "@/assets/article-photos/wave-3-66-70/running-shoe-platform-stability.webp";
 
 export const guide: ArticleExport = {cta: "", article: {
@@ -17,7 +17,12 @@ export const guide: ArticleExport = {cta: "", article: {
   publishedDate: "December 8, 2026",
   lastUpdated: "December 8, 2026",
   medicalReviewPending: true, heroImage,
-  faqs: [{ question: "Should every flat-footed runner buy motion-control shoes?", answer: "No. A footprint does not establish a treatment need. Fit, comfort, prescribed orthoses and the runner's own history all matter." }],
+  faqs: [
+    { question: "Should every flat-footed runner buy motion-control shoes?", answer: "No. A footprint does not establish a treatment need. Fit, comfort, prescribed orthoses and the runner's own history all matter." },
+    { question: "How do I tell a narrow shoe from an arch shape that doesn't suit me?", answer: "Look at where you feel pressure. Squeezing across the forefoot points you toward trying a different width; a distinct ridge under the arch suggests comparing footbed shapes. Keep your sock and shoe length the same when comparing the two." },
+    { question: "Should I change my insole and shoe on the same run?", answer: "If possible, compare one change at a time. Start with the shoe and insert combination you already know, then try the alternative in comparable conditions. Otherwise a better or worse run tells you little about which change mattered." },
+    { question: "Is my old running-shoe size a reliable starting point across brands?", answer: "Use it to request a first pair, not as your final decision. Try both feet, check where the widest part of your foot meets the upper and compare the neighboring width. The same printed size can fit differently across models." },
+  ],
   sources: [{"title":"10 points of proper shoe fit","publisher":"American Orthopaedic Foot & Ankle Society","url":"https://www.footcaremd.org/resources/how-to-help/10-points-of-proper-shoe-fit/"},{"title":"Orthotics","publisher":"FootCareMD","url":"https://www.footcaremd.org/foot-and-ankle-treatments/injections---other-treatments/orthotics"},{"title":"Running Shoes for Preventing Lower-Limb Running Injuries in Adults","publisher":"Cochrane Database of Systematic Reviews via PubMed","url":"https://pubmed.ncbi.nlm.nih.gov/35993829/"}],
   content: <>
 <section><h2>Width is not the same as guidance</h2>
@@ -27,7 +32,7 @@ export const guide: ArticleExport = {cta: "", article: {
 <section><h2>Bring the piece you actually run in</h2>
 <p>An orthotic takes up space. If it is intended to replace a removable liner, test that arrangement rather than stacking it over the liner. Look at the heel from behind: if it sits much higher and slips with each step, the new shoe may need more depth, not tighter laces. Take the socks you use on runs and check both feet. Shoe width labels are not interchangeable between models.</p>
 <ArticleTable caption="Running Shoes for Flat Feet and Sensitive Knees"><thead><tr><th scope="col">Check</th><th scope="col">What to look for</th></tr></thead><tbody><tr><th scope="row">Toe pressure</th><td>Compare forefoot shapes in the same length.</td></tr><tr><th scope="row">Heel lifts with orthotic</th><td>Look for usable depth and a removable liner.</td></tr><tr><th scope="row">Uncertain about support</th><td>Compare a stability and neutral model with similar fit.</td></tr></tbody></ArticleTable>
-<figure><img loading="lazy" decoding="async" className="w-full rounded-xl" src={photo1} alt="Running Shoes for Flat Feet and Sensitive Knees checklist: Toe pressure, Heel lifts with orthotic, Uncertain about support" /></figure></section>
+<figure><img loading="lazy" decoding="async" className="w-full rounded-xl" src={photo1} alt="Running shoes and their liners laid out for a width comparison" /></figure></section>
 <section><h2>Choose a comparison you can interpret</h2>
 <p>Try two pairs that differ on one main feature and use the same socks and insert. Note toe pressure, heel movement and whether running feels natural. A salesperson's observation of your arch is not a diagnosis of your knee symptoms. If an old comfortable shoe and several new options all provoke the same persistent pain, more shopping may not be the useful next step.</p>
 

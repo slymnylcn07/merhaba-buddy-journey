@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 import { ArticleTable } from "@/components/ArticleTable";
 import heroImage from "@/assets/article-hero-back-knee-pain.jpg";
 import photo0 from "@/assets/guide-thumbnails/winter-field/cyst-landmarks.webp";
-import photo1 from "@/assets/guide-thumbnails/winter-field/bakers-cyst-behind-knee-field.webp";
+import photo1 from "@/assets/article-photos/winter-details/bakers-cyst-behind-knee.webp";
 import photo2 from "@/assets/article-section-back-knee-zone.jpg";
 
 export const guide: ArticleExport = {cta: "", article: {
@@ -17,7 +17,11 @@ export const guide: ArticleExport = {cta: "", article: {
   publishedDate: "December 8, 2026",
   lastUpdated: "December 8, 2026",
   medicalReviewPending: true, heroImage,
-  faqs: [{ question: "Does every Baker's cyst need draining?", answer: "No. Management depends on symptoms and the underlying knee issue. Never try to puncture a cyst yourself." }],
+  faqs: [
+    { question: "Does every Baker's cyst need draining?", answer: "No. Management depends on symptoms and the underlying knee issue. Never try to puncture a cyst yourself." },
+    { question: "I already have a diagnosed Baker's cyst. Can I assume new calf swelling is the cyst leaking?", answer: "No. A ruptured cyst and a blood clot can cause similar symptoms. New or suddenly worsening calf pain, warmth or swelling needs urgent assessment. If leg symptoms come with sudden breathlessness or chest pain, seek emergency help." },
+    { question: "What should I tell the clinician about fullness behind the knee?", answer: "Mention when you notice the fullness, whether it changes as you bend or straighten, and any new calf symptoms. Bring the date and result of any previous scan. Avoid repeatedly pressing or massaging the lump to see if it changes." },
+  ],
   sources: [{"title":"Baker's cyst","publisher":"NHS","url":"https://www.nhs.uk/conditions/bakers-cyst/"},{"title":"Common knee injuries and knee anatomy","publisher":"AAOS OrthoInfo","url":"https://www.orthoinfo.org/bodypart/kneelower-leg/common-knee-injuries/"},{"title":"Meniscus Tears","publisher":"American Academy of Orthopaedic Surgeons","url":"https://orthoinfo.aaos.org/en/diseases--conditions/meniscus-tears/"}],
   content: <>
 <section><h2>Picture a pocket, not a new bone</h2>
@@ -27,7 +31,7 @@ export const guide: ArticleExport = {cta: "", article: {
 <section><h2>Describe what changed</h2>
 <p>Report when the lump appeared, which tasks feel tight and whether the swelling stays behind the knee or extends down the calf. A clinician may use examination and sometimes ultrasound or other imaging. Photographs can document change but cannot reliably distinguish a cyst from another mass or a blood clot.</p>
 <ArticleTable caption="Baker's Cyst: The Pocket Behind the Knee"><thead><tr><th scope="col">Check</th><th scope="col">What to look for</th></tr></thead><tbody><tr><th scope="row">Behind the knee</th><td>Note fullness and its timing.</td></tr><tr><th scope="row">Into the calf</th><td>Do not assume the cyst explains new swelling.</td></tr><tr><th scope="row">At an appointment</th><td>Ask whether the knee joint itself needs evaluation.</td></tr></tbody></ArticleTable>
-<figure><img loading="lazy" decoding="async" className="w-full rounded-xl" src={photo1} alt="Baker's Cyst: The Pocket Behind the Knee checklist: Behind the knee, Into the calf, At an appointment" /></figure></section>
+<figure><img loading="lazy" decoding="async" className="w-full rounded-xl" src={photo1} alt="Ultrasound probe positioned behind a bent knee during an examination" /><figcaption>Illustrative examination setup, not a patient scan.</figcaption></figure></section>
 <section><h2>A sudden change is a different question</h2>
 <p>Fluid from a ruptured cyst can cause calf pain and swelling that resemble a deep vein thrombosis. Do not use a home squeeze test or massage the calf. Sudden or worsening calf swelling, redness or warmth warrants urgent assessment; breathlessness or chest pain alongside leg symptoms is an emergency. Even a previously confirmed cyst does not rule out a new problem.</p>
 
