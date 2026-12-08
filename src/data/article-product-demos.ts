@@ -3,6 +3,11 @@ import { PRIMARY_PRODUCT_HANDLE } from "../lib/product-config";
 // Explicit editorial opt-in only. Both placements use the same click-to-play
 // demo, but a future product remapping must never inherit the wrong video.
 const MASSAGER_DEMO_GUIDES = new Set([
+  "heated-knee-massager-fit",
+  "knee-massager-modes-heat-vibration-compression",
+  "knee-massager-limited-hand-strength",
+  "flying-with-rechargeable-knee-massager",
+  "tens-unit-vs-knee-massager",
   "gifts-for-parents-with-knee-pain",
   "turkey-trot-guide-sensitive-knees",
   "turkey-trot-run-walk-preparation",
