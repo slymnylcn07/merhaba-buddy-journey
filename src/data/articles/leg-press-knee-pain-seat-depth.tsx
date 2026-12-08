@@ -37,5 +37,5 @@ export const guide: ArticleExport = {cta: "", article: {
 
 <figure><img loading="lazy" decoding="async" className="w-full rounded-xl" src={photo2} alt="Illustrated knee flexion range" /></figure></section>
 
-<p>Related reading: <Link to="/guides/leg-extension-knee-pain">Leg extension knee pain</Link>. For a closer look, see <Link to="/guides/elliptical-vs-stationary-bike-stiff-knees">Elliptical vs Stationary Bike on a Stiff-Knee Day</Link>.</p>
+<p>Related reading: <Link to="/guides/leg-extension-knee-pain">Leg extension knee pain</Link>; <Link to="/guides/elliptical-knee-pain">Elliptical Knee Pain: Stride, Resistance, Incline, and Setup</Link>.</p>
 </> }};

@@ -1,3 +1,4 @@
+import winterDetail9 from "@/assets/article-photos/winter-details/knee-massager-limited-hand-strength.webp";
 import { Link } from "react-router-dom";
 import { ArticleTable } from "@/components/ArticleTable";
 import type { ArticleExport } from "./types";
@@ -14,7 +15,9 @@ export const giftsForParentsWithKneePain: ArticleExport = { cta: "", article: {
   metaTitle: "Gifts for Parents With Knee Pain: Practical Comfort Ideas",
   metaDescription: "Choose thoughtful knee-comfort gifts for parents: compare easy-use devices, footwear choices, practical help and return checks without treatment promises.",
   seoTags: "gifts for parents with knee pain, gifts for mom with knee pain, gifts for dad with knee pain, practical gifts for older parents, knee comfort gifts",
-  publishedDate: "October 6, 2026", lastUpdated: "October 6, 2026", medicalReviewPending: false, medicalReviewDate: "2026-10-06", heroImage,
+  publishedDate: "October 6, 2026",
+  lastUpdated: "December 8, 2026",
+  medicalReviewPending: false, medicalReviewDate: "2026-10-06", heroImage,
   nextSlug: "do-knee-massagers-work", nextTitle: "Do Knee Massagers Work?",
   faqs: [
     { question: "What is a thoughtful gift for a parent with knee pain?", answer: "Start with something the parent wants and can use easily. Practical help, a flexible outing, a footwear-shopping contribution or a suitable comfort product may be useful. Avoid presenting any gift as a cure or a substitute for assessment." },
@@ -53,6 +56,9 @@ export const giftsForParentsWithKneePain: ArticleExport = { cta: "", article: {
 
     <h2>Easy use is a whole routine, not just a large button</h2>
     <p>Imagine the item arriving on a normal evening when nobody else is there to explain it. Can the recipient remove the packaging, read the instructions and identify the controls? Can they reach the fastening and put the product in the intended position? A device that looks simple once someone has fitted it may still be difficult to use independently.</p>
+        <h3>Can the wearer undo the wrap independently?</h3>
+        <p>Set the unpowered wrap on a chair within reach. Can the person find the end of the tab, start the fastening with one hand and peel it open again? Ask which step takes effort. A large power button solves little if the closure requires a grip the wearer cannot manage. Check the return terms before gifting an unfamiliar design.</p>
+        <figure className="my-6"><img src={winterDetail9} alt="Hand opening a wide fastening tab on a knee wrap" loading="lazy" decoding="async" className="w-full rounded-xl" /></figure>
     <p>The Arthritis Foundation's Ease of Use program emphasizes the practical demands of using products. It is a useful reminder to inspect grips, effort and interaction, but do not assume that every item marketed for joint comfort has passed that program. Certification is a specific claim that needs verification. Neither this guide nor the FlexiKnee product should be interpreted as carrying an unverified seal.</p>
     <p>For an electronic gift, check how settings are changed and how operation is stopped. Look for instructions the recipient can actually read, clear feedback and a setup that matches their preferences. Extra modes are not automatically an advantage if they make the basic routine harder to remember. If possible, show the instructions or demonstration before making the purchase a surprise.</p>
     <figure><img src={photo1} alt="Older adult and family member reviewing simple controls and instructions together at home" width="1672" height="941" loading="lazy" decoding="async" /><figcaption>Check the complete setup together, including reading, fastening and stopping the device.</figcaption></figure>

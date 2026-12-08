@@ -1,3 +1,6 @@
+import winterDetail19 from "@/assets/article-photos/winter-details/wide-high-volume-house-slippers.webp";
+import winterDetail18 from "@/assets/article-photos/winter-details/orthotics-in-house-slippers.webp";
+import winterDetail17 from "@/assets/article-photos/winter-details/closed-back-vs-open-back-slippers.webp";
 import { Link } from "react-router-dom";
 import type { ArticleExport } from "./types";
 import heroImage from "@/assets/guide-thumbnails/next-15/best-slippers-knee-pain-hero.webp";
@@ -20,7 +23,7 @@ export const bestSlippersKneePain: ArticleExport = {
     metaDescription: "Choose slippers for knee comfort by checking heel security, fit, grip, and cushioning. Compare house-shoe styles with a practical indoor fit checklist.",
     heroImage,
     publishedDate: "August 30, 2026",
-    lastUpdated: "August 30, 2026",
+    lastUpdated: "December 8, 2026",
     nextSlug: "best-insoles-for-knee-pain-2026",
     nextTitle: "Best Insoles for Knee Pain: Fit and Evidence",
     seoTags: "best slippers for knee pain, slippers for bad knees, supportive house shoes knee pain, indoor shoes for knee pain, slippers with arch support knee pain, closed back slippers, wool slippers knee pain, memory foam slippers knee pain, house slippers for women knee pain, house slippers for men knee pain, non slip slippers knee comfort",
@@ -57,6 +60,9 @@ export const bestSlippersKneePain: ArticleExport = {
         <p>Laboratory work also measures knee loading in different shoes. Those measurements help researchers understand movement but do not directly tell you which slipper will feel comfortable after preparing dinner. A loading change is not automatically a pain change, and neither is a complete falls assessment. Keep the clinical outcome, experimental setting, and actual footwear category separate when reading a buying guide.</p>
         <h2>Heel security comes before plushness</h2>
         <p>The MOBILIZE Boston study followed older adults and examined footwear reported at home falls. Being shoeless or wearing slippers was associated with more serious injury among those who fell compared with wearing other shoes. Because it was observational and grouped different footwear together, it cannot prove that every slipper causes falls or identify one protective design. It does reinforce why an indoor footwear decision should include safety, not just knee comfort.</p>
+        <h3>Closed back or open back on your usual route?</h3>
+        <p>On a clear, level floor, take a few ordinary steps and turn back. Does the heel of the slipper follow your foot or lag behind until you curl your toes? A closed back that collapses under the heel is not providing the hold its shape suggests. Don’t use a staircase to test a pair that already slips on level ground.</p>
+        <figure className="my-6"><img src={winterDetail17} alt="Rear view comparing an enclosed slipper collar with a low back lip" loading="lazy" decoding="async" className="w-full rounded-xl" /></figure>
         <p>A closed-back slipper or dedicated indoor shoe gives the heel a place to sit. A suitable strap or fastening can add adjustability and reduce the tendency to shuffle just to keep the pair attached. That does not mean every closed-back design fits well. The heel can still rub, the opening can still be too loose, and a narrow upper can still compress the forefoot.</p>
         <p>Backless slippers are convenient to put on, but convenience can come with repeated slipping or a change in how you walk. This matters especially if you have difficulty lifting the feet, use a walking aid, or have fallen before. Guy's and St Thomas' falls guidance specifically cautions against loose slippers and backless footwear. Choose an option you can put on securely without needing to claw it with your toes.</p>
         <p>Try fastening while seated. If reaching the foot is difficult, look for an opening and closure you can manage, or discuss a long-handled aid with an occupational therapist. Do not select a permanently loose pair just because it is easier to step into. The right solution should support both getting dressed and walking safely once the shoe is on.</p>
@@ -90,10 +96,16 @@ export const bestSlippersKneePain: ArticleExport = {
         </tbody></table></div>
         <h2>Fit both feet, in the socks you use at home</h2>
         <p>Try both shoes rather than judging the fit from one foot. Use the socks you expect to wear, because thick winter socks can change the available space considerably. Check length, forefoot width, and depth over the toes. Do not buy a pair that depends on the lining compressing enough to stop it hurting. Materials may settle, but a painful break-in period is not a useful requirement.</p>
+        <h3>Width and instep height are different measurements</h3>
+        <p>Pressure at the sides of the forefoot and pressure across the top of the foot are different clues. Ask about internal width for the first and opening depth or an adjustable upper for the second. Sizing up for more room can leave the longer slipper loose at the heel. Check how the fastening sits on each foot.</p>
+        <figure className="my-6"><img src={winterDetail19} alt="Adjustable slipper opening beside a lower fixed upper" loading="lazy" decoding="async" className="w-full rounded-xl" /></figure>
         <p>Allow for normal day-to-day variation without accepting a sloppy fit. Adjustable closures may help, but recurrent or unexplained swelling needs attention rather than simply a larger size. If one foot or leg has suddenly become more swollen, pause the shopping experiment and seek advice. An asymmetric change should not be treated as a footwear-sizing inconvenience.</p>
         <p>Women's and men's ranges may have different lasts, widths, and available sizes. The label does not tell you whether the shoe matches your foot. Compare actual measurements and the manufacturer's chart, and use the return policy to protect a careful indoor trial. If you have difficulty finding sufficient width or depth, a podiatrist can help identify the fit requirement without promising that one brand will solve the knee.</p>
         <h2>Can you add insoles to slippers?</h2>
         <p>An insert changes the space inside a shoe. Adding one can raise the heel, reduce toe depth, or make a previously secure upper feel tight. A compatible removable footbed and enough internal volume are important. Do not stack a full-length insole on top of a thick existing liner just because both are described as supportive. The resulting fit may be worse than either component alone.</p>
+        <h3>A removable liner is only the first check</h3>
+        <p>Look at the heel from the side after fitting the prescribed insert. If it now sits above the heel cup, or the fastening barely reaches, the slipper may not have enough depth even though the insert fits its outline. Take both pieces to a fitting rather than trimming a custom orthotic to suit the slipper.</p>
+        <figure className="my-6"><img src={winterDetail18} alt="Slipper, removable liner and separate orthotic insert" loading="lazy" decoding="async" className="w-full rounded-xl" /></figure>
         <p>If you use prescribed orthoses, ask which indoor footwear can accommodate them. Bring the actual orthoses when trying shoes. Once inserted, repeat the heel-retention and toe-room checks, because the original fit is no longer the final fit. An insole cannot reliably turn a floppy backless slipper into a secure shoe. The <Link className={linkClass} to="/guides/best-insoles-for-knee-pain-2026">insole guide</Link> discusses fit and evidence separately.</p>
         <h2>A fair home trial is more useful than a quick squeeze test</h2>
         <p>Check the retailer's return conditions before wearing the pair, then try it on clean dry indoor flooring if permitted. Begin with a few ordinary steps near stable support. Notice whether the shoe stays with the foot during a turn and whether the toes feel crowded. Do not make the first test a prolonged cleaning session, a flight of stairs, or a wet bathroom floor.</p>

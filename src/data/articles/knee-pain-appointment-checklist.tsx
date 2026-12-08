@@ -38,5 +38,5 @@ export const guide: ArticleExport = {cta: "", article: {
 
 <figure><img loading="lazy" decoding="async" className="w-full rounded-xl" src={photo2} alt="Step-by-step sit-to-stand sequence for knee comfort after sitting" /></figure></section>
 <WinterWorksheet kind="visit" />
-<p>Related reading: <Link to="/guides/knee-pain-getting-up-after-sitting">Knee pain getting up after sitting</Link>. For a closer look, see <Link to="/guides/knee-pain-diary-printable">7-Day Knee Pain Diary: Printable Tracker and Example</Link>.</p>
+<p>Related reading: <Link to="/guides/knee-pain-getting-up-after-sitting">Knee pain getting up after sitting</Link>; <Link to="/guides/knee-pain-diary-printable">7-Day Knee Pain Diary: Printable Tracker and Example</Link>.</p>
 </> }};

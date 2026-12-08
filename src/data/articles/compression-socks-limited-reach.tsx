@@ -37,5 +37,5 @@ export const guide: ArticleExport = {cta: "", article: {
 
 <figure><img loading="lazy" decoding="async" className="w-full rounded-xl" src={photo2} alt="Hands measuring a calf with a flexible tape while the adult is seated" /></figure></section>
 
-<p>Related reading: <Link to="/guides/compression-socks-vs-knee-sleeves">Compression socks vs knee sleeves</Link>. For a closer look, see <Link to="/guides/wide-calf-compression-socks-between-sizes">Wide-Calf Compression Socks: When Measurements Disagree</Link>.</p>
+<p>Related reading: <Link to="/guides/compression-socks-vs-knee-sleeves">Compression socks vs knee sleeves</Link>.</p>
 </> }};

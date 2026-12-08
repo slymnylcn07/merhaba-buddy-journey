@@ -154,7 +154,7 @@ export const guidesData: GuideData[] = [
     title: "Best Running Shoes for Bad Knees & Knee Pain",
     description: "Compare running shoes for bad knees by fit, cushioning, stability, and surface, plus what footwear can and cannot change.",
     readTime: 11,
-    lastModified: "2026-07-29",
+    lastModified: "2026-12-08",
   },
   {
     slug: "front-knee-tightness-after-activity",
@@ -240,7 +240,7 @@ export const guidesData: GuideData[] = [
     title: "Smart Knee Massagers: Do They Work? (Breakdown)",
     description: "A non-medical breakdown of smart knee massager features, user experiences, and realistic expectations for 2026.",
     readTime: 11,
-    lastModified: "2026-02-25",
+    lastModified: "2026-12-08",
   },
   {
     slug: "knee-warmth-daily-comfort",
@@ -346,7 +346,7 @@ export const guidesData: GuideData[] = [
     title: "Knee Pain and Stiffness After Sitting: Why Standing Up Hurts",
     description: "Learn why knees feel stiff after sitting, why standing up or the first few steps can hurt, and which chair, movement, and warning signs matter.",
     readTime: 18,
-    lastModified: "2026-07-29",
+    lastModified: "2026-12-08",
   },
   {
     slug: "knee-pain-after-long-walks",

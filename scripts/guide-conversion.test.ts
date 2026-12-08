@@ -17,9 +17,6 @@ const targets = [
   "knee-compression-sleeve-sizing-guide",
 ];
 const videoTargets = [
-  "heated-knee-massager-fit",
-  "knee-massager-modes-heat-vibration-compression",
-  "knee-massager-limited-hand-strength",
   "flying-with-rechargeable-knee-massager",
   "tens-unit-vs-knee-massager",
   "gifts-for-parents-with-knee-pain",

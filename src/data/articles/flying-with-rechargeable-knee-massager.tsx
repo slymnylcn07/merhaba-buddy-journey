@@ -38,5 +38,5 @@ export const guide: ArticleExport = {cta: "", article: {
 
 <figure><img loading="lazy" decoding="async" className="w-full rounded-xl" src={photo2} alt="A rechargeable knee device of the kind that needs a battery label check" /></figure></section>
 
-<p>Related reading: <Link to="/guides/knee-pain-after-flights">Knee pain after flights</Link>. For a closer look, see <Link to="/guides/clean-heated-knee-wrap">How to Clean a Heated Knee Wrap Safely</Link>.</p>
+<p>Related reading: <Link to="/guides/knee-pain-after-flights">Knee pain after flights</Link>; <Link to="/guides/clean-heated-knee-wrap">How to Clean a Heated Knee Wrap Safely</Link>.</p>
 </> }};

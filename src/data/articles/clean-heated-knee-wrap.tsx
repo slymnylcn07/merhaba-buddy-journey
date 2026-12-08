@@ -37,5 +37,5 @@ export const guide: ArticleExport = {cta: "", article: {
 
 <figure><img loading="lazy" decoding="async" className="w-full rounded-xl" src={photo2} alt="Heated wrap with textile and powered components" /></figure></section>
 
-<p>Related reading: <Link to="/guides/infrared-vs-heating-pads">Infrared vs heating pads</Link>. For a closer look, see <Link to="/guides/knee-massager-limited-hand-strength">Putting On a Knee Massager With Limited Hand Strength</Link>.</p>
+<p>Related reading: <Link to="/guides/infrared-vs-heating-pads">Infrared vs heating pads</Link>; <Link to="/guides/gifts-for-parents-with-knee-pain">Practical Gifts for Parents With Knee Pain: Comfort, Easy Use, and Thoughtful Choices</Link>.</p>
 </> }};

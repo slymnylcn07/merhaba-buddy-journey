@@ -37,5 +37,5 @@ export const guide: ArticleExport = {cta: "", article: {
 
 <figure><img loading="lazy" decoding="async" className="w-full rounded-xl" src={photo2} alt="Maintained snow-covered trail" /></figure></section>
 
-<p>Related reading: <Link to="/guides/knee-pain-after-standing">Knee pain after standing</Link>. For a closer look, see <Link to="/guides/ice-cleats-vs-winter-boots-sidewalks">Ice Cleats vs Winter Boots for Icy Sidewalks</Link>.</p>
+<p>Related reading: <Link to="/guides/knee-pain-after-standing">Knee pain after standing</Link>; <Link to="/guides/ice-cleats-vs-winter-boots-sidewalks">Ice Cleats vs Winter Boots for Icy Sidewalks</Link>.</p>
 </> }};

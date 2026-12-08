@@ -1,3 +1,4 @@
+import winterDetail40 from "@/assets/article-photos/winter-details/walking-pad-belt-length-width.webp";
 import { Link } from "react-router-dom";
 import type { ArticleExport } from "./types";
 import heroImage from "@/assets/guide-thumbnails/next-15/walking-pad-knee-pain-hero.webp";
@@ -21,7 +22,7 @@ export const walkingPadKneePain: ArticleExport = {
     nextTitle: "Knee Pain After Long Walks",
     heroImage,
     publishedDate: "August 30, 2026",
-    lastUpdated: "August 30, 2026",
+    lastUpdated: "December 8, 2026",
     faqs: [
   {
     "question": "Can a walking pad cause knee pain?",
@@ -124,6 +125,9 @@ export const walkingPadKneePain: ArticleExport = {
 
         <h2>Choose a pace that allows your own stride</h2>
         <p>There is no single knee-friendly walking-pad speed. The useful speed is one at which you can stay centered, place your feet naturally, and stop safely. Begin slowly enough to learn the controls, then assess whether the pace feels smooth. Very slow walking can also feel artificial; simply choosing the smallest number on the display is not a complete solution.</p>
+        <h3>Measure the walking surface, not the frame</h3>
+        <p>The advertised machine width can include rails and casing. Mark out the usable belt length and width beneath your desk while the machine is off. Does the keyboard position pull you toward the front edge? At a supervised demonstration or permitted trial, check your natural stride without typing first. If you must keep watching the edge, do not speed up to compensate.</p>
+        <figure className="my-6"><img src={winterDetail40} alt="Measuring the moving belt of a walking pad between its fixed side rails" loading="lazy" decoding="async" className="w-full rounded-xl" /></figure>
         <p>Watch for reaching a foot far ahead to keep up, repeatedly clipping the front cover, shuffling to avoid the rear edge, or narrowing your steps because the belt feels cramped. Those observations identify a setup or space problem. They do not prove a particular tissue is being damaged. Avoid imposing a precise cadence or deliberately forcing a new foot strike while simultaneously adapting to desk work.</p>
         <p>A brief side-view recording can be useful if it is safe to arrange with the belt stopped first. Compare a short walk without keyboard use with a short walk while typing. If typing changes your position dramatically, reduce the walking demand of that task. Do not watch your feet continuously while walking, since that may itself create a new posture problem.</p>
         <figure className="my-8"><img src={photo2} width={1536} height={1024} alt="Close view of natural steps centered on a flat under-desk walking belt" className="h-auto w-full rounded-3xl" loading="lazy" decoding="async" /><figcaption className="mt-3 text-sm text-muted-foreground">Look for comfortable foot clearance and a natural step, not a forced stride length or cadence.</figcaption></figure>

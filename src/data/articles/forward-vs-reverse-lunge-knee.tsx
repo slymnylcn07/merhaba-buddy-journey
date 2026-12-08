@@ -37,5 +37,5 @@ export const guide: ArticleExport = {cta: "", article: {
 
 <figure><img loading="lazy" decoding="async" className="w-full rounded-xl" src={photo2} alt="Knee flexion during a lowering movement" /></figure></section>
 
-<p>Related reading: <Link to="/guides/deadlift-knee-pain">Deadlift knee pain</Link>. For a closer look, see <Link to="/guides/wall-sit-vs-spanish-squat">Wall Sit vs Spanish Squat: Two Different Setups</Link>.</p>
+<p>Related reading: <Link to="/guides/deadlift-knee-pain">Deadlift knee pain</Link>; <Link to="/guides/spanish-squat-patellar-tendon">Spanish Squat for Patellar Tendon Pain: How and When to Use It</Link>.</p>
 </> }};

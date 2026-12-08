@@ -39,5 +39,5 @@ export const guide: ArticleExport = {cta: "", article: {
 
 <figure><img loading="lazy" decoding="async" className="w-full rounded-xl" src={photo2} alt="Four knee views comparing a meniscus joint-line pattern with MCL, IT band and patellofemoral pain regions" /></figure></section>
 <WinterWorksheet kind="map" />
-<p>Related reading: <Link to="/guides/meniscus-knee-pain-location-chart">Meniscus knee pain location chart</Link>. For a closer look, see <Link to="/guides/where-is-knee-joint-line">Where Is the Knee Joint Line? Inner and Outer Landmarks</Link>.</p>
+<p>Related reading: <Link to="/guides/meniscus-knee-pain-location-chart">Meniscus knee pain location chart</Link>.</p>
 </> }};

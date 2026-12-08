@@ -37,5 +37,5 @@ export const guide: ArticleExport = {cta: "", article: {
 
 <figure><img loading="lazy" decoding="async" className="w-full rounded-xl" src={photo2} alt="Three realistic care pathways after knee injury showing urgent trauma, prompt assessment for swelling and a milder improving pattern being monitored" /></figure></section>
 
-<p>Related reading: <Link to="/guides/knee-injury-symptom-chart">Knee injury symptom chart</Link>. For a closer look, see <Link to="/guides/joint-space-narrowing-knee-xray">Joint Space Narrowing on a Knee X-Ray: What It Means</Link>.</p>
+<p>Related reading: <Link to="/guides/knee-injury-symptom-chart">Knee injury symptom chart</Link>; <Link to="/guides/knee-osteoarthritis-vs-rheumatoid-arthritis">Knee Osteoarthritis vs. Rheumatoid Arthritis: Symptoms, Tests, and Treatment Differences</Link>.</p>
 </> }};

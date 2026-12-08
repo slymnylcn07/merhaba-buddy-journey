@@ -37,5 +37,5 @@ export const guide: ArticleExport = {cta: "", article: {
 
 <figure><img loading="lazy" decoding="async" className="w-full rounded-xl" src={photo2} alt="FlexiKnee positioned around the knee during an at-home comfort routine" /></figure></section>
 
-<p>Related reading: <Link to="/guides/tens-unit-knee-pain">Tens unit knee pain</Link>. For a closer look, see <Link to="/guides/knee-massager-modes-heat-vibration-compression">Knee Massager Modes: Heat, Vibration or Air Compression?</Link>.</p>
+<p>Related reading: <Link to="/guides/tens-unit-knee-pain">Tens unit knee pain</Link>; <Link to="/guides/smart-knee-massagers-breakdown">Smart Knee Massagers: Do They Actually Work? A Non-Medical Breakdown</Link>.</p>
 </> }};

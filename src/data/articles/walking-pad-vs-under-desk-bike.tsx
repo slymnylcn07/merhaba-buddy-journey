@@ -42,5 +42,5 @@ export const guide: ArticleExport = {cta: "", article: {
 <p>Suppose the pad fits between the desk legs, but reaching the mouse brings you close to the front cover each time. That is not solved by buying a wider belt alone. Move the input devices within comfortable reach during a stopped setup check, then decide whether desk walking suits that task. Alternatively, suppose the pedal machine fits under the desktop but the chair rolls backward. Holding onto the desk to avoid moving steals the hands you wanted free for work. Solve the chair and floor compatibility before treating the bike as a successful option.</p>
 <p>Ask a vendor for usable dimensions in the assembled position, the maximum pedal height, and the clearance required by the manual. Return shipping matters for a heavy device if a showroom trial is unavailable. A device that folds very small for storage still needs its full operating and exit space each time it is used.</p>
 </section>
-<p>Related reading: <Link to="/guides/walking-pad-knee-pain">Walking pad knee pain</Link>. For a closer look, see <Link to="/guides/walking-pad-belt-length-width">Walking Pad Belt Length and Width: A Home Fit Check</Link>.</p>
+<p>Related reading: <Link to="/guides/walking-pad-knee-pain">Walking pad knee pain</Link>.</p>
 </> }};

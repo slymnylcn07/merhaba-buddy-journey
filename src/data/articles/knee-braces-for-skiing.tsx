@@ -1,3 +1,4 @@
+import winterDetail4 from "@/assets/article-photos/winter-details/knee-brace-ski-boot-fit.webp";
 import { Link } from "react-router-dom";
 import { ArticleTable } from "@/components/ArticleTable";
 import type { ArticleExport } from "./types";
@@ -14,7 +15,9 @@ export const kneeBracesForSkiing: ArticleExport = { cta: "", article: {
   metaTitle: "Knee Braces for Skiing: Sleeves, Hinges & Fit",
   metaDescription: "Compare ski knee sleeves and functional braces, understand the evidence limits, and check clothing, boot clearance and fit before heading to the slopes.",
   seoTags: "knee braces for skiing, ski knee brace, compression sleeve skiing, hinged knee brace skiing, ACL brace skiing",
-  publishedDate: "October 6, 2026", lastUpdated: "October 6, 2026", medicalReviewPending: false, medicalReviewDate: "2026-10-06", heroImage,
+  publishedDate: "October 6, 2026",
+  lastUpdated: "December 8, 2026",
+  medicalReviewPending: false, medicalReviewDate: "2026-10-06", heroImage,
   nextSlug: "knee-pain-after-skiing", nextTitle: "Knee Pain After Skiing",
   faqs: [
     { question: "Will a knee brace prevent a skiing injury?", answer: "No brace guarantees prevention. Research in selected injured or reconstructed knees cannot establish protection for every recreational skier. Technique, conditions, fatigue, equipment and individual readiness remain important." },
@@ -64,6 +67,9 @@ export const kneeBracesForSkiing: ArticleExport = { cta: "", article: {
 
     <h2>Check fit with the whole clothing and boot system</h2>
     <p>A brace fitting is not finished when its circumference falls inside a size chart. Follow the manufacturer's measurement locations and the fitter's instructions, including any differences between right and left versions. Record the intended strap sequence so that you can reproduce the setup rather than improvising on the first morning in the resort.</p>
+        <h3>Where does the boot cuff meet the brace?</h3>
+        <p>At the rental counter, bring the socks and base layer you will actually ski in. With the boot fastened normally, note whether a shell edge meets a hinge, a strap buckle, or simply a fold of trouser fabric. These are different fitting problems. Show the contact point to the fitter; do not loosen the boot or remove a prescribed brace part to make the stack fit.</p>
+        <figure className="my-6"><img src={winterDetail4} alt="A knee brace hinge and ski boot cuff on the same leg" loading="lazy" decoding="async" className="w-full rounded-xl" /></figure>
     <p>Bring the thermal layer, ski trousers and boots you expect to use. The approved arrangement may depend on the particular brace, so do not follow a universal internet rule about always wearing it over or under clothing. Fabric folds, thick seams and a tight trouser leg can alter pressure or make a previously comfortable setup difficult to manage.</p>
     <p>Check where the lower brace ends relative to the boot cuff, especially during the movements your fitter asks you to try. Contact between components, rubbing or a restricted position deserves attention before you ski. Do not cut, bend or alter a frame to make it fit. Ask whether a different size, configuration or product is appropriate.</p>
     <figure><img src={photo2} alt="Skier discussing a knee brace and ski boot with a fitting professional" width="1672" height="941" loading="lazy" decoding="async" /><figcaption>Discuss the intended layers and boot clearance during a fitting, before travelling.</figcaption></figure>

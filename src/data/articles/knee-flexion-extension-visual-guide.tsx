@@ -38,5 +38,5 @@ export const guide: ArticleExport = {cta: "", article: {
 
 <figure><img loading="lazy" decoding="async" className="w-full rounded-xl" src={photo2} alt="Illustration of the knee moving into flexion" /></figure></section>
 
-<p>Related reading: <Link to="/guides/knee-mobility-after-50">Knee mobility after 50</Link>. For a closer look, see <Link to="/guides/five-times-vs-thirty-second-chair-stand">Five Times Sit-to-Stand vs the 30-Second Chair Stand</Link>.</p>
+<p>Related reading: <Link to="/guides/knee-mobility-after-50">Knee mobility after 50</Link>; <Link to="/guides/thirty-second-chair-stand-test">30-Second Chair Stand Test: What Your Result Can and Cannot Tell You</Link>.</p>
 </> }};

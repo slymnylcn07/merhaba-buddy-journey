@@ -37,5 +37,5 @@ export const guide: ArticleExport = {cta: "", article: {
 
 <figure><img loading="lazy" decoding="async" className="w-full rounded-xl" src={photo2} alt="Gym staff explaining a recumbent bike seat adjustment and low entry path before use" /></figure></section>
 
-<p>Related reading: <Link to="/guides/recumbent-vs-upright-bike-knees">Recumbent vs upright bike knees</Link>. For a closer look, see <Link to="/guides/chair-height-easier-sit-to-stand">Choosing a Chair for Easier Sit-to-Stand</Link>.</p>
+<p>Related reading: <Link to="/guides/recumbent-vs-upright-bike-knees">Recumbent vs upright bike knees</Link>; <Link to="/guides/knee-pain-getting-up-after-sitting">Knee Pain and Stiffness After Sitting: Why Standing Up Hurts</Link>.</p>
 </> }};

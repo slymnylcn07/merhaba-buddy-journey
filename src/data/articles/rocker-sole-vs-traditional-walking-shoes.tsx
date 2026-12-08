@@ -37,5 +37,5 @@ export const guide: ArticleExport = {cta: "", article: {
 
 <figure><img loading="lazy" decoding="async" className="w-full rounded-xl" src={photo2} alt="Runner testing heel security and platform stability on a stationary treadmill" /></figure></section>
 
-<p>Related reading: <Link to="/guides/can-running-shoes-cause-knee-pain">Can running shoes cause knee pain</Link>. For a closer look, see <Link to="/guides/running-shoe-outsole-midsole-wear">Are Your Running Shoes Worn Out? A Visual Wear Check</Link>.</p>
+<p>Related reading: <Link to="/guides/can-running-shoes-cause-knee-pain">Can running shoes cause knee pain</Link>.</p>
 </> }};

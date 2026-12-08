@@ -1,3 +1,4 @@
+import winterDetail47 from "@/assets/article-photos/winter-details/chair-height-easier-sit-to-stand.webp";
 import { Link } from "react-router-dom";
 import { InfoBox } from "@/components/ArticleCallouts";
 import type { ArticleExport } from "./types";
@@ -22,7 +23,7 @@ export const kneePainGettingUpAfterSitting: ArticleExport = {
       "Why do knees hurt or feel stiff after sitting? Learn about standing from a chair, first-step pain, symptoms that ease with walking, tips, and warning signs.",
     heroImage,
     publishedDate: "March 2, 2026",
-    lastUpdated: "July 29, 2026",
+    lastUpdated: "December 8, 2026",
     nextSlug: "knee-tightness-without-pain",
     nextTitle: "Knee Tightness Without Pain",
     seoTags:
@@ -279,6 +280,9 @@ export const kneePainGettingUpAfterSitting: ArticleExport = {
         </InfoBox>
 
         <h2>Knee Pain When Getting Up From a Chair, Sofa, or Desk</h2>
+        <h3>Measure the chair with someone sitting in it</h3>
+        <p>Compare the seat you struggle with against one you can comfortably leave. A soft cushion may start at the same height but sink much lower. Note usable seat depth, whether your feet reach the floor, and whether the armrests are within reach before you lean forward. Loose cushions or improvised blocks can shift; ask about compatible modifications instead.</p>
+        <figure className="my-6"><img src={winterDetail47} alt="Comparing seated hip and knee position on a soft sofa and a firm chair" loading="lazy" decoding="async" className="w-full rounded-xl" /></figure>
 
         <h3>Low or Soft Seats</h3>
         <p>

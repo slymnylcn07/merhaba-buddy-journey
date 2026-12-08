@@ -38,5 +38,5 @@ export const guide: ArticleExport = {cta: "", article: {
 
 <figure><img loading="lazy" decoding="async" className="w-full rounded-xl" src={photo2} alt="Car seat position showing a comfortably bent knee reaching the pedals" /></figure></section>
 
-<p>Related reading: <Link to="/guides/knee-pain-after-car-rides">Knee pain after car rides</Link>. For a closer look, see <Link to="/guides/chair-height-easier-sit-to-stand">Choosing a Chair for Easier Sit-to-Stand</Link>.</p>
+<p>Related reading: <Link to="/guides/knee-pain-after-car-rides">Knee pain after car rides</Link>; <Link to="/guides/knee-pain-getting-up-after-sitting">Knee Pain and Stiffness After Sitting: Why Standing Up Hurts</Link>.</p>
 </> }};

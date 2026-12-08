@@ -1,3 +1,4 @@
+import winterDetail24 from "@/assets/article-photos/winter-details/running-shoe-outsole-midsole-wear.webp";
 import { Link } from "react-router-dom";
 import type { ArticleExport } from "./types";
 import heroImage from "@/assets/guide-thumbnails/wave-3-66-70/can-running-shoes-cause-knee-pain-hero.webp";
@@ -34,7 +35,7 @@ export const canRunningShoesCauseKneePain: ArticleExport = {
       "Learn how new or worn running shoes may affect knee pain. Compare fit, heel drop, cushioning and stability, then use a simple shoe test.",
     heroImage,
     publishedDate: "August 29, 2026",
-    lastUpdated: "August 29, 2026",
+    lastUpdated: "December 8, 2026",
     nextSlug: "best-running-shoes-knee-pain",
     nextTitle: "Best Running Shoes for Bad Knees and Knee Pain",
     seoTags:
@@ -436,6 +437,9 @@ export const canRunningShoesCauseKneePain: ArticleExport = {
         <p>
           Worn footwear can be part of the pattern, but mileage alone is not a diagnosis. Runner weight, surface, gait, shoe construction, weather, rotation, and use outside running all change how a shoe ages. A universal replacement number can retire a perfectly functional pair early or keep a visibly unstable pair in service too long.
         </p>
+        <h3>Photograph three views before blaming the outsole</h3>
+        <p>Place both shoes on level ground. Photograph the heels from behind, the midsoles from the side and the tread from underneath. The three views distinguish a tilted heel, a persistent midsole lean and a smooth patch of tread. Date the photos so you can compare the same pair later; none of these marks alone establishes the cause of knee pain.</p>
+        <figure className="my-6"><img src={winterDetail24} alt="Outsole wear on one shoe beside the creased midsole of another" loading="lazy" decoding="async" className="w-full rounded-xl" /></figure>
 
         <figure className="my-8">
           <picture>

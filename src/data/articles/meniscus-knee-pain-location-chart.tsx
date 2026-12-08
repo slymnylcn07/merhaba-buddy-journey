@@ -1,3 +1,4 @@
+import winterDetail3 from "@/assets/article-photos/winter-details/where-is-knee-joint-line.webp";
 import { Link } from "react-router-dom";
 import type { ArticleExport } from "./types";
 import heroImage from "@/assets/guide-thumbnails/wave-3-61-65/meniscus-knee-pain-location-chart.jpg";
@@ -23,7 +24,7 @@ export const meniscusKneePainLocationChart: ArticleExport = {
       "Use a meniscus knee pain location chart to compare medial, lateral and back joint-line pain, swelling, catching, locking and common mimics.",
     heroImage,
     publishedDate: "August 29, 2026",
-    lastUpdated: "August 29, 2026",
+    lastUpdated: "December 8, 2026",
     nextSlug: "hip-to-knee-pain-location-chart",
     nextTitle: "Hip-to-Knee Pain Location Chart",
     seoTags:
@@ -122,6 +123,9 @@ export const meniscusKneePainLocationChart: ArticleExport = {
         <p>
           The joint line is the narrow gap where the femur meets the tibia. On a relaxed knee, a clinician can feel along the medial and lateral edges of that gap. The medial and lateral menisci are wedge-shaped fibrocartilage structures inside it. They help distribute load, contribute to joint stability, and move slightly as the knee bends and straightens.
         </p>
+        <h3>Which side of the joint line do you mean?</h3>
+        <p>On a diagram facing you, the person’s right knee is on your left. Describe the landmark on your own body instead: “right knee, side facing my other leg, level with the joint.” If you are taking a photo to discuss at an appointment, include part of the thigh and shin for orientation. Point to the area without digging for a painful spot.</p>
+        <figure className="my-6"><img src={winterDetail3} alt="Clinician pointing to the inside of a seated patient's bent knee" loading="lazy" decoding="async" className="w-full rounded-xl" /></figure>
         <p>
           Because the meniscus is inside the joint, people often describe the pain as deep rather than on the skin. The sore area may be easiest to find with the knee slightly bent. Tenderness exactly along the line is one examination clue, but it is not specific enough to diagnose a tear. Osteoarthritis and nearby ligament injuries can create the same finding.
         </p>

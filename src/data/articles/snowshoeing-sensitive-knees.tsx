@@ -37,5 +37,5 @@ export const guide: ArticleExport = {cta: "", article: {
 
 <figure><img loading="lazy" decoding="async" className="w-full rounded-xl" src={photo2} alt="Snowshoe frames with other winter equipment at a trailhead" /></figure></section>
 
-<p>Related reading: <Link to="/guides/best-hiking-poles-bad-knees">Best hiking poles bad knees</Link>. For a closer look, see <Link to="/guides/trekking-poles-downhill-technique">Using Trekking Poles Downhill: Length and Placement</Link>.</p>
+<p>Related reading: <Link to="/guides/best-hiking-poles-bad-knees">Best hiking poles bad knees</Link>.</p>
 </> }};

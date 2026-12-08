@@ -37,5 +37,5 @@ export const guide: ArticleExport = {cta: "", article: {
 
 <figure><img loading="lazy" decoding="async" className="w-full rounded-xl" src={photo2} alt="Side view of the kneecap between thigh and shin" /></figure></section>
 
-<p>Related reading: <Link to="/guides/jumpers-knee-basketball">Jumpers knee basketball</Link>. For a closer look, see <Link to="/guides/knee-ligament-map-acl-mcl-lcl-pcl">Knee Ligament Map: ACL, MCL, LCL and PCL</Link>.</p>
+<p>Related reading: <Link to="/guides/jumpers-knee-basketball">Jumpers knee basketball</Link>; <Link to="/guides/knee-injury-symptom-chart">Knee Injury Symptom Chart: Ligament, Meniscus, Tendon, and Bone Patterns</Link>.</p>
 </> }};

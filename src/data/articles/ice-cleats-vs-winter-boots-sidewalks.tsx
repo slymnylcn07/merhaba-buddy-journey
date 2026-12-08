@@ -37,5 +37,5 @@ export const guide: ArticleExport = {cta: "", article: {
 
 <figure><img loading="lazy" decoding="async" className="w-full rounded-xl" src={photo2} alt="Outdoor winter boots on a drying tray separated from clean house slippers on a dry shelf" /></figure></section>
 
-<p>Related reading: <Link to="/guides/indoor-vs-outdoor-slippers-winter">Indoor vs outdoor slippers winter</Link>. For a closer look, see <Link to="/guides/snow-shoveling-sensitive-knees">Snow Shoveling With Sensitive Knees: Push, Lift and Turn</Link>.</p>
+<p>Related reading: <Link to="/guides/indoor-vs-outdoor-slippers-winter">Indoor vs outdoor slippers winter</Link>; <Link to="/guides/snow-shoveling-sensitive-knees">Snow Shoveling With Sensitive Knees: Push, Lift and Turn</Link>.</p>
 </> }};

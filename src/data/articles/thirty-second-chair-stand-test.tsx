@@ -1,3 +1,4 @@
+import winterDetail42 from "@/assets/article-photos/winter-details/five-times-vs-thirty-second-chair-stand.webp";
 import { Link } from "react-router-dom";
 import type { ArticleExport } from "./types";
 import heroImage from "@/assets/guide-thumbnails/further-15/thirty-second-chair-stand-test-hero.webp";
@@ -14,7 +15,7 @@ metaTitle: "30-Second Chair Stand Test: Instructions, Norms & Limits",
 metaDescription: "Understand the 30-second chair stand test, CDC reference cutoffs, chair setup, arm-use rules and why knee pain or a changed protocol affects interpretation.",
 seoTags: "30 second chair stand test, 30 second chair stand test norms, sit to stand test 30 seconds, chair stand test knee pain, 30 sec chair stand test",
 publishedDate: "August 30, 2026",
-lastUpdated: "August 30, 2026",
+lastUpdated: "December 8, 2026",
 nextSlug: "seated-knee-exercises-limited-mobility",
 nextTitle: "Seated Knee Exercises for Limited Mobility",
 faqs: [
@@ -123,6 +124,9 @@ content: (<>
 <p>If an adapted chair height or arm support is necessary for safety, record the adaptation and follow an appropriate modified measure. Do not compare that result directly with the standard table as though nothing changed. Adaptation can be clinically useful precisely because it makes a task possible, but it changes what the number means.</p>
 <h2>Thirty seconds is not the same as five repetitions</h2>
 <p>The five-times sit-to-stand test usually measures the time required to complete five repetitions under its own instructions. The 30-second test fixes the time and counts repetitions. Both involve chairs, but their scoring, pace, and reference values differ. A time of twelve seconds cannot be translated into a standard thirty-second count by simple multiplication.</p>
+        <h3>Read the units before comparing two scores</h3>
+        <p>“Fourteen stands” and “twelve seconds for five stands” cannot be ranked against each other. One test fixes the time; the other fixes the count. In a log, put the test name, result with units, chair and use of arms on the same line. An easier transfer using armrests can matter in daily life without being a comparable hands-free test score.</p>
+        <figure className="my-6"><img src={winterDetail42} alt="Stopwatch on a straight-backed armless chair set against a wall" loading="lazy" decoding="async" className="w-full rounded-xl" /></figure>
 <p>Other assessments, such as the Timed Up and Go, include walking and turning in addition to a chair transfer. Those added tasks answer different functional questions. A clinician may combine measures when a single count does not explain a person's difficulty with everyday mobility.</p>
 <p>When reading a result online, check the exact test name, chair height, arm rule, and population. Many social-media comparisons omit these details. Without them, a dramatic claim about your fitness age or expected lifespan may rest on numbers that were never intended for that purpose.</p>
 <h2>How much change is meaningful?</h2>

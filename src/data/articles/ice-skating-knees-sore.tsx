@@ -37,5 +37,5 @@ export const guide: ArticleExport = {cta: "", article: {
 
 <figure><img loading="lazy" decoding="async" className="w-full rounded-xl" src={photo2} alt="Skates at a winter recreation center" /></figure></section>
 
-<p>Related reading: <Link to="/guides/knee-pain-after-exercise">Knee pain after exercise</Link>. For a closer look, see <Link to="/guides/knee-pain-appointment-checklist">Knee Pain Appointment Checklist: Stairs, Squats and Sitting</Link>.</p>
+<p>Related reading: <Link to="/guides/knee-pain-after-exercise">Knee pain after exercise</Link>; <Link to="/guides/knee-pain-appointment-checklist">Knee Pain Appointment Checklist: Stairs, Squats and Sitting</Link>.</p>
 </> }};

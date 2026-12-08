@@ -37,5 +37,5 @@ export const guide: ArticleExport = {cta: "", article: {
 
 <figure><img loading="lazy" decoding="async" className="w-full rounded-xl" src={photo2} alt="Skier resting at the lodge while reviewing a simple note of runs, symptoms, and next-day plans" /></figure></section>
 
-<p>Related reading: <Link to="/guides/knee-pain-after-skiing">Knee pain after skiing</Link>. For a closer look, see <Link to="/guides/snowshoeing-sensitive-knees">Snowshoeing With Sensitive Knees: Terrain and Stride</Link>.</p>
+<p>Related reading: <Link to="/guides/knee-pain-after-skiing">Knee pain after skiing</Link>; <Link to="/guides/snowshoeing-sensitive-knees">Snowshoeing With Sensitive Knees: Terrain and Stride</Link>.</p>
 </> }};

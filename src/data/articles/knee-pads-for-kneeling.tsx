@@ -1,3 +1,4 @@
+import winterDetail49 from "@/assets/article-photos/winter-details/gardening-kneeling-bench-stool-raised-bed.webp";
 import { Link } from "react-router-dom";
 import type { ArticleExport } from "./types";
 import heroImage from "@/assets/guide-thumbnails/further-15/knee-pads-for-kneeling-hero.webp";
@@ -19,7 +20,7 @@ export const kneePadsForKneeling: ArticleExport = {
     seoTags: "knee pads for kneeling, gardening knee pads, knee pads for work, kneeling pad, gel knee pads, foam knee pads, flooring knee pads, leather knee pads, knee protection gardening",
     heroImage,
     publishedDate: "August 30, 2026",
-    lastUpdated: "August 30, 2026",
+    lastUpdated: "December 8, 2026",
     nextSlug: "knee-pain-when-kneeling", nextTitle: "Knee Pain When Kneeling",
     faqs: [
       { question: "Are gel knee pads better than foam?", answer: "Not automatically. Padding shape, thickness under load, stability, and fit matter alongside the material. Try the pad on the intended surface rather than choosing from the word gel alone." },
@@ -77,6 +78,9 @@ export const kneePadsForKneeling: ArticleExport = {
 
       <h2>Gardening: change the height of the task</h2>
       <p>Before settling onto the pad, bring tools, plants, and water within a comfortable reach. Repeatedly stretching across a bed can turn a short kneeling job into sustained awkward work. Move around the bed rather than twisting on planted knees to reach its far edge. Keeping supplies close also reduces the number of difficult floor-to-standing transitions.</p>
+        <h3>Kneeling bench, stool or raised bed?</h3>
+        <p>Follow one task all the way through, including standing up and moving to the next plant. A stool avoids direct kneecap contact but still requires getting down to a low seat. A raised bed reduces that transfer only if you can reach the planting area without a long lean. Try the working height and reach on firm ground before choosing equipment.</p>
+        <figure className="my-6"><img src={winterDetail49} alt="Garden kneeler, stool and raised bed viewed together at working height" loading="lazy" decoding="async" className="w-full rounded-xl" /></figure>
       <p>Raised containers, a stable stool, or a longer-handled tool may let you complete part of the job without kneeling at all. The Arthritis Foundation highlights adapting tools and work positions for joint comfort. The best setup may therefore include padding for a few moments and a different position for the rest of the task.</p>
       <p>Outdoor ground is not as predictable as a showroom floor. Check for stones, roots, moisture, and uneven support before lowering yourself. A small portable pad can tip or slide if placed across a raised edge. Keep a practical route back to standing and avoid gardening alone in a position you are unsure you can leave safely.</p>
 
