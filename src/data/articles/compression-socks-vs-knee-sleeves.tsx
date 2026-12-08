@@ -20,7 +20,7 @@ export const compressionSocksVsKneeSleeves: ArticleExport = {
     metaDescription: "Compare compression socks and knee sleeves by coverage, purpose, fit, travel use, and safety. Learn why neither can substitute for prescribed medical hosiery.",
     heroImage,
     publishedDate: "August 30, 2026",
-    lastUpdated: "August 30, 2026",
+    lastUpdated: "December 8, 2026",
     nextSlug: "knee-compression-sleeve-sizing-guide",
     nextTitle: "Knee Compression Sleeve Sizing Guide",
     seoTags: "compression socks vs knee sleeves, compression socks or knee sleeve, knee high compression socks knee pain, compression socks for knee pain, knee sleeve vs compression stocking, compression socks men women sizing, can you wear compression socks with knee sleeves, compression socks knee support, calf compression vs knee compression",
@@ -91,6 +91,8 @@ export const compressionSocksVsKneeSleeves: ArticleExport = {
         <figure className="my-8"><img src={photo3} alt="Hands measuring a calf with a flexible tape while the adult is seated" loading="lazy" width="1536" height="1024" className="w-full rounded-2xl" /><figcaption className="mt-2 text-sm text-muted-foreground">Follow the chart's exact measuring points. Sock and sleeve measurements are not interchangeable.</figcaption></figure>
         <h2>Check the fit during ordinary movement</h2>
         <p>A correctly positioned sock should have its heel section aligned with your heel and the fabric distributed smoothly. A sleeve should stay centered according to its instructions without a bulky fold behind the knee. Sit, stand, and take a few comfortable steps when safe. A garment that seems fine while standing still may bunch or roll when you bend the joint.</p>
+        <h3>Putting socks on when you cannot easily reach your feet</h3>
+        <p>For the foot, prepare the stocking up to its heel pocket before trying to pull the leg portion upward. Seat your heel in that pocket; then ease the fabric up in stages and smooth folds rather than tugging the top band. If reaching the heel is the difficult step, ask a fitter to demonstrate a stocking frame with your particular garment. See the <a href="https://www.oxfordhealth.nhs.uk/wp-content/uploads/2015/08/Oxfordshire-Compression-Hosiery-booklet-FINAL_review-with-SG-A4-4-1-16-2.pdf#page=19">six-step photographic fitting sequence from Oxford Health NHS</a>.</p>
         <p>Do not roll down the top of a long sock or fold a sleeve to shorten it. That concentrates fabric and changes the fit. Repeated slipping may reflect the wrong size, wrong length, worn material, or a shape mismatch. Pulling the garment tighter every few minutes does not solve the underlying problem. Ask the supplier to review it, especially when it was medically prescribed.</p>
         <p>Remove the garment for new pain, tingling, numbness, coldness, unusual color change, or skin damage, and seek advice. Persistent marks, rubbing, or blisters also deserve a fit review. People with reduced sensation may not receive a reliable pain warning, which is one reason professional assessment matters. A painful garment is not evidence that the compression is working more effectively.</p>
         <h2>Can you wear both together?</h2>

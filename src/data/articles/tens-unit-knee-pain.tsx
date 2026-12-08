@@ -24,7 +24,7 @@ export const tensUnitKneePain: ArticleExport = {
       "Learn how a TENS unit for knee pain works, example pad placement, safe settings, contraindications and what osteoarthritis evidence really shows.",
     heroImage,
     publishedDate: "August 3, 2026",
-    lastUpdated: "August 3, 2026",
+    lastUpdated: "December 8, 2026",
     nextSlug: "cold-therapy-machine-knee",
     nextTitle: "Cold Therapy Machine for the Knee",
     seoTags:
@@ -249,6 +249,8 @@ export const tensUnitKneePain: ArticleExport = {
         <p>
           TENS is not automatically better because it feels more technical. Heat may suit a familiar stiffness pattern, while cold may be chosen for short-term comfort after a clinician-approved situation. The <Link to="/guides/heat-vs-ice-for-knees" className={linkClass}>heat versus ice guide</Link> explains those choices. None of these tools should delay assessment of a hot, red, rapidly swollen, locked, or unstable knee.
         </p>
+        <h3>TENS or a wearable knee massager?</h3>
+        <p>Check what actually touches the skin. A TENS unit sends electrical pulses through electrodes; a comfort wrap may use warmth, vibration or air pressure without delivering TENS. If electrodes or adhesive are difficult to position, ask for a fitting demonstration rather than moving them to a different site. If you were prescribed TENS, a wrap is not an equivalent replacement.</p>
         <p>
           Cost also matters. Include replacement electrodes, batteries, leads, conductive gel if approved, and the time required to set up and clean the device. A wireless model removes dangling leads but does not improve the underlying evidence. Choose convenience only after deciding that an individual trial is safe and produces a useful effect.
         </p>

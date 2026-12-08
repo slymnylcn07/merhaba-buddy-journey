@@ -22,7 +22,7 @@ export const kneeXrayVsMriVsUltrasound: ArticleExport = {
       "Compare knee X-rays, MRI and ultrasound. See what each test can reveal, what it may miss, when contrast is used and why the physical exam matters.",
     heroImage,
     publishedDate: "July 31, 2026",
-    lastUpdated: "July 31, 2026",
+    lastUpdated: "December 8, 2026",
     nextSlug: "osgood-schlatter-adults",
     nextTitle: "Osgood-Schlatter in Adults",
     seoTags:
@@ -217,6 +217,8 @@ export const kneeXrayVsMriVsUltrasound: ArticleExport = {
           It does not use X-rays. The contrast between water, fat, muscle, cartilage, and other tissues allows MRI to
           examine both hard and soft structures within the same study.
         </p>
+        <h3>How to read the findings and impression together</h3>
+        <p><strong>Example wording, not a patient report:</strong> “Small joint effusion. Mild patellar chondrosis.” Effusion means extra fluid in the joint; chondrosis describes a cartilage change, here at the kneecap. Neither tells you which finding caused the symptoms. The findings describe what was visible; the impression summarizes what the radiologist considered important. Bring both sections, and ask which observation fits the timing and location of your symptoms.</p>
 
         <h3>Menisci, ligaments, cartilage, and tendons</h3>
         <p>

@@ -88,6 +88,8 @@ const articleContent = (
     <p>
       Lunges load each leg asymmetrically and require control at the hip, knee, ankle, and foot. Step length and knee angle change patellofemoral demand. A very short step can create more knee flexion in the front leg, while a longer step may change loading during landing and push-off.
     </p>
+        <h3>Forward and reverse lunges: compare the step</h3>
+        <p>In a forward lunge the stepping foot lands in front and you slow your body over it. In a reverse lunge the front foot stays planted while the other steps back. Note which part is uncomfortable: touching down, lowering, or pushing back to standing. Record the side and direction, not just “lunges hurt.” Neither direction is universally easier.</p>
 
     <figure className="my-8">
       <img
@@ -125,6 +127,8 @@ const articleContent = (
     <p>
       The leg press allows high external loads and can encourage a deeper bottom position than you can control. Knee discomfort may increase when the platform comes so close that the pelvis rolls, the knees collapse inward, or the load is lowered quickly. Foot placement changes the relative demand, but there is no universal position that protects every knee.
     </p>
+        <h3>Check the seat before changing the load</h3>
+        <p>Before adding weight, check the seat position, where your feet meet the platform and how far the sled travels before your pelvis begins to roll away from the pad. Ask gym staff to show you the machine stops if unfamiliar. Record the machine and seat setting: the same plate weight on two machines may start you at quite different knee angles.</p>
 
     <figure className="my-8">
       <img
@@ -241,7 +245,7 @@ export const kneeAcheAfterLegWorkouts = {
     metaDescription: "Why do my knees hurt after leg day? Compare squats, lunges, Bulgarian split squats, leg press, inner-knee pain and next-session adjustments.",
     heroImage,
     publishedDate: "March 19, 2026",
-    lastUpdated: "July 29, 2026",
+    lastUpdated: "December 8, 2026",
     content: articleContent,
     sources: [
       {
