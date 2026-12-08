@@ -1,3 +1,4 @@
+import winterDetail16 from "@/assets/article-photos/winter-details/wide-calf-compression-socks-between-sizes.webp";
 import { Link } from "react-router-dom";
 import type { ArticleExport } from "./types";
 import heroImage from "@/assets/guide-thumbnails/next-15/compression-socks-vs-knee-sleeves-hero.webp";
@@ -20,7 +21,7 @@ export const compressionSocksVsKneeSleeves: ArticleExport = {
     metaDescription: "Compare compression socks and knee sleeves by coverage, purpose, fit, travel use, and safety. Learn why neither can substitute for prescribed medical hosiery.",
     heroImage,
     publishedDate: "August 30, 2026",
-    lastUpdated: "August 30, 2026",
+    lastUpdated: "December 8, 2026",
     nextSlug: "knee-compression-sleeve-sizing-guide",
     nextTitle: "Knee Compression Sleeve Sizing Guide",
     seoTags: "compression socks vs knee sleeves, compression socks or knee sleeve, knee high compression socks knee pain, compression socks for knee pain, knee sleeve vs compression stocking, compression socks men women sizing, can you wear compression socks with knee sleeves, compression socks knee support, calf compression vs knee compression",
@@ -86,11 +87,16 @@ export const compressionSocksVsKneeSleeves: ArticleExport = {
         <p>A retail claim such as medical grade should prompt a closer look at the documentation rather than end the decision. Ask what standard, pressure range, sizing procedure, and intended use are described. An online review saying that a garment feels very tight does not verify any of those details. Keep screenshots or packaging information for a pharmacist, orthotist, or clinician if you need help interpreting the product.</p>
         <h2>Measure socks and sleeves differently</h2>
         <p>Use the specific manufacturer's chart. For socks, foot size alone may not be enough: ankle and calf circumference and lower-leg length often matter. Measure at the locations the chart specifies, with the tape level and resting against the skin rather than digging in. If your legs differ, measure both. A larger calf does not necessarily mean you should accept excess fabric around the ankle.</p>
+        <h3>When ankle and calf measurements point to different sizes</h3>
+        <p>Send the brand both measurements rather than averaging them: for example, ankle in its medium range and calf in its large range. Ask whether it offers a wide-calf version for that ankle size and whether leg length matters. A bigger overall size is not the same as more room only at the calf. For prescribed compression, ask the fitter before substituting.</p>
+        <figure className="my-6"><img src={winterDetail16} alt="Measuring tape around the widest part of a calf" loading="lazy" decoding="async" className="w-full rounded-xl" /></figure>
         <p>For a knee sleeve, the requested point may be directly around the knee or a defined distance above or below it. Do not substitute the calf measurement you used for socks. Keep the leg position consistent with the instructions, since bending can change the circumference. The <Link className={linkClass} to="/guides/knee-compression-sleeve-sizing-guide">sleeve sizing guide</Link> walks through that separate process.</p>
         <p>Men's and women's labels may reflect styling, foot proportions, or the sizes offered. They do not replace measurement or determine the correct compression level. A garment advertised for women can still be wrong for a particular woman's calf length; a men's large can still be too narrow at the ankle. Use the actual fit information and ask about made-to-measure options when standard sizes do not match your proportions.</p>
         <figure className="my-8"><img src={photo3} alt="Hands measuring a calf with a flexible tape while the adult is seated" loading="lazy" width="1536" height="1024" className="w-full rounded-2xl" /><figcaption className="mt-2 text-sm text-muted-foreground">Follow the chart's exact measuring points. Sock and sleeve measurements are not interchangeable.</figcaption></figure>
         <h2>Check the fit during ordinary movement</h2>
         <p>A correctly positioned sock should have its heel section aligned with your heel and the fabric distributed smoothly. A sleeve should stay centered according to its instructions without a bulky fold behind the knee. Sit, stand, and take a few comfortable steps when safe. A garment that seems fine while standing still may bunch or roll when you bend the joint.</p>
+        <h3>Putting socks on when you cannot easily reach your feet</h3>
+        <p>For the foot, prepare the stocking up to its heel pocket before trying to pull the leg portion upward. Seat your heel in that pocket; then ease the fabric up in stages and smooth folds rather than tugging the top band. If reaching the heel is the difficult step, ask a fitter to demonstrate a stocking frame with your particular garment. See the <a href="https://www.oxfordhealth.nhs.uk/wp-content/uploads/2015/08/Oxfordshire-Compression-Hosiery-booklet-FINAL_review-with-SG-A4-4-1-16-2.pdf#page=19">six-step photographic fitting sequence from Oxford Health NHS</a>.</p>
         <p>Do not roll down the top of a long sock or fold a sleeve to shorten it. That concentrates fabric and changes the fit. Repeated slipping may reflect the wrong size, wrong length, worn material, or a shape mismatch. Pulling the garment tighter every few minutes does not solve the underlying problem. Ask the supplier to review it, especially when it was medically prescribed.</p>
         <p>Remove the garment for new pain, tingling, numbness, coldness, unusual color change, or skin damage, and seek advice. Persistent marks, rubbing, or blisters also deserve a fit review. People with reduced sensation may not receive a reliable pain warning, which is one reason professional assessment matters. A painful garment is not evidence that the compression is working more effectively.</p>
         <h2>Can you wear both together?</h2>

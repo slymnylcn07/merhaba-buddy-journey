@@ -36,6 +36,7 @@ const videoSlugs = new Set([
   "turkey-trot-run-walk-preparation",
 ]);
 const activeSlugs = new Set([...guidesData, ...recentGuidesData].map(guide => guide.slug));
+const expandedInDecember = new Set(["gifts-for-parents-with-knee-pain", "knee-braces-for-skiing"]);
 const source = (name: string) => readFileSync(new URL(`../${name}`, import.meta.url), "utf8");
 for (const slug of slugs) {
   test(`${slug}: complete body, media, SEO and integration`, () => {
@@ -52,7 +53,7 @@ for (const slug of slugs) {
     assert.ok(count >= 2000, `Only ${count} words, excluding metadata, FAQs and CTAs`);
     assert.doesNotMatch(texts.join(" "), /—|Google Trends|SEO keywords|monthly searches/);
     assert.ok((body.match(/<figure>/g) ?? []).length >= 3);
-    assert.equal((body.match(/<img /g) ?? []).length, 3);
+    assert.equal((body.match(/<img /g) ?? []).length, expandedInDecember.has(slug) ? 4 : 3);
     for (const match of body.matchAll(/from "@\/(assets\/[^"]+)"/g)) {
       const file = new URL(`../src/${match[1]}`, import.meta.url);
       assert.ok(existsSync(file), `Missing image ${match[1]}`);
@@ -77,7 +78,7 @@ for (const slug of slugs) {
     assert.equal(registry.length, 1);
     assert.equal(registry[0].title, body.match(/title: "([^"]+)"/)?.[1]);
     assert.equal(registry[0].publishedDate, "2026-10-06");
-    assert.equal(registry[0].lastModified, "2026-10-06");
+    assert.equal(registry[0].lastModified, expandedInDecember.has(slug) ? "2026-12-08" : "2026-10-06");
     assert.ok(source("src/data/recent-article-loaders.ts").includes(`"${slug}":`));
     assert.ok(source("src/data/guide-thumbnail-loaders.ts").includes(`${slug}-thumb.webp`));
     assert.ok(source("src/pages/Guides.tsx").includes(`${slug}-thumb.webp`));

@@ -256,7 +256,15 @@ import thumbFurthergoutVsPseudogoutKnee from "@/assets/guide-thumbnails/further-
 import thumbFurtherhyperextendedKneeInjury from "@/assets/guide-thumbnails/further-15/hyperextended-knee-injury-thumb.webp";
 import thumbFurtherlegLengthDiscrepancyKneePain from "@/assets/guide-thumbnails/further-15/leg-length-discrepancy-knee-pain-thumb.webp";
 import thumbFurtherkneeAspirationGuide from "@/assets/guide-thumbnails/further-15/knee-aspiration-guide-thumb.webp";
+// Keys come from the same slug-named card assets registered by the article loaders.
+// Vite resolves these to hashed URLs; the image bytes still load lazily in each card.
+const winterCardAssets = import.meta.glob<string>("../assets/guide-thumbnails/winter-field/*-thumb.webp", {
+  eager: true, import: "default", query: "?url",
+});
 const thumbnailMap: Record<string, string> = {
+  ...Object.fromEntries(Object.entries(winterCardAssets).map(([path, url]) => [
+    path.slice(path.lastIndexOf("/") + 1, -"-thumb.webp".length), url,
+  ])),
   "post-ride-knee-recovery": cyclingThumb0,
   "gifts-for-parents-with-knee-pain": seasonalThumb0,
   "indoor-vs-outdoor-slippers-winter": seasonalThumb1,
@@ -643,6 +651,7 @@ const locationSlugs = [
 ];
 
 const activitySlugs = [
+  "walking-pad-vs-under-desk-bike",
   "knee-pain-after-marathon",
   "turkey-trot-guide-sensitive-knees",
   "turkey-trot-run-walk-preparation",
@@ -763,6 +772,7 @@ const lifeStageSlugs = [
 ];
 
 const methodsSlugs = [
+  "knee-pain-diary-printable",
   "massage-gun-knee-pain",
   "walking-cane-knee-pain",
   "tai-chi-knee-osteoarthritis",

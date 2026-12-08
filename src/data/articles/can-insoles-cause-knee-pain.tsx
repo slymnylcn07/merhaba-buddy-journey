@@ -1,3 +1,4 @@
+import winterDetail23 from "@/assets/article-photos/winter-details/running-shoes-with-orthotics-fit-check.webp";
 import { Link } from "react-router-dom";
 import type { ArticleExport } from "./types";
 import heroImage from "@/assets/guide-thumbnails/next-15/can-insoles-cause-knee-pain-hero.webp";
@@ -21,7 +22,7 @@ export const canInsolesCauseKneePain: ArticleExport = {
     nextTitle: "Choosing Insoles for Knee Pain",
     heroImage,
     publishedDate: "August 30, 2026",
-    lastUpdated: "August 30, 2026",
+    lastUpdated: "December 8, 2026",
     faqs: [
   {
     "question": "Can insoles cause knee pain?",
@@ -111,6 +112,9 @@ export const canInsolesCauseKneePain: ArticleExport = {
 
         <h2>Check shoe volume before blaming your alignment</h2>
         <p>The most ordinary explanation is often that the shoe became too full. Replacing a thin factory liner with a thicker contoured insert can lift the foot toward the upper. Leaving both layers in place may reduce space further. That can alter heel hold, squeeze toes, or make the laces feel tight even when the shoe length has not changed.</p>
+        <h3>Five checks with the orthotic actually in the running shoe</h3>
+        <p>First check that the insert sits flat; then check toe clearance, heel depth and whether the upper closes without excessive tension. Finally, walk and turn indoors: does the insert shift or lift at an edge? Passing the first check does not guarantee the other four. Follow the prescriber’s instructions rather than trimming or stacking a custom insert.</p>
+        <figure className="my-6"><img src={winterDetail23} alt="Fitting a contoured orthotic into a running shoe with its liner removed" loading="lazy" decoding="async" className="w-full rounded-xl" /></figure>
         <p>Follow the device and shoe instructions about whether the original liner should be removed. Do not assume every insert belongs on top of it, and do not tear out a permanently attached footbed without checking. Look at the full shoe-insole-sock combination while standing and taking a few ordinary steps. A good fit while seated may not represent the fit under load.</p>
         <p>Notice heel slipping, toes contacting the upper, pressure across the instep, or a need to loosen the shoe so much that your foot moves around. These are useful fit observations, not proof that your skeleton has been “realigned.” A different compatible shoe volume or a lower-profile device may be worth discussing with the prescriber instead of persevering with a cramped setup.</p>
         <figure className="my-8"><img src={photo1} width={1536} height={1024} alt="Walking shoe with its removed factory liner beside a separate contoured insole" className="h-auto w-full rounded-3xl" loading="lazy" decoding="async" /><figcaption className="mt-3 text-sm text-muted-foreground">Check whether the new device replaces the factory liner. Stacking is not automatically appropriate.</figcaption></figure>

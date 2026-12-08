@@ -13,9 +13,11 @@ export interface PublishedGuideData extends GuideData {
 }
 
 export const recentGuidesData: PublishedGuideData[] = [
-  {"slug":"gifts-for-parents-with-knee-pain","title":"Practical Gifts for Parents With Knee Pain: Comfort, Easy Use, and Thoughtful Choices","description":"Choose thoughtful knee-comfort gifts for parents: compare easy-use devices, footwear choices, practical help and return checks without treatment promises.","readTime":12,"publishedDate":"2026-10-06","lastModified":"2026-10-06"},
+  {"slug":"knee-pain-diary-printable","title":"Knee Pain Diary: A Printable 7-Day Tracker With a Filled-In Example","description":"Print or fill in a seven-day knee pain diary. Track activity, changes in daily function and next-morning response with a completed example.","readTime":3,"publishedDate":"2026-12-08","lastModified":"2026-12-08"},
+  {"slug":"walking-pad-vs-under-desk-bike","title":"Walking Pad vs Under-Desk Bike: Which Fits Your Knees and Your Workday?","description":"Compare an under-desk walking pad and pedal bike for knee clearance, chair stability, usable belt space and working at a computer.","readTime":3,"publishedDate":"2026-12-08","lastModified":"2026-12-08"},
+  {"slug":"gifts-for-parents-with-knee-pain","title":"Practical Gifts for Parents With Knee Pain: Comfort, Easy Use, and Thoughtful Choices","description":"Choose thoughtful knee-comfort gifts for parents: compare easy-use devices, footwear choices, practical help and return checks without treatment promises.","readTime":12,"publishedDate":"2026-10-06","lastModified":"2026-12-08"},
   {"slug":"indoor-vs-outdoor-slippers-winter","title":"Indoor vs Outdoor Slippers in Winter: Grip, Warmth, and Secure Fit","description":"Can winter slippers go outside? Compare soles, moisture, lining and secure fit, and plan a dry indoor-outdoor change without assuming rubber means ice-safe.","readTime":12,"publishedDate":"2026-10-06","lastModified":"2026-10-06"},
-  {"slug":"knee-braces-for-skiing","title":"Knee Braces for Skiing: Compression Sleeves, Hinged Support, and Fit","description":"Compare ski knee sleeves and functional braces, understand the evidence limits, and check clothing, boot clearance and fit before heading to the slopes.","readTime":12,"publishedDate":"2026-10-06","lastModified":"2026-10-06"},
+  {"slug":"knee-braces-for-skiing","title":"Knee Braces for Skiing: Compression Sleeves, Hinged Support, and Fit","description":"Compare ski knee sleeves and functional braces, understand the evidence limits, and check clothing, boot clearance and fit before heading to the slopes.","readTime":12,"publishedDate":"2026-10-06","lastModified":"2026-12-08"},
   {"slug":"knee-pain-after-marathon","title":"Knee Pain After a Marathon: Next-Day Soreness, Stairs, and Recovery","description":"Knees hurt after a marathon? Separate muscle soreness from joint symptoms, manage stairs and travel, and plan a sensible return without rushing recovery.","readTime":12,"publishedDate":"2026-10-06","lastModified":"2026-10-06"},
   {"slug":"knee-pain-after-turkey-trot","title":"Knee Pain After a Turkey Trot: Post-5K Soreness and Warning Signs","description":"Knees hurt after a Thanksgiving 5K? Review unfamiliar effort, next-day soreness, swelling and holiday activity, with clear reasons to seek medical advice.","readTime":12,"publishedDate":"2026-10-06","lastModified":"2026-10-06"},
   {"slug":"turkey-trot-guide-sensitive-knees","title":"Turkey Trot Guide for Beginners With Sensitive Knees: Choosing and Preparing for Your First Event","description":"Choose a knee-conscious first Turkey Trot: compare walking rules, distances, surfaces and logistics, then find preparation, warm-up and recovery guides.","readTime":12,"publishedDate":"2026-10-06","lastModified":"2026-10-06"},
@@ -52,7 +54,7 @@ export const recentGuidesData: PublishedGuideData[] = [
     description: "Choose knee pads for gardening and floor work. Compare foam, gel, hard shells, straps and kneeling mats, with fit checks and ways to reduce kneeling time.",
     readTime: 12,
     publishedDate: "2026-08-30",
-    lastModified: "2026-08-30",
+    lastModified: "2026-12-08",
   },
   {
     slug: "recumbent-vs-upright-bike-knees",
@@ -60,7 +62,7 @@ export const recentGuidesData: PublishedGuideData[] = [
     description: "Compare recumbent and upright exercise bikes for knee comfort. Check seat support, pedal reach, step-through access, resistance and a practical trial ride.",
     readTime: 12,
     publishedDate: "2026-08-30",
-    lastModified: "2026-08-30",
+    lastModified: "2026-12-08",
   },
   {
     slug: "walking-cane-knee-pain",
@@ -92,7 +94,7 @@ export const recentGuidesData: PublishedGuideData[] = [
     description: "Understand knee pain after skiing, from an unfamiliar ski-day workload to twisting injuries. Review warning signs, equipment checks and return-to-slope decisions.",
     readTime: 11,
     publishedDate: "2026-08-30",
-    lastModified: "2026-08-30",
+    lastModified: "2026-12-08",
   },
   {
     slug: "badminton-knee-pain",
@@ -116,7 +118,7 @@ export const recentGuidesData: PublishedGuideData[] = [
     description: "Understand the 30-second chair stand test, CDC reference cutoffs, chair setup, arm-use rules and why knee pain or a changed protocol affects interpretation.",
     readTime: 12,
     publishedDate: "2026-08-30",
-    lastModified: "2026-08-30",
+    lastModified: "2026-12-08",
   },
   {
     slug: "pes-anserine-bursitis",
@@ -164,7 +166,7 @@ export const recentGuidesData: PublishedGuideData[] = [
     description: "Troubleshoot knee pain on an under-desk walking pad. Check desk height, belt space, stride, shoes and workday walking time before adding more steps.",
     readTime: 14,
     publishedDate: "2026-08-30",
-    lastModified: "2026-08-30",
+    lastModified: "2026-12-08",
   },
   {
     slug: "can-insoles-cause-knee-pain",
@@ -172,7 +174,7 @@ export const recentGuidesData: PublishedGuideData[] = [
     description: "New knee pain after insoles? Check shoe volume, arch pressure, insert placement and break-in response, plus when to stop and contact your podiatrist.",
     readTime: 13,
     publishedDate: "2026-08-30",
-    lastModified: "2026-08-30",
+    lastModified: "2026-12-08",
   },
   {
     slug: "leg-extension-knee-pain",
@@ -220,7 +222,7 @@ export const recentGuidesData: PublishedGuideData[] = [
     description: "Compare compression socks and knee sleeves by coverage, purpose, fit, travel use, and safety. Learn why neither can substitute for prescribed medical hosiery.",
     readTime: 14,
     publishedDate: "2026-08-30",
-    lastModified: "2026-08-30",
+    lastModified: "2026-12-08",
   },
   {
     slug: "best-slippers-knee-pain",
@@ -228,7 +230,7 @@ export const recentGuidesData: PublishedGuideData[] = [
     description: "Choose slippers for knee comfort by checking heel security, fit, grip, and cushioning. Compare house-shoe styles with a practical indoor fit checklist.",
     readTime: 14,
     publishedDate: "2026-08-30",
-    lastModified: "2026-08-30",
+    lastModified: "2026-12-08",
   },
   {
     slug: "breaststroke-knee-pain",
@@ -285,7 +287,7 @@ export const recentGuidesData: PublishedGuideData[] = [
       "Test whether new or worn running shoes are contributing to knee pain by comparing fit, heel drop, cushioning, stability, wear, and training load.",
     readTime: 22,
     publishedDate: "2026-08-29",
-    lastModified: "2026-08-29",
+    lastModified: "2026-12-08",
   },
   {
     slug: "knee-injury-symptom-chart",
@@ -294,7 +296,7 @@ export const recentGuidesData: PublishedGuideData[] = [
       "Compare knee injury symptoms by event, pain location, swelling, movement loss and stability across ligament, meniscus, tendon and bone patterns.",
     readTime: 20,
     publishedDate: "2026-08-29",
-    lastModified: "2026-08-29",
+    lastModified: "2026-12-08",
   },
   {
     slug: "meniscus-knee-pain-location-chart",
@@ -303,7 +305,7 @@ export const recentGuidesData: PublishedGuideData[] = [
       "Map medial and lateral meniscus pain, joint-line clues, twisting and deep-bend triggers, common mimics and signs that need assessment.",
     readTime: 20,
     publishedDate: "2026-08-29",
-    lastModified: "2026-08-29",
+    lastModified: "2026-12-08",
   },
   {
     slug: "hip-to-knee-pain-location-chart",
@@ -357,7 +359,7 @@ export const recentGuidesData: PublishedGuideData[] = [
       "Choose hiking poles for bad knees by length, grip, lock, shaft, and terrain, then learn how to use trekking poles downhill safely.",
     readTime: 20,
     publishedDate: "2026-08-04",
-    lastModified: "2026-08-04",
+    lastModified: "2026-12-08",
   },
   {
     slug: "diclofenac-gel-knee-pain",
@@ -411,7 +413,7 @@ export const recentGuidesData: PublishedGuideData[] = [
       "Learn how a TENS unit for knee pain works, example pad placement, safe settings, contraindications, and what osteoarthritis evidence shows.",
     readTime: 19,
     publishedDate: "2026-08-03",
-    lastModified: "2026-08-03",
+    lastModified: "2026-12-08",
   },
   {
     slug: "cold-therapy-machine-knee",
@@ -456,7 +458,7 @@ export const recentGuidesData: PublishedGuideData[] = [
       "Learn Spanish squat band setup, upright form, isometric holds, symptom monitoring, and where the exercise may fit within progressive patellar tendon loading.",
     readTime: 18,
     publishedDate: "2026-08-02",
-    lastModified: "2026-08-02",
+    lastModified: "2026-12-08",
   },
   {
     slug: "step-down-exercise-knee-control",
@@ -555,7 +557,7 @@ export const recentGuidesData: PublishedGuideData[] = [
       "Compare what knee X-rays, MRI, and ultrasound can show, what each may miss, when contrast is used, and why the examination still matters.",
     readTime: 24,
     publishedDate: "2026-07-31",
-    lastModified: "2026-07-31",
+    lastModified: "2026-12-08",
   },
   {
     slug: "osgood-schlatter-adults",

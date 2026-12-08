@@ -1,3 +1,4 @@
+import winterDetail43 from "@/assets/article-photos/winter-details/wall-sit-vs-spanish-squat.webp";
 import { Link } from "react-router-dom";
 import type { ArticleExport } from "./types";
 import heroImage from "@/assets/guide-thumbnails/wave-3-46-50/spanish-squat-patellar-tendon.webp";
@@ -23,7 +24,7 @@ export const spanishSquatPatellarTendon: ArticleExport = {
       "Learn Spanish squat band setup, isometric hold options, progressions, common mistakes, and its role in patellar tendon pain rehabilitation.",
     heroImage,
     publishedDate: "August 2, 2026",
-    lastUpdated: "August 2, 2026",
+    lastUpdated: "December 8, 2026",
     nextSlug: "step-down-exercise-knee-control",
     nextTitle: "Step-Down Exercise for Knee Control",
     seoTags:
@@ -152,6 +153,9 @@ export const spanishSquatPatellarTendon: ArticleExport = {
         <p>
           Use a strong, broad resistance band or a strap specifically intended for this exercise. The anchor has to resist the combined band tension and body weight shift. A heavy rack post can be suitable in a gym. A loose door handle, light furniture, portable pole, or improvised hook is not a safe substitute. Inspect the band for cuts, thinning, or surface damage before every session.
         </p>
+        <h3>What changes when you use a wall instead?</h3>
+        <p>In a wall sit the back rests against the wall; in a Spanish squat the support comes from a strap behind the knees attached to a suitable anchor. The same hold time does not make these identical tasks. Check how you enter and leave each position, not just how it looks halfway through. If one was prescribed, ask before substituting the other.</p>
+        <figure className="my-6"><img src={winterDetail43} alt="Side view of a supported wall sit with both feet on the floor" loading="lazy" decoding="async" className="w-full rounded-xl" /></figure>
         <ol>
           <li><strong>Anchor around knee height.</strong> The line of pull should be mostly horizontal rather than sharply upward or downward.</li>
           <li><strong>Place the band behind both knees.</strong> Use a broad section of material and prevent it from crossing the kneecaps or rolling onto the calves.</li>

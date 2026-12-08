@@ -6,6 +6,8 @@ export interface ArticleCtaCopy {
 }
 
 export const articleCTAs: Record<string, ArticleCtaCopy> = {
+  "knee-pain-diary-printable": {"headline":"Keep sleeve sizing alongside your activity notes","text":"View the fabric and size guide. This optional sleeve is not injury treatment or a substitute for a prescribed brace."},
+  "walking-pad-vs-under-desk-bike": {"headline":"Check sleeve fit before desk movement","text":"View the fabric and size guide. This optional sleeve is not injury treatment or a substitute for a prescribed brace."},
   "gifts-for-parents-with-knee-pain": {"headline":"See whether this comfort gift suits their routine","text":"Watch the controls and fit before choosing an optional warmth-and-vibration gift.","buttonText":"See the knee massager in use","variant":"seasonal-guide-v1"},
   "indoor-vs-outdoor-slippers-winter": {"headline":"Keep knee coverage separate from footwear fit","text":"Compare optional sleeve sizing without confusing compression with better shoe grip.","buttonText":"Check sleeve fit and sizes","variant":"seasonal-guide-v1"},
   "knee-braces-for-skiing": {"headline":"Compare a sleeve, not a ligament brace","text":"Review plain fabric coverage and fit. This sleeve is not a functional ski brace.","buttonText":"View sleeve fit details","variant":"seasonal-guide-v1"},

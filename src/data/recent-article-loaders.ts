@@ -2,6 +2,8 @@ import type { ArticleData } from "./articles/types";
 import { applyArticleSourceStandards } from "./article-source-standards";
 
 const recentArticleLoaders: Record<string, () => Promise<ArticleData>> = {
+  "knee-pain-diary-printable": () => import("./articles/knee-pain-diary-printable").then(module => module.guide.article),
+  "walking-pad-vs-under-desk-bike": () => import("./articles/walking-pad-vs-under-desk-bike").then(module => module.guide.article),
   "gifts-for-parents-with-knee-pain": () => import("./articles/gifts-for-parents-with-knee-pain").then(module => module.giftsForParentsWithKneePain.article),
   "indoor-vs-outdoor-slippers-winter": () => import("./articles/indoor-vs-outdoor-slippers-winter").then(module => module.indoorVsOutdoorSlippersWinter.article),
   "knee-braces-for-skiing": () => import("./articles/knee-braces-for-skiing").then(module => module.kneeBracesForSkiing.article),

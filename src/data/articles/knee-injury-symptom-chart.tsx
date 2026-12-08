@@ -1,3 +1,4 @@
+import winterDetail31 from "@/assets/article-photos/winter-details/knee-ligament-map-acl-mcl-lcl-pcl.webp";
 import { Link } from "react-router-dom";
 import type { ArticleExport } from "./types";
 import heroImage from "@/assets/guide-thumbnails/wave-3-61-65/knee-injury-symptom-chart.jpg";
@@ -23,7 +24,7 @@ export const kneeInjurySymptomChart: ArticleExport = {
       "Compare knee injury symptoms by mechanism, pain location, swelling, locking and instability, including ACL, meniscus, tendon and bone patterns.",
     heroImage,
     publishedDate: "August 29, 2026",
-    lastUpdated: "August 29, 2026",
+    lastUpdated: "December 8, 2026",
     nextSlug: "meniscus-knee-pain-location-chart",
     nextTitle: "Meniscus Knee Pain Location Chart",
     seoTags:
@@ -154,6 +155,9 @@ export const kneeInjurySymptomChart: ArticleExport = {
         <p>
           An ACL injury often follows a sudden stop, pivot, change of direction, awkward landing, or collision. People may describe a pop, rapid swelling, reduced movement, and a sense that the knee cannot be trusted. Pain may feel deep or spread across the knee rather than staying at one small surface point.
         </p>
+        <h3>A map of the four main knee ligaments</h3>
+        <p>The MCL runs along the side facing the other knee; the LCL is on the outside. The ACL and PCL cross deeper inside the joint rather than running along either visible edge. Use that map to understand a clinician’s description, not to identify a torn ligament by pressing or twisting at home.</p>
+        <figure className="my-6"><img src={winterDetail31} alt="Clinician holding a three-dimensional teaching model of the knee ligaments" loading="lazy" decoding="async" className="w-full rounded-xl" /></figure>
         <p>
           None of those symptoms is exclusive to the ACL. A pop can occur with meniscus injury, patellar dislocation, or a harmless joint sound. Giving way can reflect pain and quadriceps inhibition rather than a torn stabilizing ligament. Clinical tests, performed when pain and swelling allow, are what help evaluate ligament stability.
         </p>

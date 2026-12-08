@@ -1,3 +1,4 @@
+import winterDetail50 from "@/assets/article-photos/winter-details/trekking-poles-downhill-technique.webp";
 import { Link } from "react-router-dom";
 import type { ArticleExport } from "./types";
 import heroImage from "@/assets/guide-thumbnails/wave-3-56-60/best-hiking-poles-bad-knees-hero.webp";
@@ -24,7 +25,7 @@ export const bestHikingPolesBadKnees: ArticleExport = {
       "Choose hiking poles for bad knees by length, grip, lock, shaft and terrain. Learn what research shows and how to use trekking poles downhill safely.",
     heroImage,
     publishedDate: "August 4, 2026",
-    lastUpdated: "August 4, 2026",
+    lastUpdated: "December 8, 2026",
     nextSlug: "diclofenac-gel-knee-pain",
     nextTitle: "Diclofenac Gel for Knee Pain",
     seoTags:
@@ -301,6 +302,9 @@ export const bestHikingPolesBadKnees: ArticleExport = {
         <p>
           Downhill walking and stair descent both require the supporting leg to control lowering. If ordinary steps reproduce the same symptom, read the guide to <Link to="/guides/knee-pain-going-down-stairs" className={linkClass}>knee pain going down stairs</Link>. A pole may make the task feel steadier, but it does not replace the strength and tolerance needed when the poles are put away.
         </p>
+        <h3>Adjust before the descent, then check the first steps</h3>
+        <p>Stop on a stable spot above the slope and check both pole locks after adjusting. On the first ordinary steps, notice whether you can plant the tip close enough for a controlled contact or must reach far ahead. A skidding tip on wet rock is a footing problem, not just a length problem: pause and choose a secure line rather than leaning harder on the pole.</p>
+        <figure className="my-6"><img src={winterDetail50} alt="Hiker placing trekking poles on the trail during a descent" loading="lazy" decoding="async" className="w-full rounded-xl" /></figure>
 
         <h2>A Five-Minute Trailhead Test</h2>
         <ol>

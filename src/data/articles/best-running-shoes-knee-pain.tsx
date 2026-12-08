@@ -1,3 +1,4 @@
+import winterDetail22 from "@/assets/article-photos/winter-details/max-cushion-vs-stability-running-shoes.webp";
 import { InfoBox, TipsList } from "@/components/ArticleCallouts";
 import { Link } from "react-router-dom";
 import type { ArticleExport } from "./types";
@@ -20,7 +21,7 @@ export const bestRunningShoesKneePain: ArticleExport = {
     metaDescription: "Compare the best running shoes for bad knees by fit, cushioning, stability and surface. Learn what may help knee pain and which buying mistakes to avoid.",
     heroImage: heroRunningShoesKnee,
     publishedDate: "January 19, 2026",
-    lastUpdated: "July 29, 2026",
+    lastUpdated: "December 8, 2026",
     nextSlug: "running-knee-pain-guide",
     nextTitle: "Running Knee Pain: Common Injuries & What Runners Can Do",
     sources: [
@@ -208,6 +209,9 @@ export const bestRunningShoesKneePain: ArticleExport = {
         <p>
           Use this table as a starting point, then confirm comfort and fit by trying shoes on and, ideally, testing them on your usual running surface. It is general comfort guidance, not medical advice, and brand examples are illustrative rather than endorsements.
         </p>
+        <h3>Max cushioning or stability: what are you comparing?</h3>
+        <p>Max cushioning describes the material underfoot; stability describes how the shoe guides or supports movement. A pair may offer both. Compare two pairs on the same surface, in the same socks: does the landing feel comfortable, and does the foot stay seated as you turn? More foam and more guidance are not interchangeable answers to knee pain.</p>
+        <figure className="my-6"><img src={winterDetail22} alt="Rear-quarter views of cushioned heels and their supporting platforms" loading="lazy" decoding="async" className="w-full rounded-xl" /></figure>
         <div className="my-6 overflow-x-auto">
           <table className="w-full border-collapse text-left text-sm">
             <thead>
@@ -334,6 +338,8 @@ export const bestRunningShoesKneePain: ArticleExport = {
         <p>
           Foot shape varies enormously between individuals. Wide feet, narrow feet, high arches, flat arches, bunions, and other structural differences all affect which shoes feel comfortable. Some brands naturally accommodate certain foot shapes better than others, which is why trying multiple brands is valuable regardless of reputation.
         </p>
+        <h4>Flat feet: width, guidance or an insole?</h4>
+        <p>An arch that sits low does not tell you which shoe to buy. First separate pressure at the sides of the forefoot from a heel that shifts when you turn. Compare the same model in two widths before changing the support category. If you use a prescribed insole, try it in the shoe: removing the stock liner may make enough room, but the heel must still sit inside the heel cup.</p>
 
         <InfoBox title="Brand Does Not Equal Comfort">
           <p>No brand guarantees knee comfort. The right shoe for you is determined by your individual foot shape, gait pattern, cushioning preference, and running surfaces. Use brand reputations as a starting point for exploration, not as a final answer.</p>

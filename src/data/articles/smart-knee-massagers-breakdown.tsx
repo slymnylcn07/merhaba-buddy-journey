@@ -1,3 +1,4 @@
+import winterDetail8 from "@/assets/article-photos/winter-details/knee-massager-modes-heat-vibration-compression.webp";
 import { ArticleExport } from "./types";
 import { Link } from "react-router-dom";
 import heroImage from "@/assets/article-hero-smart-massagers-breakdown-v3.jpg";
@@ -20,6 +21,7 @@ export const smartKneeMassagersBreakdown: ArticleExport = {
     metaDescription: "Compare smart knee massager features, including adjustable heat, vibration, cordless use and fit, with practical benefits and realistic limitations.",
     heroImage: heroImage,
     publishedDate: "February 25, 2026",
+    lastUpdated: "December 8, 2026",
     faqs: [
       { question: "What makes a knee massager 'smart'?", answer: "Smart knee massagers typically include adjustable heat levels, multiple therapy modes (heat, vibration, red light), digital controls, and rechargeable batteries, unlike basic heating pads." },
       { question: "How long should you use a smart knee massager per session?", answer: "Most manufacturers recommend 15 to 20 minute sessions, once or twice daily. Consistency in usage tends to produce better results than longer individual sessions." },
@@ -59,6 +61,9 @@ export const smartKneeMassagersBreakdown: ArticleExport = {
         </p>
 
         <h2>Breaking Down the Core Features</h2>
+        <h3>How to read a controller without counting the buttons</h3>
+        <p>Make three columns: warmth, vibration and air pressure. In each one, record what the manual says produces that sensation and whether it can be switched off independently. A light changing color may indicate a level, not another treatment mode. If you want warmth without vibration, look for that exact combination in the instructions before comparing prices.</p>
+        <figure className="my-6"><img src={winterDetail8} alt="Physical controls on an illustrative knee massager" loading="lazy" decoding="async" className="w-full rounded-xl" /></figure>
 
         <h3>Heat Therapy: The Foundation of Every Smart Massager</h3>
         <p>

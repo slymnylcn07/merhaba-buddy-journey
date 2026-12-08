@@ -1,3 +1,5 @@
+import rockerProfiles from "@/assets/article-photos/rocker-sole-side-profiles.webp";
+import winterDetail24 from "@/assets/article-photos/winter-details/running-shoe-outsole-midsole-wear.webp";
 import { Link } from "react-router-dom";
 import type { ArticleExport } from "./types";
 import heroImage from "@/assets/guide-thumbnails/wave-3-66-70/can-running-shoes-cause-knee-pain-hero.webp";
@@ -34,7 +36,7 @@ export const canRunningShoesCauseKneePain: ArticleExport = {
       "Learn how new or worn running shoes may affect knee pain. Compare fit, heel drop, cushioning and stability, then use a simple shoe test.",
     heroImage,
     publishedDate: "August 29, 2026",
-    lastUpdated: "August 29, 2026",
+    lastUpdated: "December 8, 2026",
     nextSlug: "best-running-shoes-knee-pain",
     nextTitle: "Best Running Shoes for Bad Knees and Knee Pain",
     seoTags:
@@ -315,6 +317,9 @@ export const canRunningShoesCauseKneePain: ArticleExport = {
         <p>
           Heel-to-toe drop is the difference in height between the heel and forefoot inside the shoe. It is not the same as total stack height. A shoe can be tall and low-drop, or relatively low and high-drop. Drop can influence joint angles and where the runner feels demand, but it does not dictate foot strike or symptoms on its own.
         </p>
+        <h3>A rocker sole is not the same as heel drop</h3>
+        <figure><img src={rockerProfiles} width={900} height={500} alt="Side view: a rocker curves upward toward the toes; a flatter forefoot stays closer to the ground." loading="lazy" className="w-full rounded-xl" /></figure>
+        <p>Drop is a height difference between heel and forefoot. A rocker describes the curve of the sole toward the toes. Two shoes can have similar drop but roll forward differently during a step. When comparing them in a shop, walk straight and then turn on the same level surface. A smooth roll forward is not a good trade if the shoe feels unstable when you turn.</p>
 
         <figure className="my-8">
           <picture>
@@ -436,6 +441,9 @@ export const canRunningShoesCauseKneePain: ArticleExport = {
         <p>
           Worn footwear can be part of the pattern, but mileage alone is not a diagnosis. Runner weight, surface, gait, shoe construction, weather, rotation, and use outside running all change how a shoe ages. A universal replacement number can retire a perfectly functional pair early or keep a visibly unstable pair in service too long.
         </p>
+        <h3>Photograph three views before blaming the outsole</h3>
+        <p>Place both shoes on level ground. Photograph the heels from behind, the midsoles from the side and the tread from underneath. The three views distinguish a tilted heel, a persistent midsole lean and a smooth patch of tread. Date the photos so you can compare the same pair later; none of these marks alone establishes the cause of knee pain.</p>
+        <figure className="my-6"><img src={winterDetail24} alt="Outsole wear on one shoe beside the creased midsole of another" loading="lazy" decoding="async" className="w-full rounded-xl" /></figure>
 
         <figure className="my-8">
           <picture>

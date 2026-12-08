@@ -1,6 +1,8 @@
 export type GuideThumbnailLoader = () => Promise<string>;
 
 const thumbnailLoaders: Record<string, GuideThumbnailLoader> = {
+  "knee-pain-diary-printable": () => import("../assets/guide-thumbnails/winter-field/knee-pain-diary-printable-thumb.webp").then(module => module.default),
+  "walking-pad-vs-under-desk-bike": () => import("../assets/guide-thumbnails/winter-field/walking-pad-vs-under-desk-bike-thumb.webp").then(module => module.default),
   "gifts-for-parents-with-knee-pain": () => import("../assets/guide-thumbnails/seasonal-2026/gifts-for-parents-with-knee-pain-thumb.webp").then(module => module.default),
   "indoor-vs-outdoor-slippers-winter": () => import("../assets/guide-thumbnails/seasonal-2026/indoor-vs-outdoor-slippers-winter-thumb.webp").then(module => module.default),
   "knee-braces-for-skiing": () => import("../assets/guide-thumbnails/seasonal-2026/knee-braces-for-skiing-thumb.webp").then(module => module.default),

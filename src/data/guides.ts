@@ -154,7 +154,7 @@ export const guidesData: GuideData[] = [
     title: "Best Running Shoes for Bad Knees & Knee Pain",
     description: "Compare running shoes for bad knees by fit, cushioning, stability, and surface, plus what footwear can and cannot change.",
     readTime: 11,
-    lastModified: "2026-07-29",
+    lastModified: "2026-12-08",
   },
   {
     slug: "front-knee-tightness-after-activity",
@@ -240,7 +240,7 @@ export const guidesData: GuideData[] = [
     title: "Smart Knee Massagers: Do They Work? (Breakdown)",
     description: "A non-medical breakdown of smart knee massager features, user experiences, and realistic expectations for 2026.",
     readTime: 11,
-    lastModified: "2026-02-25",
+    lastModified: "2026-12-08",
   },
   {
     slug: "knee-warmth-daily-comfort",
@@ -254,7 +254,7 @@ export const guidesData: GuideData[] = [
     title: "Knee Pain Location Chart: A Visual Map of Where Your Knee Hurts",
     description: "Use an interactive knee pain map and labeled diagrams to compare front, inner, outer, back, kneecap, tendon, and joint-line locations.",
     readTime: 18,
-    lastModified: "2026-07-29",
+    lastModified: "2026-12-08",
   },
   {
     slug: "runners-knee-pain-location",
@@ -346,7 +346,7 @@ export const guidesData: GuideData[] = [
     title: "Knee Pain and Stiffness After Sitting: Why Standing Up Hurts",
     description: "Learn why knees feel stiff after sitting, why standing up or the first few steps can hurt, and which chair, movement, and warning signs matter.",
     readTime: 18,
-    lastModified: "2026-07-29",
+    lastModified: "2026-12-08",
   },
   {
     slug: "knee-pain-after-long-walks",
@@ -360,7 +360,7 @@ export const guidesData: GuideData[] = [
     title: "Knee Mobility After 50: Daily Movement & Comfort Routine",
     description: "How to maintain knee mobility after 50 with daily movement routines, gentle stretches, and low-impact exercises for flexible, comfortable knees.",
     readTime: 16,
-    lastModified: "2026-03-02",
+    lastModified: "2026-12-08",
   },
   {
     slug: "sudden-knee-pain-guide",
@@ -479,7 +479,7 @@ export const guidesData: GuideData[] = [
     title: "Knee Pain When Driving or After Long Car Rides",
     description: "Separate right-knee pedal pain from bent-knee stiffness after a car ride using seat setup, symptom location, and travel warning signs.",
     readTime: 12,
-    lastModified: "2026-08-29",
+    lastModified: "2026-12-08",
   },
   {
     slug: "warm-feeling-in-knee",
@@ -542,7 +542,7 @@ export const guidesData: GuideData[] = [
     title: "Knee Pain After Leg Day: Squats, Lunges & Leg Press",
     description: "Why do knees hurt after leg day? Compare squats, lunges, Bulgarian split squats, leg press, inner-knee pain, stiffness, popping, and next-session adjustments.",
     readTime: 14,
-    lastModified: "2026-07-29",
+    lastModified: "2026-12-08",
   },
   {
     slug: "burning-knees-after-exercise",

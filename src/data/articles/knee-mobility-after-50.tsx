@@ -19,6 +19,7 @@ export const kneeMobilityAfter50: ArticleExport = {
     metaDescription: "How to maintain knee mobility after 50 with daily movement routines, gentle stretches, and low-impact exercises. Keep your knees flexible and comfortable.",
     heroImage: heroImage,
     publishedDate: "March 2, 2026",
+    lastUpdated: "December 8, 2026",
     seoTags: "knee mobility after 50, maintain knee flexibility, knee movement routine, stiff knees over 50, improve knee mobility exercises, daily knee movement, age-related mobility loss, low-impact knee exercises, knee flexibility seniors, morning stiffness solutions, knee range of motion, joint health over 50",
     faqs: [
       { question: "How can I maintain knee mobility after 50?", answer: "The most effective approach is a consistent daily routine that combines three elements: gentle mobility movements (like seated knee extensions and knee circles) to maintain range of motion, stretching (hamstrings, quadriceps, calves, hip flexors) to preserve flexibility, and light strengthening exercises (wall sits, mini squats, leg raises) to support the joint. Even 10 to 15 minutes per day can make a meaningful difference when done consistently." },
@@ -109,6 +110,8 @@ export const kneeMobilityAfter50: ArticleExport = {
         <p>
           The foundation of maintaining knee mobility after 50 is a simple, consistent daily routine. This routine takes approximately 10 to 15 minutes and can be done at home with no equipment. The key is consistency: doing these movements every day matters far more than doing an intense session once a week.
         </p>
+        <h3>Flexion and extension: which motion are you practicing?</h3>
+        <p>While seated, sliding the heel back toward the chair bends the knee (flexion). Moving the foot forward and straightening the knee is extension. Compare what each lets you do: bringing a foot under the chair to stand is different from straightening the leg to rest it on a stool. Use everyday descriptions; you do not need to estimate an angle or force the end of either movement.</p>
 
         <h3>Step 1: Seated Knee Extensions (2 Minutes)</h3>
         <p>
