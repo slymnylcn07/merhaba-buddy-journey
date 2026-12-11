@@ -60,7 +60,7 @@ export const recentGuidesData: PublishedGuideData[] = [
     description: "Compare recumbent and upright exercise bikes for knee comfort. Check seat support, pedal reach, step-through access, resistance and a practical trial ride.",
     readTime: 12,
     publishedDate: "2026-08-30",
-    lastModified: "2026-08-30",
+    lastModified: "2026-12-08",
   },
   {
     slug: "walking-cane-knee-pain",
@@ -92,7 +92,7 @@ export const recentGuidesData: PublishedGuideData[] = [
     description: "Understand knee pain after skiing, from an unfamiliar ski-day workload to twisting injuries. Review warning signs, equipment checks and return-to-slope decisions.",
     readTime: 11,
     publishedDate: "2026-08-30",
-    lastModified: "2026-08-30",
+    lastModified: "2026-12-08",
   },
   {
     slug: "badminton-knee-pain",
@@ -220,7 +220,7 @@ export const recentGuidesData: PublishedGuideData[] = [
     description: "Compare compression socks and knee sleeves by coverage, purpose, fit, travel use, and safety. Learn why neither can substitute for prescribed medical hosiery.",
     readTime: 14,
     publishedDate: "2026-08-30",
-    lastModified: "2026-08-30",
+    lastModified: "2026-12-08",
   },
   {
     slug: "best-slippers-knee-pain",
@@ -285,7 +285,7 @@ export const recentGuidesData: PublishedGuideData[] = [
       "Test whether new or worn running shoes are contributing to knee pain by comparing fit, heel drop, cushioning, stability, wear, and training load.",
     readTime: 22,
     publishedDate: "2026-08-29",
-    lastModified: "2026-08-29",
+    lastModified: "2026-12-08",
   },
   {
     slug: "knee-injury-symptom-chart",
@@ -411,7 +411,7 @@ export const recentGuidesData: PublishedGuideData[] = [
       "Learn how a TENS unit for knee pain works, example pad placement, safe settings, contraindications, and what osteoarthritis evidence shows.",
     readTime: 19,
     publishedDate: "2026-08-03",
-    lastModified: "2026-08-03",
+    lastModified: "2026-12-08",
   },
   {
     slug: "cold-therapy-machine-knee",
@@ -555,7 +555,7 @@ export const recentGuidesData: PublishedGuideData[] = [
       "Compare what knee X-rays, MRI, and ultrasound can show, what each may miss, when contrast is used, and why the examination still matters.",
     readTime: 24,
     publishedDate: "2026-07-31",
-    lastModified: "2026-07-31",
+    lastModified: "2026-12-08",
   },
   {
     slug: "osgood-schlatter-adults",

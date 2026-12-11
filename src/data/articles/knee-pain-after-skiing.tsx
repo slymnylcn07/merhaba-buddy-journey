@@ -14,7 +14,7 @@ metaTitle: "Knee Pain After Skiing: Soreness, Turns & Injury Signs",
 metaDescription: "Understand knee pain after skiing, from an unfamiliar ski-day workload to twisting injuries. Review warning signs, equipment checks and return-to-slope decisions.",
 seoTags: "knee pain after skiing, skiing knee pain, sore knees skiing, inner knee pain skiing, knee pain ski turns, skiing knee injury",
 publishedDate: "August 30, 2026",
-lastUpdated: "August 30, 2026",
+lastUpdated: "December 8, 2026",
 nextSlug: "hyperextended-knee-injury",
 nextTitle: "Hyperextended Knee Injury",
 faqs: [
@@ -95,6 +95,8 @@ content: (<>
 <p>Symptoms can change after leaving the slope. Adrenaline, cold conditions, and the focus required to get down the mountain may affect what you notice. If swelling or instability develops later, update your plan. Finishing a run is not evidence that the knee is ready for another day of skiing.</p>
 <h2>How turns and terrain change knee demands</h2>
 <p>Skiing combines repeated changes in direction, variable snow, and sustained lower-body effort. A groomed beginner slope and a late-day run through chopped-up snow can feel like different sports. The knee responds to the actual demands, not just the distance recorded on an app or the color assigned to the trail.</p>
+        <h3>Cross-country: classic tracks versus skate lanes</h3>
+        <p>Classic skiing generally follows two parallel tracks with a forward stride; skate skiing uses a sideways push from one ski to the other. Note whether discomfort appeared during that sideways push, climbing, or rising from a fall. Record icy tracks or a longer-than-usual outing separately. Do not assume advice about downhill turns explains a problem that only appears when skate skiing.</p>
 <p>Steeper terrain, faster turns, bumps, and unexpected edges can require adjustments that exceed your current skill or conditioning. Fatigue may make those adjustments less controlled. Choose a route that fits today's ability rather than the best run you completed on a previous holiday. Conditions and confidence can change within the same afternoon.</p>
 <p>An instructor can help with movement patterns, pacing, and terrain selection. This is more useful than trying to apply a single online knee-angle cue to every turn. If a technique change causes pain, say so promptly. A lesson should adapt to your condition rather than becoming a reason to continue through worsening symptoms.</p>
 <figure><img src={photo2} alt="Skier making a controlled turn on a gentle groomed slope with ample space" width={1536} height={1024} loading="lazy" decoding="async" className="w-full rounded-3xl" /><figcaption>Terrain and pace should match current skill, conditions, and fatigue.</figcaption></figure>

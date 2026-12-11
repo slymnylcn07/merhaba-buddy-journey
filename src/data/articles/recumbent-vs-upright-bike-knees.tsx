@@ -19,7 +19,7 @@ export const recumbentVsUprightBikeKnees: ArticleExport = {
     seoTags: "recumbent vs upright bike for bad knees, exercise bike for knee arthritis, recumbent bike knee pain, upright stationary bike knees, stationary bike knee comfort, recumbent exercise bike fit",
     heroImage,
     publishedDate: "August 30, 2026",
-    lastUpdated: "August 30, 2026",
+    lastUpdated: "December 8, 2026",
     nextSlug: "cycling-knee-pain-bike-fit", nextTitle: "Cycling Knee Pain and Bike Fit",
     faqs: [
       { question: "Is a recumbent bike better for arthritic knees?", answer: "It may be more comfortable if you benefit from back support or easier access, but the format alone does not determine knee load or tolerance. Seat distance, available bend, resistance, and exercise dose still matter." },
@@ -111,6 +111,8 @@ export const recumbentVsUprightBikeKnees: ArticleExport = {
       <p>Check whether the seat adjustment remains secure and whether the display is readable from your actual position. An attractive screen may sit too far away on a recumbent model, while handlebars may encourage an uncomfortable reach on an upright one. These are usability issues, not minor luxuries, when they determine whether you can complete a relaxed session.</p>
       <h2>Plan the space around the bike, not just beneath it</h2>
       <p>The machine's footprint is only part of the required space. Leave room to approach the entry, adjust the seat, get off without twisting around furniture, and reach nearby support if appropriate. Follow the manufacturer's clearance and installation guidance. A tight corner can undermine the accessibility advantage that attracted you to a recumbent bike.</p>
+        <h3>Leave room to mount and get off</h3>
+        <p>Trace the route from the doorway to the seat. Mark the frame footprint and the space you need to turn, approach the step-through opening and leave again. Can you do all three without stepping over a power lead or moving another piece of equipment? A bike can fit the room on paper while its easy-entry side faces the wall.</p>
       <p>Consider who will move, maintain, and adjust the equipment. A heavy machine may be difficult to reposition on carpet, and shared use may require resetting the seat each time. Record a suitable setting if the manufacturer provides a reliable reference. Do not assume that the previous user's position is close enough, even when you are similar heights.</p>
       <p>Finally, compare the practical alternatives before buying. A supervised gym trial or a suitable community programme may let you establish what works before making a large purchase. If you already know a particular machine is comfortable, ask whether the home model has the same adjustment range. A similar name or appearance does not guarantee an identical riding position.</p>
       <h2>When to Get Medical Help</h2>
