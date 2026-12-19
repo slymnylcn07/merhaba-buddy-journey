@@ -9,7 +9,7 @@ import {
   mergeOrderAttributionAttributes, ATTRIBUTION_IDLE_MS,
   captureOrderAttribution,
 } from "../src/lib/order-attribution";
-import { waitForAnalyticsDispatch, navigateToCheckout } from "../src/lib/checkout-navigation";
+import { waitForAnalyticsDispatch, navigateToCheckout, runCheckoutOnce } from "../src/lib/checkout-navigation";
 
 const now = 1790064000000;
 const entry = "https://flexi-knee.com/guides/heat-vs-ice-for-knees?email=private@example.com&_kx=secret#quiz";
@@ -20,6 +20,36 @@ test("first landing and external referrer contain no query, hash or search term"
   assert.equal(a.landing, "/guides/heat-vs-ice-for-knees");
   assert.equal(a.referrerHost, "www.google.com");
   assert.ok(!JSON.stringify(a).includes("private"));
+});
+
+test("campaign tags come from the first landing and reset with a new session", () => {
+  const tagged = "https://flexi-knee.com/guides/example?utm_source=google&utm_medium=cpc&utm_campaign=knee-comfort&utm_content=ad_1";
+  const first = advanceAttribution(null, tagged, "", now);
+  const second = advanceAttribution(first, "https://flexi-knee.com/product/massager?utm_source=other", "", now + 1);
+  assert.deepEqual(second.campaignTags, {
+    utm_source: "google", utm_medium: "cpc", utm_campaign: "knee-comfort", utm_content: "ad_1",
+  });
+  assert.deepEqual(attributionAttributes(second).filter(attr => attr.key.startsWith("fk_utm_")), [
+    { key: "fk_utm_source", value: "google" }, { key: "fk_utm_medium", value: "cpc" },
+    { key: "fk_utm_campaign", value: "knee-comfort" }, { key: "fk_utm_content", value: "ad_1" },
+  ]);
+  assert.equal(second.landing, "/guides/example");
+  const direct = advanceAttribution(second, entry, "", now + 1 + ATTRIBUTION_IDLE_MS);
+  assert.equal(direct.campaignTags, undefined);
+  const late = advanceAttribution(direct, tagged, "", now + 2 + ATTRIBUTION_IDLE_MS);
+  assert.equal(late.campaignTags, undefined);
+});
+
+test("only safe campaign labels from public landings survive capture and storage", () => {
+  const tagged = "https://flexi-knee.com/?utm_source=person%40example.com&utm_medium=team_1234567&utm_campaign=short-campaign" +
+    "&utm_content=%7B%7Bad.id%7D%7D&utm_term=private&gclid=private&fbclid=private";
+  const a = advanceAttribution(null, tagged, "", now);
+  assert.deepEqual(a.campaignTags, { utm_campaign: "short-campaign" });
+  const stored = JSON.stringify({ ...a, campaignTags: {
+    ...a.campaignTags, utm_source: "private.example.com", utm_content: "z".repeat(65), utm_term: "private",
+  } });
+  assert.deepEqual(readAttribution(stored, now)?.campaignTags, a.campaignTags);
+  assert.equal(advanceAttribution(null, "https://flexi-knee.com/account?utm_source=google", "", now).campaignTags, undefined);
 });
 
 test("last clicked article and placement do not overwrite the entry", () => {
@@ -59,14 +89,16 @@ test("sensitive routes and malformed source fields are excluded", () => {
   assert.equal(readAttribution(JSON.stringify({ ...a, lastActivityAt: now + 1 }), now), null);
 });
 
-test("Shopify gets six namespaced fields; stale fields clear without losing other attributes", () => {
-  const a = advanceAttribution(null, entry, "https://google.com/", now, { guide: "heat-vs-ice-for-knees", placement: "article_end" });
+test("Shopify gets ten namespaced fields; stale fields clear without losing other attributes", () => {
+  const a = advanceAttribution(null, entry.replace("#quiz", "&utm_source=google"), "https://google.com/", now, { guide: "heat-vs-ice-for-knees", placement: "article_end" });
   const attrs = attributionAttributes(a);
-  assert.equal(attrs.length, 6);
+  assert.equal(attrs.length, 10);
   assert.equal(attrs.find(x => x.key === "fk_article_cta")?.value, a.guide);
   const merged = mergeOrderAttributionAttributes([{ key: "gift_note", value: "keep" }, ...attrs], attributionAttributes(null));
-  assert.equal(merged.length, 7);
+  assert.equal(merged.length, 11);
   assert.equal(merged[0].value, "keep");
+  assert.equal(attrs.find(x => x.key === "fk_utm_source")?.value, "google");
+  assert.equal(merged.find(x => x.key === "fk_utm_source")?.value, "");
   assert.equal(merged.find(x => x.key === "fk_article_cta")?.value, "");
   assert.equal(merged.find(x => x.key === "fk_source_status")?.value, "unavailable");
 });
@@ -95,6 +127,24 @@ test("blocked session storage does not break source capture or product clicks", 
     if (oldWindow) Object.defineProperty(globalThis, "window", oldWindow); else Reflect.deleteProperty(globalThis, "window");
     if (oldDocument) Object.defineProperty(globalThis, "document", oldDocument); else Reflect.deleteProperty(globalThis, "document");
   }
+});
+
+test("concurrent checkout entry points share a guard and failed checkout can be retried", async () => {
+  let attempts = 0;
+  let finish!: () => void;
+  const pending = new Promise<void>(resolve => { finish = resolve; });
+  const first = runCheckoutOnce(async () => {
+    attempts++;
+    await pending;
+    throw new Error("checkout failed");
+  });
+  const startAgain = async () => { attempts++; };
+  await runCheckoutOnce(startAgain);
+  assert.equal(attempts, 1);
+  finish();
+  await assert.rejects(first, /checkout failed/);
+  await runCheckoutOnce(startAgain);
+  assert.equal(attempts, 2);
 });
 
 test("checkout navigation activates a connected anchor and preserves the signed URL", () => {
@@ -211,6 +261,7 @@ test("a successful attribution refresh preserves the cart and skips unchanged fi
 test("all checkout paths await dispatch and activate a link; no fake storefront purchase", () => {
   for (const path of ["src/pages/ProductDetail.tsx", "src/pages/SecondaryProductDetail.tsx"]) {
     const code = source(path);
+    assert.match(code, /handleBuyNow = \(\) => runCheckoutOnce\(/);
     assert.match(code, /await trackGA4BeginCheckout/);
     assert.match(code, /navigateToCheckout\(checkout.checkoutUrl\)/);
     assert.doesNotMatch(code, /window.location.href = checkout.checkoutUrl/);
@@ -218,6 +269,20 @@ test("all checkout paths await dispatch and activate a link; no fake storefront 
   assert.match(source("src/stores/cartStore.ts"), /await syncStorefrontCartAttribution\(checkout\)/);
   assert.match(source("src/stores/cartStore.ts"), /await trackGA4BeginCheckout/);
   assert.match(source("src/components/CartDrawer.tsx"), /navigateToCheckout\(checkoutUrl\)/);
+  assert.match(source("src/components/CartDrawer.tsx"), /handleCheckout = \(\) => runCheckoutOnce\(/);
   assert.doesNotMatch(source("src/hooks/use-google-analytics.ts"), /trackEvent\("purchase"/);
   assert.match(source("src/lib/order-attribution.ts"), /if \(!hasAnalyticsConsent\(\)\)/);
+});
+
+import { shouldMeasureCheckout } from "../src/lib/checkout-navigation";
+test("rapid retries suppress measurement only; new baskets and later attempts count", () => {
+  assert.equal(shouldMeasureCheckout("wrap", 0), true);
+  assert.equal(shouldMeasureCheckout("wrap", 9000), false);
+  assert.equal(shouldMeasureCheckout("wrap", 10000), true);
+  assert.equal(shouldMeasureCheckout("wrap x2", 10001), true);
+});
+test("Google linker runs before storefront config and targets only checkout", () => {
+  const html = source("index.html");
+  const linker = html.indexOf('window.gtag("set", "linker", { domains: ["checkout.flexi-knee.com"] })');
+  assert.ok(linker >= 0 && linker < html.indexOf('window.gtag("config"'));
 });

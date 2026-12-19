@@ -23,7 +23,7 @@ import { VideoReviews } from "@/components/VideoReviews";
 import { ProductReviews } from "@/components/ProductReviews";
 import { KnowBeforeYouBuy } from "@/components/KnowBeforeYouBuy";
 import { getProductByHandle, ShopifyProduct, createStorefrontCheckout } from "@/lib/shopify";
-import { navigateToCheckout } from "@/lib/checkout-navigation";
+import { navigateToCheckout, runCheckoutOnce } from "@/lib/checkout-navigation";
 import {
   settleShopifyAnalyticsBeforeNavigation,
   trackAddToCart as trackShopifyAddToCart,
@@ -327,7 +327,7 @@ export default function ProductDetail() {
     toast.success(`${bundleQty === 2 ? "2 FlexiKnee units" : "FlexiKnee"} added to cart.`);
   };
 
-  const handleBuyNow = async () => {
+  const handleBuyNow = () => runCheckoutOnce(async () => {
     const item = cartItem();
 
     if (!item) {
@@ -370,7 +370,7 @@ export default function ProductDetail() {
     } finally {
       setIsBuying(false);
     }
-  };
+  });
 
   return (
     <div className="min-h-screen bg-white pb-24 text-slate-950 lg:pb-0">

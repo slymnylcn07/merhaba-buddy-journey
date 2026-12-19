@@ -25,7 +25,7 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@
 import { FlexiKneeSystem } from "@/components/FlexiKneeSystem";
 import { getProductPageConfig } from "@/data/product-page-config";
 import { createStorefrontCheckout, getProductByHandle, ShopifyProduct } from "@/lib/shopify";
-import { navigateToCheckout } from "@/lib/checkout-navigation";
+import { navigateToCheckout, runCheckoutOnce } from "@/lib/checkout-navigation";
 import {
   settleShopifyAnalyticsBeforeNavigation,
   trackAddToCart as trackShopifyAddToCart,
@@ -232,7 +232,7 @@ export default function SecondaryProductDetail() {
     toast.success(`${profile.h1 || "Product"} added to cart.`);
   };
 
-  const handleBuyNow = async () => {
+  const handleBuyNow = () => runCheckoutOnce(async () => {
     const item = makeCartItem();
     if (!item || !selectedVariant?.availableForSale) {
       toast.error("Please choose an available option.");
@@ -273,7 +273,7 @@ export default function SecondaryProductDetail() {
     } finally {
       setIsBuying(false);
     }
-  };
+  });
 
   const productJsonLd = useMemo(() => {
     if (!node || !price) return null;

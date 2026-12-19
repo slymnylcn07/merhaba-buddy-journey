@@ -10,7 +10,7 @@ import {
 import { getMarketCountry } from "@/lib/market";
 import { PRIMARY_PRODUCT_PATH } from "@/lib/product-config";
 import { captureOrderAttribution } from "@/lib/order-attribution";
-import { waitForAnalyticsDispatch } from "@/lib/checkout-navigation";
+import { shouldMeasureCheckout, waitForAnalyticsDispatch } from "@/lib/checkout-navigation";
 
 declare global {
   interface Window {
@@ -260,6 +260,10 @@ export const trackBeginCheckout = (items: Array<{
   handle?: string;
 }>, context?: AnalyticsEventContext): Promise<void> => {
   if (!hasAnalyticsConsent()) return Promise.resolve();
+  // Suppress rapid retries of the same basket. No cart keys or buyer data are stored.
+  const key = JSON.stringify(items.map(({id,quantity,price,currency}) =>
+    [id,quantity,price,currency].join("|")).sort());
+  if (!shouldMeasureCheckout(key)) return Promise.resolve();
   const totalValue = items.reduce(
     (sum, item) => sum + parseFloat(item.price) * item.quantity,
     0
