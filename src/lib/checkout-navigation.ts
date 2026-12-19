@@ -27,3 +27,25 @@ export function waitForAnalyticsDispatch(
     try { send(finish); } catch { finish(); }
   });
 }
+
+let checkoutInProgress = false;
+
+/** A checkout attempt includes cart preparation, analytics and navigation. */
+export async function runCheckoutOnce(start: () => Promise<void>): Promise<void> {
+  if (checkoutInProgress) return;
+  checkoutInProgress = true;
+  try {
+    await start();
+  } finally {
+    checkoutInProgress = false;
+  }
+}
+
+// Count a single attempt when someone immediately retries after navigation.
+// In memory only. Different item/quantity/price/currency starts a new attempt.
+let lastMeasured: { basket: string; at: number } | undefined;
+export function shouldMeasureCheckout(basket: string, now = Date.now()): boolean {
+  if (lastMeasured?.basket === basket && now >= lastMeasured.at && now - lastMeasured.at < 10_000) return false;
+  lastMeasured = { basket, at: now };
+  return true;
+}

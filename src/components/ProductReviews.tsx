@@ -1,3 +1,4 @@
+import { OrderFeedback } from "./OrderFeedback";
 import { useState } from "react";
 import { BadgeCheck, ChevronDown, ShieldCheck, Star } from "lucide-react";
 import { Link } from "react-router-dom";
@@ -575,6 +576,7 @@ function ProductReviewsSection({
                 </Link>{" "}
                 to share your experience.
               </p>
+              <OrderFeedback key={publicHandle} handle={publicHandle} />
             </div>
           )}
         </div>

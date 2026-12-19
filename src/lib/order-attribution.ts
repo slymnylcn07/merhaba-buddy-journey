@@ -1,11 +1,14 @@
 import { hasAnalyticsConsent } from "./cookie-consent";
 
 // Session attribution, not lifetime attribution or proof of marketing causality.
-// Never store a full URL, query string, search term, email, click ID or quiz answer.
+// Keep only approved campaign tags. Discard raw URLs, query strings, search terms and click IDs.
 export const ATTRIBUTION_STORAGE_KEY = "fk_order_attribution_v1";
 export const ATTRIBUTION_IDLE_MS = 30 * 60 * 1000;
 const PLACEMENTS = ["mid_article", "article_end", "slide_in"] as const;
 type Placement = typeof PLACEMENTS[number];
+const UTM_KEYS = ["utm_source", "utm_medium", "utm_campaign", "utm_content"] as const;
+type UtmKey = typeof UTM_KEYS[number];
+type CampaignTags = Partial<Record<UtmKey, string>>;
 export interface OrderAttribution {
   version: 1;
   landing: string;
@@ -14,11 +17,13 @@ export interface OrderAttribution {
   lastActivityAt: number;
   guide?: string;
   placement?: Placement;
+  campaignTags?: CampaignTags;
 }
 export interface CartAttribute { key: string; value: string }
 export const ATTRIBUTION_KEYS = [
   "fk_source_status", "fk_first_landing", "fk_referrer_host",
   "fk_visit_started_at", "fk_article_cta", "fk_cta_placement",
+  ...UTM_KEYS.map(key => `fk_${key}` as const),
 ] as const;
 
 function safeSlug(value: unknown): value is string {
@@ -44,6 +49,31 @@ function safeReferrerHost(referrer: string, href: string): string {
   } catch { return "unavailable"; }
 }
 
+function readCampaignTags(readValue: (key: UtmKey) => unknown): CampaignTags | undefined {
+  const tags: CampaignTags = {};
+  for (const key of UTM_KEYS) {
+    const value = readValue(key);
+    // Campaign labels may contain ASCII letters, numbers, hyphens and underscores.
+    // Require a letter and reject long digit sequences, such as phone numbers.
+    if (typeof value === "string" && /^[a-z0-9][a-z0-9_-]{0,63}$/i.test(value) &&
+        /[a-z]/i.test(value) && !/\d{7}/.test(value)) {
+      tags[key] = value;
+    }
+  }
+  return Object.keys(tags).length ? tags : undefined;
+}
+
+function getLandingCampaignTags(href: string): CampaignTags | undefined {
+  try {
+    const url = new URL(href);
+    if (!["https:", "http:"].includes(url.protocol)) return undefined;
+    if (safeLandingPath(href) === "other") return undefined;
+    return readCampaignTags(key => url.searchParams.get(key));
+  } catch {
+    return undefined;
+  }
+}
+
 export function readAttribution(raw: string | null, now: number): OrderAttribution | null {
   try {
     const value = JSON.parse(raw || "null") as OrderAttribution | null;
@@ -53,8 +83,10 @@ export function readAttribution(raw: string | null, now: number): OrderAttributi
     if (value.landing !== "other" && value.landing !== "unknown" &&
         safeLandingPath(`https://flexi-knee.com${value.landing}`) !== value.landing) return null;
     if (typeof value.referrerHost !== "string" || !/^[a-z0-9._-]{1,253}$/i.test(value.referrerHost)) return null;
+    const campaignTags = readCampaignTags(key => value.campaignTags?.[key]);
     return {
       version: 1, landing: value.landing, referrerHost: value.referrerHost,
+      ...(campaignTags ? { campaignTags } : {}),
       startedAt: value.startedAt, lastActivityAt: value.lastActivityAt,
       ...(safeSlug(value.guide) && PLACEMENTS.includes(value.placement as Placement)
         ? { guide: value.guide, placement: value.placement } : {}),
@@ -70,10 +102,12 @@ export function advanceAttribution(
   cta?: { guide: string; placement: string },
 ): OrderAttribution {
   const active = readAttribution(JSON.stringify(previous), now);
+  const campaignTags = active ? undefined : getLandingCampaignTags(href);
   return {
     ...(active || {
       version: 1, landing: safeLandingPath(href),
       referrerHost: safeReferrerHost(referrer, href), startedAt: now,
+      ...(campaignTags ? { campaignTags } : {}),
     }),
     lastActivityAt: now,
     ...(cta && safeSlug(cta.guide) && PLACEMENTS.includes(cta.placement as Placement)
@@ -106,6 +140,7 @@ export function attributionAttributes(attribution: OrderAttribution | null): Car
     attribution?.landing || "", attribution?.referrerHost || "",
     attribution ? new Date(attribution.startedAt).toISOString() : "",
     attribution?.guide || "", attribution?.placement || "",
+    ...UTM_KEYS.map(key => attribution?.campaignTags?.[key] || ""),
   ];
   return ATTRIBUTION_KEYS.map((key, index) => ({ key, value: values[index] }));
 }

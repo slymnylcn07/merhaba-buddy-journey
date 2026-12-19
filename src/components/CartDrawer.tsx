@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState, type FormEvent } from "react";
 import { toast } from "sonner";
-import { navigateToCheckout } from "@/lib/checkout-navigation";
+import { navigateToCheckout, runCheckoutOnce } from "@/lib/checkout-navigation";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import {
@@ -335,7 +335,7 @@ export const CartDrawer = () => {
     }
   };
 
-  const handleCheckout = async () => {
+  const handleCheckout = () => runCheckoutOnce(async () => {
     if (items.length === 0) {
       toast.error("Cart is empty", {
         description: "Add a product before checkout.",
@@ -365,7 +365,7 @@ export const CartDrawer = () => {
         position: "top-center",
       });
     }
-  };
+  });
 
   return (
     <Sheet open={isOpen} onOpenChange={setIsOpen}>
