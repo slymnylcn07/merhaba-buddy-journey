@@ -286,3 +286,25 @@ test("video metrics count actual playback and unique watched ranges, not skipped
     assert.ok(code.includes(context), `Missing video analytics context: ${context}`);
   }
 });
+
+import { readerPaths } from "../src/data/guide-reader-paths";
+import { articleSearchNextSteps } from "../src/data/article-search-next-steps";
+
+test("High-traffic guide paths have a working editorial alternative and a distinct product action", () => {
+  const loaders = source("src/data/article-loaders.ts") + source("src/data/recent-article-loaders.ts");
+  const cohort = ["burning-sensation-in-knee","meniscus-knee-pain-location-chart","hip-to-knee-pain-location-chart","sharp-knee-pain-guide","cycling-knee-pain-bike-fit","sudden-knee-pain-guide","it-band-pain-location-diagram","knee-pain-locations-visual-guide","do-knee-massagers-work","heat-vs-ice-for-knees"];
+  for (const slug of cohort) {
+    const path = readerPaths[slug];
+    assert.ok(path && path.button && path.headline && path.text, slug);
+    const next = articleSearchNextSteps[slug].href;
+    assert.ok(next.startsWith("/guides/") && next !== "/guides/" + slug);
+    assert.ok(loaders.includes('"' + next.slice(8) + '"'), next);
+  }
+  for (const slug of ["burning-sensation-in-knee", "sharp-knee-pain-guide", "sudden-knee-pain-guide"]) {
+    assert.equal(readerPaths[slug]?.readingFirst, true);
+  }
+  const card = source("src/components/PremiumCTA.tsx");
+  assert.equal((card.match(/trackEvent\("view_promotion"/g) || []).length, 1);
+  assert.equal((card.match(/trackEvent\("select_promotion"/g) || []).length, 1);
+  assert.ok(!card.includes("Free shipping over"));
+});

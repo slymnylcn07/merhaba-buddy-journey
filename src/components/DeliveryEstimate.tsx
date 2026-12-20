@@ -1,18 +1,17 @@
-import { useEffect, useState } from "react";
 import { Truck } from "lucide-react";
+import { Link } from "react-router-dom";
 import {
   getDeliveryWindow,
   HANDLING_WINDOW,
   addBusinessDays,
   formatDeliveryDate,
-  hoursUntilMidnight,
 } from "@/lib/delivery-estimates";
-import { formatStandardShippingRate, getShippingPolicy } from "@/lib/shipping-policy";
+import { getShippingPolicy } from "@/lib/shipping-policy";
 import { getMarketCountry } from "@/lib/market";
 
 interface DeliveryEstimateProps {
   className?: string;
-  /** Kart basligi "Free Standard Delivery" mi "Standard Delivery" mi olsun */
+  /** Whether the cart appears to meet its market's free-shipping threshold. */
   freeShipping?: boolean;
   currencyCode?: string;
   /** Sepet gibi dar alanlar icin kucuk surum */
@@ -20,31 +19,18 @@ interface DeliveryEstimateProps {
 }
 
 /**
- * Teslimat karti: baslik + hedef ulke + tarih araligi +
- * hedef ulkenin gece yarisina geri sayim ("Order in the next Xh Ym").
+ * The selected market provides an arrival estimate. Checkout confirms shipping
+ * availability and charges for the delivery address.
  */
 export const DeliveryEstimate = ({
   className = "",
-  freeShipping = true,
+  freeShipping = false,
   currencyCode,
   compact = false,
 }: DeliveryEstimateProps) => {
   const country = getMarketCountry();
   const shippingPolicy = getShippingPolicy(country);
-  const marketLabel = shippingPolicy.marketLabel;
-  const standardShippingLabel =
-    currencyCode && currencyCode !== shippingPolicy.currencyCode
-      ? "calculated at checkout"
-      : formatStandardShippingRate(country);
-  const [countdown, setCountdown] = useState<{ hours: number; minutes: number } | null>(() =>
-    hoursUntilMidnight(country),
-  );
-
-  // Geri sayimi dakikada bir tazele
-  useEffect(() => {
-    const id = window.setInterval(() => setCountdown(hoursUntilMidnight(country)), 60_000);
-    return () => window.clearInterval(id);
-  }, [country]);
+  const matchingMarket = !currencyCode || currencyCode === shippingPolicy.currencyCode;
 
   const window_ = getDeliveryWindow(country);
   const now = new Date();
@@ -66,22 +52,24 @@ export const DeliveryEstimate = ({
           compact ? "h-8 w-8" : "h-10 w-10"
         }`}
       >
-        <Truck className={compact ? "h-4 w-4 text-blue-600" : "h-5 w-5 text-blue-600"} />
+        <Truck aria-hidden="true" className={compact ? "h-4 w-4 text-blue-600" : "h-5 w-5 text-blue-600"} />
       </span>
       <div className="min-w-0 text-left">
         <p className={`font-bold text-slate-950 ${compact ? "text-xs leading-4" : "text-sm leading-5"}`}>
-          {freeShipping
-            ? "Free Standard Delivery"
-            : `Standard Delivery · ${standardShippingLabel}`}
+          Shipping and delivery
         </p>
-        <p className={`text-slate-600 ${compact ? "text-[11px] leading-4" : "text-xs leading-5"}`}>
-          To <span className="font-semibold text-slate-800">{marketLabel}</span> · {startDate} – {endDate}
-        </p>
-        {countdown && (
-          <p className={`text-blue-700 ${compact ? "text-[10px] leading-4" : "text-[11px] leading-4"}`}>
-            Order in the next {countdown.hours}h {countdown.minutes}m for these dates
+        {matchingMarket && (
+          <p className={`text-slate-600 ${compact ? "text-[11px] leading-4" : "text-xs leading-5"}`}>
+            Estimated arrival for {shippingPolicy.marketLabel} · {startDate} – {endDate}
           </p>
         )}
+        <p className={`text-slate-600 ${compact ? "text-[11px] leading-4" : "text-xs leading-5"}`}>
+          Enter your delivery address at checkout to see available options and shipping costs.
+          {freeShipping && matchingMarket && " Free shipping applies to eligible orders and destinations."}
+        </p>
+        <Link to="/shipping-policy" className="mt-1 inline-block text-xs font-semibold text-blue-700 underline underline-offset-2">
+          Shipping policy and regional estimates
+        </Link>
       </div>
     </div>
   );

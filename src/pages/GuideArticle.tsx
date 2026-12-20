@@ -19,6 +19,7 @@ import ArticleFaqAccordion from "@/components/ArticleFaqAccordion";
 import { ArticleQuizCard } from "@/components/ArticleQuizCard";
 import { ArticleNewsletterCard } from "@/components/ArticleNewsletterCard";
 import { ArticleSearchNextStep } from "@/components/ArticleSearchNextStep";
+import { readerPaths } from "@/data/guide-reader-paths";
 import { ArticleSlideInCTA } from "@/components/ArticleSlideInCTA";
 import ArticleMidProductCTA from "@/components/ArticleMidProductCTA";
 import PremiumCTA from "@/components/PremiumCTA";
@@ -213,7 +214,8 @@ const GuideArticle = () => {
   const quickAnswer = resolveArticleQuickAnswer(article.content, article.quickAnswer, article.intro);
   const hasVisibleFaq = containsVisibleFaq(article.content);
   const ctaCopy = allArticleCTAs[article.slug];
-  const articleContentWithMidCTA = insertMidArticleProductCTA(
+  const readerPath = readerPaths[article.slug];
+  const articleContentWithMidCTA = readerPath?.readingFirst ? quickAnswer.content : insertMidArticleProductCTA(
     quickAnswer.content,
     <ArticleMidProductCTA
       key={`mid-product-${article.slug}`}
@@ -614,7 +616,7 @@ const GuideArticle = () => {
         </section>
       </main>
 
-      <ArticleSlideInCTA slug={slug} title={article.title} />
+      {!readerPath && <ArticleSlideInCTA slug={slug} title={article.title} />}
       <Footer />
     </>
   );

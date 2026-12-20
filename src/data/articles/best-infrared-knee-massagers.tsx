@@ -17,8 +17,8 @@ export const bestInfraredKneeMassagers: ArticleExport = {
       "worth comparing are adjustable heat levels, a secure wrap that fits your leg circumference, a " +
       "session timer with automatic shut off, and battery life if you want to move while wearing it. Any of " +
       "them is a comfort tool. None treats the underlying cause of knee pain.",
-    metaTitle: "Best Infrared Knee Massagers 2026 | Buying Guide & What to Know",
-    metaDescription: "Explore infrared knee massagers, key features to consider, and how they support daily knee comfort.",
+    metaTitle: "Infrared Knee Massagers: A Buyer’s Checklist",
+    metaDescription: "Compare infrared knee massagers by fit, power, timer and documented light output. See which specifications to check before buying a wrap.",
     heroImage: heroInfraredMassager,
     publishedDate: "January 19, 2026",
     nextSlug: "intermittent-knee-pain-guide",
@@ -51,6 +51,7 @@ export const bestInfraredKneeMassagers: ArticleExport = {
         </InfoBox>
 
         <h2>Key Features to Consider</h2>
+        <p>For each model, write down its stated wavelength, wrap measurements, timer and power source. Leave a blank where the manufacturer gives no specification. A photo of glowing LEDs cannot confirm the wavelength. For the terminology, see <Link className="font-medium text-primary underline underline-offset-4" to="/guides/infrared-knee-massager-guide-2026">how infrared knee massager settings differ</Link>.</p>
         <p>
           When evaluating an <strong>infrared knee device</strong>, several features distinguish one product from another. Understanding these can help you identify what matters most for your specific needs and daily routine.
         </p>

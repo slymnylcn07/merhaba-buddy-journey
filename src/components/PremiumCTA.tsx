@@ -1,6 +1,7 @@
 import { type CSSProperties, useEffect, useRef, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { ArrowRight, CheckCircle2, Star } from "lucide-react";
+import { readerPaths } from "@/data/guide-reader-paths";
 import { trackEvent } from "@/hooks/use-google-analytics";
 import { trackClarityEvent } from "@/hooks/use-microsoft-clarity";
 import { getProducts, ShopifyProduct } from "@/lib/shopify";
@@ -18,7 +19,6 @@ import {
   markGuideOfferSource,
 } from "@/lib/guide-offer";
 import {
-  formatFreeShippingThreshold,
   formatMarketMoney,
   getSafeUsdFallbackPrice,
   hasProductPriceRange,
@@ -245,11 +245,12 @@ const PremiumCTA = ({
   const mappedCopy: ArticleCtaCopy | undefined = slug ? articleCTAs[slug] || recentArticleCTAs[slug] : undefined;
   const rec: ProductRec = pickProductForSlug(slug);
   const demo = getArticleProductDemo(slug, placement, rec.handle);
-  const ctaVariant = demo?.variant || mappedCopy?.variant || "guide-product-card-v3";
+  const path = slug ? readerPaths[slug] : undefined;
+  const ctaVariant = path ? "reader-fit-v1" : demo?.variant || mappedCopy?.variant || "guide-product-card-v3";
   const presentation =
     CTA_PRODUCT_PRESENTATIONS[rec.handle] || CTA_PRODUCT_PRESENTATIONS[PRODUCT_RECS.main.handle];
-  const displayHeadline = getDisplayHeadline(headline || mappedCopy?.headline, presentation);
-  const displaySupport = getDisplaySupport(text || mappedCopy?.text, presentation);
+  const displayHeadline = path?.headline ?? getDisplayHeadline(headline || mappedCopy?.headline, presentation);
+  const displaySupport = path?.text ?? getDisplaySupport(text || mappedCopy?.text, presentation);
   const feedback = getProductMarketplaceFeedback(rec.handle);
   const cardRef = useRef<HTMLDivElement>(null);
   const impressionSent = useRef(false);
@@ -357,7 +358,7 @@ const PremiumCTA = ({
 
     const observer = new IntersectionObserver(
       ([entry]) => {
-        if (!entry.isIntersecting) return;
+        if (!entry.isIntersecting || entry.intersectionRatio < 0.35) return;
         sendImpression();
         observer.disconnect();
       },
@@ -387,7 +388,7 @@ const PremiumCTA = ({
   const warrantyCopy = rec.handle === PRODUCT_RECS.main.handle
     ? "30-day returns · 2-year limited warranty"
     : "30-day returns · Secure Shopify checkout";
-  const shippingCopy = `Free shipping over ${formatFreeShippingThreshold()}`;
+  const shippingCopy = "Shipping calculated at checkout";
   const isMidArticle = placement === "mid_article";
   const objectPositionStyle = {
     "--cta-object-mobile": demo?.mobileObjectPosition || presentation.mobileObjectPosition,
@@ -405,7 +406,7 @@ const PremiumCTA = ({
     >
       <div className="bg-slate-950 px-4 py-1.5 sm:px-5">
         <p className="!m-0 whitespace-nowrap !text-[9px] font-semibold uppercase !leading-4 tracking-[0.13em] !text-slate-200 sm:!text-[10px]">
-          The device discussed in this guide
+          {path ? "Optional product details" : "From the FlexiKnee shop"}
         </p>
       </div>
 
@@ -450,10 +451,10 @@ const PremiumCTA = ({
         <div className={`min-w-0 ${isMidArticle ? "p-3.5 sm:p-5" : "p-5 sm:p-6"}`}>
           <div>
             <h3 className={`!m-0 font-semibold !leading-[1.25] tracking-[-0.02em] text-slate-950 ${isMidArticle ? "!text-[18px]" : "!text-[19px]"}`}>
-              {displayHeadline}
+              {path && !isMidArticle && !path.readingFirst ? rec.title : displayHeadline}
             </h3>
             <p className={`!mb-0 !mt-2 text-slate-600 ${isMidArticle ? "!text-[13px] !leading-[18px]" : "!text-sm !leading-5"}`}>
-              {displaySupport}
+              {path && !isMidArticle && !path.readingFirst ? "Check the features below, then see the current price and available options." : displaySupport}
             </p>
           </div>
 
@@ -471,7 +472,7 @@ const PremiumCTA = ({
                 ))}
               </ul>
 
-              <p className="!mb-0 !mt-4 !text-[13px] font-normal !leading-5 text-slate-500">{rec.title}</p>
+              {(!path || path.readingFirst) && <p className="!mb-0 !mt-4 !text-[13px] font-normal !leading-5 text-slate-500">{rec.title}</p>}
             </>
           )}
 
@@ -493,12 +494,13 @@ const PremiumCTA = ({
           </div>
 
           <Link
+            aria-label={path ? path.button + " · " + rec.title : undefined}
             to={offerProductPath}
             onClick={handleProductClick}
             className={`${isMidArticle ? "mt-2.5 min-h-11 py-2.5" : "mt-3 min-h-12 py-3"} flex w-full items-center justify-center gap-2 rounded-xl bg-blue-600 px-4 text-center text-base font-bold leading-5 !text-white !no-underline transition-colors hover:bg-blue-700 hover:!text-white hover:!no-underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-600 focus-visible:ring-offset-2`}
           >
             <span>
-              {mappedCopy?.buttonText || "See how it works"}
+              {path?.button || mappedCopy?.buttonText || "See how it works"}
             </span>
             <ArrowRight className="h-4 w-4 shrink-0" aria-hidden="true" />
           </Link>

@@ -70,6 +70,7 @@ export default function SecondaryProductDetail() {
   const [product, setProduct] = useState<ShopifyProduct | null>(null);
   const [isLoading, setIsLoading] = useState(true);
   const [selectedImage, setSelectedImage] = useState(0);
+  const purchaseOptionsRef = useRef<HTMLFieldSetElement>(null);
   const [selectedVariantId, setSelectedVariantId] = useState("");
   const [quantity, setQuantity] = useState(1);
   const [isBuying, setIsBuying] = useState(false);
@@ -120,6 +121,7 @@ export default function SecondaryProductDetail() {
   const variants = useMemo(() => node?.variants.edges.map((edge) => edge.node) || [], [node]);
   const selectedVariant = variants.find((variant) => variant.id === selectedVariantId) || variants[0];
   const options = node?.options.filter((option) => option.name.toLowerCase() !== "title") || [];
+  const hasProductChoices = options.some((option) => option.values.length > 1);
   const images = useMemo(() => node?.images.edges.map((edge) => edge.node) || [], [node]);
   const price = selectedVariant?.price || node?.priceRange.minVariantPrice;
   const compareAt =
@@ -357,7 +359,7 @@ export default function SecondaryProductDetail() {
   const mainImage = images[selectedImage] || images[0];
 
   return (
-    <div className="min-h-screen bg-white pb-24 text-slate-950 lg:pb-0">
+    <div className="min-h-screen bg-white pb-[calc(6rem+env(safe-area-inset-bottom))] text-slate-950 lg:pb-0">
       <Helmet>
         <title>{profile.seoTitle}</title>
         <meta name="description" content={profile.seoDescription} />
@@ -390,15 +392,15 @@ export default function SecondaryProductDetail() {
           </div>
         </section>
 
-        <section className="bg-[radial-gradient(circle_at_80%_10%,rgba(37,99,235,0.10),transparent_32%),linear-gradient(180deg,#fff_0%,#f8fbff_100%)] py-8 lg:py-14">
+        <section className="bg-[radial-gradient(circle_at_80%_10%,rgba(37,99,235,0.10),transparent_32%),linear-gradient(180deg,#fff_0%,#f8fbff_100%)] py-5 sm:py-8 lg:py-14">
           <div className="mx-auto grid max-w-7xl gap-8 px-4 sm:px-6 xl:grid-cols-[minmax(0,1fr)_minmax(420px,540px)] xl:items-start lg:px-8">
             <div className="min-w-0">
-              <div className="flex min-h-[360px] items-center justify-center overflow-hidden rounded-[2rem] border border-slate-200 bg-white p-4 shadow-[0_35px_100px_-75px_rgba(15,23,42,0.8)] sm:min-h-[520px]">
+              <div className="flex min-h-[clamp(14rem,75vw,22.5rem)] items-center justify-center overflow-hidden rounded-[2rem] border border-slate-200 bg-white p-4 shadow-[0_35px_100px_-75px_rgba(15,23,42,0.8)] sm:min-h-[520px]">
                 {mainImage ? (
                   <img
                     src={mainImage.url}
                     alt={mainImage.altText || profile.h1}
-                    className="max-h-[650px] w-full rounded-[1.5rem] object-contain"
+                    className="max-h-[22.5rem] w-full rounded-[1.5rem] object-contain sm:max-h-[650px]"
                     fetchPriority="high"
                   />
                 ) : (
@@ -413,7 +415,7 @@ export default function SecondaryProductDetail() {
                       key={`${image.url}-${index}`}
                       type="button"
                       onClick={() => setSelectedImage(index)}
-                      className={`h-20 w-20 shrink-0 snap-start overflow-hidden rounded-2xl border bg-white p-1 transition sm:h-24 sm:w-24 ${
+                      className={`h-16 w-16 shrink-0 snap-start overflow-hidden rounded-2xl border bg-white p-1 transition sm:h-24 sm:w-24 ${
                         selectedImage === index ? "border-blue-500 shadow-md" : "border-slate-200 hover:border-slate-400"
                       }`}
                       aria-label={`View product image ${index + 1}`}
@@ -437,61 +439,65 @@ export default function SecondaryProductDetail() {
                 <p className="mt-4 text-base leading-7 text-slate-600">{profile.summary}</p>
                 <BenefitIconsRow benefits={pageConfig.benefits} />
 
-
-
-                {options.map((option) => {
-                  const chosen = selectedVariant?.selectedOptions.find((selected) => selected.name === option.name)?.value;
-                  // 3'e kadar secenek: pill; fazlasi: sik acilir menu
-                  if (option.values.length > 3) {
-                    return (
-                      <div key={option.name} className="mt-6">
-                        <div className="mb-2 flex items-center justify-between">
-                          <p className="text-sm font-semibold text-slate-900">{option.name}</p>
-                          {option.name.toLowerCase() === "size" && <SizeChartTrigger profileKey={profile.key} />}
-                        </div>
-                        <Select value={chosen} onValueChange={(value) => selectOption(option.name, value)}>
-                          <SelectTrigger className="h-12 w-full rounded-2xl border-slate-300 bg-white px-4 text-sm font-medium text-slate-900 focus:ring-2 focus:ring-blue-500">
-                            <SelectValue placeholder={`Select ${option.name.toLowerCase()}`} />
-                          </SelectTrigger>
-                          <SelectContent className="max-h-72 rounded-2xl border-slate-200 bg-white shadow-xl">
+                {options.length > 0 && (
+                  <fieldset ref={purchaseOptionsRef} tabIndex={-1} className="min-w-0 scroll-mt-24">
+                    <legend className="sr-only">Product options</legend>
+                    {options.map((option) => {
+                      const chosen = selectedVariant?.selectedOptions.find((selected) => selected.name === option.name)?.value;
+                      // 3'e kadar secenek: pill; fazlasi: sik acilir menu
+                      if (option.values.length > 3) {
+                        return (
+                          <div key={option.name} className="mt-6">
+                            <div className="mb-2 flex items-center justify-between">
+                              <p className="text-sm font-semibold text-slate-900">{option.name}</p>
+                              {option.name.toLowerCase() === "size" && <SizeChartTrigger profileKey={profile.key} />}
+                            </div>
+                            <Select value={chosen} onValueChange={(value) => selectOption(option.name, value)}>
+                              <SelectTrigger aria-label={option.name} className="h-12 w-full rounded-2xl border-slate-300 bg-white px-4 text-sm font-medium text-slate-900 focus:ring-2 focus:ring-blue-500">
+                                <SelectValue placeholder={`Select ${option.name.toLowerCase()}`} />
+                              </SelectTrigger>
+                              <SelectContent className="max-h-72 rounded-2xl border-slate-200 bg-white shadow-xl">
+                                {option.values.map((value) => (
+                                  <SelectItem key={value} value={value} className="rounded-xl py-2.5 text-sm">
+                                    {value}
+                                  </SelectItem>
+                                ))}
+                              </SelectContent>
+                            </Select>
+                          </div>
+                        );
+                      }
+                      return (
+                        <div key={option.name} className="mt-6">
+                          <div className="flex items-center justify-between gap-3">
+                            <p className="text-sm font-semibold text-slate-900">{option.name}</p>
+                            <span className="flex items-center gap-3">
+                              {option.name.toLowerCase() === "size" && <SizeChartTrigger profileKey={profile.key} />}
+                              <span className="text-xs text-slate-500">{chosen}</span>
+                            </span>
+                          </div>
+                          <div className="mt-3 flex flex-wrap gap-2">
                             {option.values.map((value) => (
-                              <SelectItem key={value} value={value} className="rounded-xl py-2.5 text-sm">
+                              <button
+                                key={value}
+                                type="button"
+                                onClick={() => selectOption(option.name, value)}
+                                aria-pressed={chosen === value}
+                                className={`min-h-11 rounded-full border px-4 py-2 text-sm font-medium transition ${
+                                  chosen === value
+                                    ? "border-slate-950 bg-slate-950 text-white"
+                                    : "border-slate-300 bg-white text-slate-700 hover:border-slate-500"
+                                }`}
+                              >
                                 {value}
-                              </SelectItem>
+                              </button>
                             ))}
-                          </SelectContent>
-                        </Select>
-                      </div>
-                    );
-                  }
-                  return (
-                    <div key={option.name} className="mt-6">
-                      <div className="flex items-center justify-between gap-3">
-                        <p className="text-sm font-semibold text-slate-900">{option.name}</p>
-                        <span className="flex items-center gap-3">
-                          {option.name.toLowerCase() === "size" && <SizeChartTrigger profileKey={profile.key} />}
-                          <span className="text-xs text-slate-500">{chosen}</span>
-                        </span>
-                      </div>
-                      <div className="mt-3 flex flex-wrap gap-2">
-                        {option.values.map((value) => (
-                          <button
-                            key={value}
-                            type="button"
-                            onClick={() => selectOption(option.name, value)}
-                            className={`rounded-full border px-4 py-2 text-sm font-medium transition ${
-                              chosen === value
-                                ? "border-slate-950 bg-slate-950 text-white"
-                                : "border-slate-300 bg-white text-slate-700 hover:border-slate-500"
-                            }`}
-                          >
-                            {value}
-                          </button>
-                        ))}
-                      </div>
-                    </div>
-                  );
-                })}
+                          </div>
+                        </div>
+                      );
+                    })}
+                  </fieldset>
+                )}
 
                 <OfferSelector
                   qty={quantity as 1 | 2}
@@ -508,7 +514,7 @@ export default function SecondaryProductDetail() {
                   <button
                     type="button"
                     onClick={handleAddToCart}
-                    disabled={!selectedVariant?.availableForSale}
+                    disabled={!selectedVariant?.availableForSale || isBuying}
                     className="inline-flex items-center justify-center gap-2 rounded-full bg-blue-600 px-6 py-3.5 text-sm font-semibold text-white transition hover:bg-blue-700 disabled:cursor-not-allowed disabled:bg-slate-300"
                   >
                     <ShoppingBag className="h-4 w-4" />
@@ -687,7 +693,7 @@ export default function SecondaryProductDetail() {
 
       </main>
 
-      <div className="fixed inset-x-0 bottom-0 z-40 border-t border-slate-200 bg-white/95 p-3 shadow-[0_-15px_40px_-25px_rgba(15,23,42,0.45)] backdrop-blur lg:hidden">
+      <div className="fixed inset-x-0 bottom-0 z-30 border-t border-slate-200 bg-white/95 px-3 pt-3 pb-[calc(0.75rem+env(safe-area-inset-bottom))] shadow-[0_-15px_40px_-25px_rgba(15,23,42,0.45)] backdrop-blur lg:hidden">
         <div className="mx-auto flex max-w-xl items-center gap-3">
           <div className="min-w-0 flex-1">
             <p className="truncate text-sm font-semibold text-slate-950">{guideOfferReady ? selectedOffer.usesGuideOffer ? "GUIDE10 estimate" : "Quantity offer estimate" : profile.h1}</p>
@@ -698,9 +704,27 @@ export default function SecondaryProductDetail() {
               </p>
             )}
           </div>
-          <button type="button" onClick={handleAddToCart} disabled={!selectedVariant?.availableForSale} className="rounded-full bg-blue-600 px-5 py-3 text-sm font-semibold text-white disabled:bg-slate-300">
-            Add to cart
-          </button>
+          {hasProductChoices ? (
+            <button
+              type="button"
+              onClick={() => {
+                purchaseOptionsRef.current?.scrollIntoView({ block: "start" });
+                purchaseOptionsRef.current?.focus({ preventScroll: true });
+              }}
+              className="min-h-11 shrink-0 rounded-full bg-blue-600 px-4 py-3 text-sm font-semibold text-white hover:bg-blue-700"
+            >
+              Choose options
+            </button>
+          ) : (
+            <button
+              type="button"
+              onClick={handleAddToCart}
+              disabled={!selectedVariant?.availableForSale || isBuying}
+              className="min-h-11 shrink-0 rounded-full bg-blue-600 px-4 py-3 text-sm font-semibold text-white disabled:bg-slate-300"
+            >
+              {selectedVariant?.availableForSale ? "Add to cart" : "Currently unavailable"}
+            </button>
+          )}
         </div>
       </div>
 

@@ -168,6 +168,7 @@ export default function ProductDetail() {
   }, [handle]);
 
   const variant = selectLandingVariant(product?.node.variants.edges.map((edge) => edge.node) || [], search);
+  const purchaseDisabled = !variant?.availableForSale || isLoading || isBuying;
   const variantPrice = variant?.price.amount || product?.node.priceRange.minVariantPrice.amount || "59.99";
   const currency = variant?.price.currencyCode || product?.node.priceRange.minVariantPrice.currencyCode || "GBP";
   const basePrice = Number(variantPrice || 0);
@@ -373,7 +374,7 @@ export default function ProductDetail() {
   });
 
   return (
-    <div className="min-h-screen bg-white pb-24 text-slate-950 lg:pb-0">
+    <div className="min-h-screen bg-white pb-[calc(6rem+env(safe-area-inset-bottom))] text-slate-950 lg:pb-0">
       <Helmet>
         <title>{productTitle} | FlexiKnee</title>
         <meta
@@ -410,7 +411,7 @@ export default function ProductDetail() {
                 <img
                   src={gallery[selectedImage]?.src || fallbackGallery[0].src}
                   alt={gallery[selectedImage]?.alt || productTitle}
-                  className="h-[360px] w-full rounded-[1.45rem] object-contain object-center sm:h-[500px] sm:rounded-[1.8rem] lg:h-[710px] lg:rounded-[2.1rem]"
+                  className="h-[clamp(14rem,75vw,22.5rem)] w-full rounded-[1.45rem] object-contain object-center sm:h-[500px] sm:rounded-[1.8rem] lg:h-[710px] lg:rounded-[2.1rem]"
                   fetchPriority="high"
                 />
               </div>
@@ -420,7 +421,7 @@ export default function ProductDetail() {
                   <button
                     key={`${image.src}-${index}`}
                     onClick={() => setSelectedImage(index)}
-                    className={`h-20 w-20 flex-shrink-0 overflow-hidden rounded-2xl border bg-white p-1 transition sm:h-24 sm:w-24 ${
+                    className={`h-16 w-16 flex-shrink-0 overflow-hidden rounded-2xl border bg-white p-1 transition sm:h-24 sm:w-24 ${
                       selectedImage === index ? "border-blue-500 shadow-lg shadow-blue-500/10" : "border-slate-200 hover:border-slate-300"
                     }`}
                     aria-label={`View image ${index + 1}`}
@@ -465,10 +466,10 @@ export default function ProductDetail() {
                 />
 
                 <div className="mt-5 grid gap-3">
-                  <Button onClick={handleAddToCart} disabled={!variant || isLoading} className="h-12 rounded-full bg-blue-600 text-base font-semibold text-white hover:bg-blue-700">
-                    Add to Cart - {displayPrice}
+                  <Button onClick={handleAddToCart} disabled={purchaseDisabled} className="h-12 rounded-full bg-blue-600 text-base font-semibold text-white hover:bg-blue-700">
+                    {variant.availableForSale ? `Add to Cart - ${displayPrice}` : "Currently unavailable"}
                   </Button>
-                  <Button onClick={handleBuyNow} disabled={!variant || isLoading || isBuying} variant="outline" className="h-12 rounded-full border-slate-300 text-base font-semibold text-slate-950 hover:bg-slate-950 hover:text-white">
+                  <Button onClick={handleBuyNow} disabled={purchaseDisabled} variant="outline" className="h-12 rounded-full border-slate-300 text-base font-semibold text-slate-950 hover:bg-slate-950 hover:text-white">
                     {isBuying ? "Opening checkout..." : "Buy Now"}
                   </Button>
                 </div>
@@ -624,7 +625,7 @@ export default function ProductDetail() {
         </section>
       </main>
 
-      <div className="fixed inset-x-0 bottom-0 z-50 border-t border-slate-200 bg-white/95 p-3 shadow-[0_-18px_60px_-35px_rgba(15,23,42,0.65)] backdrop-blur lg:hidden">
+      <div className="fixed inset-x-0 bottom-0 z-30 border-t border-slate-200 bg-white/95 px-3 pt-3 pb-[calc(0.75rem+env(safe-area-inset-bottom))] shadow-[0_-18px_60px_-35px_rgba(15,23,42,0.65)] backdrop-blur lg:hidden">
         <div className="mx-auto flex max-w-xl items-center gap-2 min-[390px]:gap-3">
           <div className="min-w-0 flex-1">
             <p className="truncate text-xs font-medium text-slate-500">{guideOfferReady ? selectedOffer.usesGuideOffer ? "GUIDE10 estimate" : "Quantity offer estimate" : "FlexiKnee Massager"}</p>
@@ -633,12 +634,18 @@ export default function ProductDetail() {
               {displayPrice}
             </p>
           </div>
-          <Button onClick={handleAddToCart} disabled={!variant || isLoading} className="h-11 rounded-full bg-blue-600 px-4 text-sm font-semibold text-white min-[390px]:px-5">
-            Add
-          </Button>
-          <Button onClick={handleBuyNow} disabled={!variant || isLoading || isBuying} className="h-11 rounded-full bg-slate-950 px-4 text-sm font-semibold text-white min-[390px]:px-5">
-            Buy
-          </Button>
+          {variant.availableForSale ? (
+            <>
+              <Button onClick={handleAddToCart} disabled={purchaseDisabled} className="h-11 rounded-full bg-blue-600 px-3 text-sm font-semibold text-white min-[390px]:px-5">
+                Add to cart
+              </Button>
+              <Button onClick={handleBuyNow} disabled={purchaseDisabled} className="h-11 rounded-full bg-slate-950 px-3 text-sm font-semibold text-white min-[390px]:px-5">
+                {isBuying ? "Opening…" : "Buy now"}
+              </Button>
+            </>
+          ) : (
+            <p className="text-sm font-medium text-slate-600">Currently unavailable</p>
+          )}
         </div>
       </div>
 
