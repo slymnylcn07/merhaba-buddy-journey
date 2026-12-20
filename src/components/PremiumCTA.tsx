@@ -246,11 +246,17 @@ const PremiumCTA = ({
   const rec: ProductRec = pickProductForSlug(slug);
   const demo = getArticleProductDemo(slug, placement, rec.handle);
   const path = slug ? readerPaths[slug] : undefined;
+  const isMidArticle = placement === "mid_article";
+  const pathButton = (isMidArticle ? undefined : path?.end?.button) || path?.button;
   const ctaVariant = path ? "reader-fit-v1" : demo?.variant || mappedCopy?.variant || "guide-product-card-v3";
   const presentation =
     CTA_PRODUCT_PRESENTATIONS[rec.handle] || CTA_PRODUCT_PRESENTATIONS[PRODUCT_RECS.main.handle];
-  const displayHeadline = path?.headline ?? getDisplayHeadline(headline || mappedCopy?.headline, presentation);
-  const displaySupport = path?.text ?? getDisplaySupport(text || mappedCopy?.text, presentation);
+  const displayHeadline = path
+    ? rec.title
+    : getDisplayHeadline(headline || mappedCopy?.headline, presentation);
+  const displaySupport = path
+    ? (isMidArticle ? path.text : path.end?.text)
+    : getDisplaySupport(text || mappedCopy?.text, presentation);
   const feedback = getProductMarketplaceFeedback(rec.handle);
   const cardRef = useRef<HTMLDivElement>(null);
   const impressionSent = useRef(false);
@@ -389,7 +395,6 @@ const PremiumCTA = ({
     ? "30-day returns · 2-year limited warranty"
     : "30-day returns · Secure Shopify checkout";
   const shippingCopy = "Shipping calculated at checkout";
-  const isMidArticle = placement === "mid_article";
   const objectPositionStyle = {
     "--cta-object-mobile": demo?.mobileObjectPosition || presentation.mobileObjectPosition,
     "--cta-object-desktop": demo?.desktopObjectPosition || presentation.desktopObjectPosition,
@@ -405,8 +410,8 @@ const PremiumCTA = ({
       className={`premium-article-cta not-prose mx-auto w-full max-w-[720px] overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-[0_16px_45px_-34px_rgba(15,23,42,0.45)] ${isMidArticle ? "my-7" : "my-10"}`}
     >
       <div className="bg-slate-950 px-4 py-1.5 sm:px-5">
-        <p className="!m-0 whitespace-nowrap !text-[9px] font-semibold uppercase !leading-4 tracking-[0.13em] !text-slate-200 sm:!text-[10px]">
-          {path ? "Optional product details" : "From the FlexiKnee shop"}
+        <p className="!m-0 !text-[9px] font-semibold uppercase !leading-4 tracking-[0.13em] !text-slate-200 sm:!text-[10px]">
+          {path ? (isMidArticle ? path.midLabel : path.endLabel) : "From the FlexiKnee shop"}
         </p>
       </div>
 
@@ -451,11 +456,13 @@ const PremiumCTA = ({
         <div className={`min-w-0 ${isMidArticle ? "p-3.5 sm:p-5" : "p-5 sm:p-6"}`}>
           <div>
             <h3 className={`!m-0 font-semibold !leading-[1.25] tracking-[-0.02em] text-slate-950 ${isMidArticle ? "!text-[18px]" : "!text-[19px]"}`}>
-              {path && !isMidArticle && !path.readingFirst ? rec.title : displayHeadline}
+              {displayHeadline}
             </h3>
-            <p className={`!mb-0 !mt-2 text-slate-600 ${isMidArticle ? "!text-[13px] !leading-[18px]" : "!text-sm !leading-5"}`}>
-              {path && !isMidArticle && !path.readingFirst ? "Check the features below, then see the current price and available options." : displaySupport}
-            </p>
+            {displaySupport && (
+              <p className={`!mb-0 !mt-2 text-slate-600 ${isMidArticle ? "!text-[13px] !leading-[18px]" : "!text-sm !leading-5"}`}>
+                {displaySupport}
+              </p>
+            )}
           </div>
 
           {!isMidArticle && (
@@ -472,7 +479,7 @@ const PremiumCTA = ({
                 ))}
               </ul>
 
-              {(!path || path.readingFirst) && <p className="!mb-0 !mt-4 !text-[13px] font-normal !leading-5 text-slate-500">{rec.title}</p>}
+              {!path && <p className="!mb-0 !mt-4 !text-[13px] font-normal !leading-5 text-slate-500">{rec.title}</p>}
             </>
           )}
 
@@ -494,13 +501,13 @@ const PremiumCTA = ({
           </div>
 
           <Link
-            aria-label={path ? path.button + " · " + rec.title : undefined}
+            aria-label={pathButton ? pathButton + " · " + rec.title : undefined}
             to={offerProductPath}
             onClick={handleProductClick}
             className={`${isMidArticle ? "mt-2.5 min-h-11 py-2.5" : "mt-3 min-h-12 py-3"} flex w-full items-center justify-center gap-2 rounded-xl bg-blue-600 px-4 text-center text-base font-bold leading-5 !text-white !no-underline transition-colors hover:bg-blue-700 hover:!text-white hover:!no-underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-600 focus-visible:ring-offset-2`}
           >
             <span>
-              {path?.button || mappedCopy?.buttonText || "See how it works"}
+              {pathButton || mappedCopy?.buttonText || "See how it works"}
             </span>
             <ArrowRight className="h-4 w-4 shrink-0" aria-hidden="true" />
           </Link>

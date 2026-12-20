@@ -1,4 +1,4 @@
-import { Truck, RotateCcw, Lock } from "lucide-react";
+import { RotateCcw, Lock } from "lucide-react";
 import { Link } from "react-router-dom";
 import {
   Accordion,
@@ -160,13 +160,12 @@ export const OfferSelector = ({
 };
 
 /* ------------------------------------------------------------------ */
-/* 4) Güven şeridi, tek satır, üç hücre, Thrive stili                 */
+/* 4) Güven şeridi, tek satır, iki hücre, Thrive stili                 */
 /* ------------------------------------------------------------------ */
 
 export const TrustStrip = () => (
-  <div className="mt-5 grid grid-cols-3 divide-x divide-slate-200 rounded-2xl border border-slate-200 bg-slate-50">
+  <div className="mt-5 grid grid-cols-2 divide-x divide-slate-200 rounded-2xl border border-slate-200 bg-slate-50">
     {[
-      { icon: Truck, top: "SHIPPING", bottom: "Options at checkout" },
       { icon: RotateCcw, top: "30-DAY RETURNS", bottom: "From delivery" },
       { icon: Lock, top: "SECURE CHECKOUT", bottom: "SSL encrypted" },
     ].map(({ icon: Icon, top, bottom }) => (

@@ -88,6 +88,10 @@ export const PRODUCT_RECS: Record<string, ProductRec> = {
 };
 
 const SLUG_OVERRIDES: Record<string, keyof typeof PRODUCT_RECS> = {
+  "burning-sensation-in-knee": "main",
+  "sharp-knee-pain-guide": "main",
+  "sudden-knee-pain-guide": "main",
+  "best-supplements-for-knee-pain": "main",
   "it-band-pain-location-diagram": "sleeve",
   "cycling-knee-pain-bike-fit": "sleeve",
   "gifts-for-parents-with-knee-pain": "main",

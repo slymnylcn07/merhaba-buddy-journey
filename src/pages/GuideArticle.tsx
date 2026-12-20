@@ -101,8 +101,9 @@ function insertMidArticleProductCTA(content: ReactNode, cta: ReactNode): ReactNo
     headingsSeen += headingsInChild;
   });
 
-  if (headingsSeen < 2 && insertionIndex < 0) return content;
-  if (insertionIndex < 0) insertionIndex = children.length;
+  if (insertionIndex < 0) {
+    insertionIndex = headingsSeen < 2 ? Math.ceil(children.length / 2) : children.length;
+  }
 
   const nextChildren: ReactNode[] = [...children];
   nextChildren.splice(insertionIndex, 0, cta);
@@ -215,7 +216,7 @@ const GuideArticle = () => {
   const hasVisibleFaq = containsVisibleFaq(article.content);
   const ctaCopy = allArticleCTAs[article.slug];
   const readerPath = readerPaths[article.slug];
-  const articleContentWithMidCTA = readerPath?.readingFirst ? quickAnswer.content : insertMidArticleProductCTA(
+  const articleContentWithMidCTA = insertMidArticleProductCTA(
     quickAnswer.content,
     <ArticleMidProductCTA
       key={`mid-product-${article.slug}`}

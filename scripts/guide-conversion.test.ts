@@ -6,8 +6,11 @@ import { fileURLToPath } from "node:url";
 import { buildSync } from "esbuild";
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
+import { StaticRouter } from "react-router-dom/server";
 import { articleCTAs } from "../src/data/article-ctas";
 import { recentArticleCTAs } from "../src/data/recent-article-ctas";
+import { readerPaths } from "../src/data/guide-reader-paths";
+import { articleSearchNextSteps } from "../src/data/article-search-next-steps";
 import { estimatePercentagePrice, estimateProductOffer, isGuideOfferReady } from "../src/lib/offer-pricing";
 
 const targets = [
@@ -287,24 +290,98 @@ test("video metrics count actual playback and unique watched ranges, not skipped
   }
 });
 
-import { readerPaths } from "../src/data/guide-reader-paths";
-import { articleSearchNextSteps } from "../src/data/article-search-next-steps";
-
 test("High-traffic guide paths have a working editorial alternative and a distinct product action", () => {
   const loaders = source("src/data/article-loaders.ts") + source("src/data/recent-article-loaders.ts");
   const cohort = ["burning-sensation-in-knee","meniscus-knee-pain-location-chart","hip-to-knee-pain-location-chart","sharp-knee-pain-guide","cycling-knee-pain-bike-fit","sudden-knee-pain-guide","it-band-pain-location-diagram","knee-pain-locations-visual-guide","do-knee-massagers-work","heat-vs-ice-for-knees"];
   for (const slug of cohort) {
     const path = readerPaths[slug];
-    assert.ok(path && path.button && path.headline && path.text, slug);
+    assert.ok(path?.button && path.text, slug);
     const next = articleSearchNextSteps[slug].href;
     assert.ok(next.startsWith("/guides/") && next !== "/guides/" + slug);
     assert.ok(loaders.includes('"' + next.slice(8) + '"'), next);
-  }
-  for (const slug of ["burning-sensation-in-knee", "sharp-knee-pain-guide", "sudden-knee-pain-guide"]) {
-    assert.equal(readerPaths[slug]?.readingFirst, true);
   }
   const card = source("src/components/PremiumCTA.tsx");
   assert.equal((card.match(/trackEvent\("view_promotion"/g) || []).length, 1);
   assert.equal((card.match(/trackEvent\("select_promotion"/g) || []).length, 1);
   assert.ok(!card.includes("Free shipping over"));
+});
+
+test("guide articles always insert a middle product card and render an end card", () => {
+  const page = source("src/pages/GuideArticle.tsx");
+  assert.doesNotMatch(page, /readingFirst/);
+  assert.match(page, /articleContentWithMidCTA = insertMidArticleProductCTA\(\s*quickAnswer\.content,\s*<ArticleMidProductCTA/);
+  assert.match(page, /data-article-end-block="cta"[^>]*>\s*<PremiumCTA[^>]*placement="article_end"/);
+  assert.match(source("src/components/ArticleMidProductCTA.tsx"), /<PremiumCTA[^>]*placement="mid_article"/);
+});
+
+test("reader-path cards have distinct placement labels and identify the product", () => {
+  const { default: PremiumCTA } = loadBrowserModule<typeof import("../src/components/PremiumCTA")>(
+    "src/components/PremiumCTA.tsx",
+  );
+  const labels = new Set<string>();
+  for (const [slug, path] of Object.entries(readerPaths)) {
+    assert.ok(path, slug);
+    for (const placement of ["mid_article", "article_end"] as const) {
+      const label = placement === "mid_article" ? path.midLabel : path.endLabel;
+      assert.ok(label.length <= 40 && !labels.has(label), label);
+      labels.add(label);
+      const markup = renderToStaticMarkup(createElement(StaticRouter, { location: `/guides/${slug}` },
+        createElement(PremiumCTA, { articleSlug: slug, placement }),
+      ));
+      assert.ok(markup.includes(label), `${slug} / ${placement}`);
+      assert.match(markup, /<h3[^>]*>FlexiKnee /);
+      assert.doesNotMatch(markup, /Optional product details/);
+    }
+  }
+});
+
+test("symptom and supplements guides promote the primary massager in both placements", () => {
+  const { default: PremiumCTA } = loadBrowserModule<typeof import("../src/components/PremiumCTA")>(
+    "src/components/PremiumCTA.tsx",
+  );
+  for (const slug of [
+    "burning-sensation-in-knee",
+    "sharp-knee-pain-guide",
+    "sudden-knee-pain-guide",
+    "best-supplements-for-knee-pain",
+  ]) {
+    const path = readerPaths[slug];
+    assert.ok(path?.end, slug);
+    assert.notEqual(path.text, path.end.text);
+    assert.notEqual(path.button, path.end.button);
+    for (const placement of ["mid_article", "article_end"] as const) {
+      const copy = placement === "mid_article" ? path : path.end;
+      const markup = renderToStaticMarkup(createElement(StaticRouter, { location: `/guides/${slug}` },
+        createElement(PremiumCTA, { articleSlug: slug, placement }),
+      ));
+      assert.match(markup, /<h3[^>]*>FlexiKnee Smart Heated Knee Massager<\/h3>/);
+      assert.ok(markup.includes(copy.text), `${slug} / ${placement}`);
+      assert.ok(markup.includes(`>${copy.button}</span>`), slug);
+      assert.ok(markup.includes(`href="/product/${primaryHandle}?fk_offer=GUIDE10`), slug);
+      assert.ok(markup.includes(`fk_placement=${placement}`), slug);
+      assert.doesNotMatch(markup, /Check the warning signs|Read the safety section|cannot assess an injury/i);
+    }
+  }
+});
+
+test("delivery estimate shows one policy link and hides the dates when the price market differs", () => {
+  const { DeliveryEstimate } = loadBrowserModule<typeof import("../src/components/DeliveryEstimate")>(
+    "src/components/DeliveryEstimate.tsx",
+  );
+  const renderEstimate = (currencyCode: string) =>
+    renderToStaticMarkup(createElement(StaticRouter, { location: `/product/${primaryHandle}` },
+      createElement(DeliveryEstimate, { currencyCode }),
+    ));
+
+  const matching = renderEstimate("USD");
+  assert.match(matching, /Delivery to United States/);
+  assert.match(matching, /Est\. [^<]*\d/);
+  const mismatched = renderEstimate("GBP");
+  assert.doesNotMatch(mismatched, /Delivery to United States|Est\./);
+  for (const markup of [matching, mismatched]) {
+    assert.equal((markup.match(/href="\/shipping-policy"/g) || []).length, 1);
+    assert.match(markup, /Cost confirmed at checkout/);
+    assert.doesNotMatch(markup, /free shipping|Shipping and delivery/i);
+  }
+  assert.doesNotMatch(source("src/components/product-page-blocks.tsx"), /Options at checkout/);
 });
