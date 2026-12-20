@@ -19,6 +19,7 @@ import ArticleFaqAccordion from "@/components/ArticleFaqAccordion";
 import { ArticleQuizCard } from "@/components/ArticleQuizCard";
 import { ArticleNewsletterCard } from "@/components/ArticleNewsletterCard";
 import { ArticleSearchNextStep } from "@/components/ArticleSearchNextStep";
+import { readerPaths } from "@/data/guide-reader-paths";
 import { ArticleSlideInCTA } from "@/components/ArticleSlideInCTA";
 import ArticleMidProductCTA from "@/components/ArticleMidProductCTA";
 import PremiumCTA from "@/components/PremiumCTA";
@@ -100,8 +101,9 @@ function insertMidArticleProductCTA(content: ReactNode, cta: ReactNode): ReactNo
     headingsSeen += headingsInChild;
   });
 
-  if (headingsSeen < 2 && insertionIndex < 0) return content;
-  if (insertionIndex < 0) insertionIndex = children.length;
+  if (insertionIndex < 0) {
+    insertionIndex = headingsSeen < 2 ? Math.ceil(children.length / 2) : children.length;
+  }
 
   const nextChildren: ReactNode[] = [...children];
   nextChildren.splice(insertionIndex, 0, cta);
@@ -213,6 +215,7 @@ const GuideArticle = () => {
   const quickAnswer = resolveArticleQuickAnswer(article.content, article.quickAnswer, article.intro);
   const hasVisibleFaq = containsVisibleFaq(article.content);
   const ctaCopy = allArticleCTAs[article.slug];
+  const readerPath = readerPaths[article.slug];
   const articleContentWithMidCTA = insertMidArticleProductCTA(
     quickAnswer.content,
     <ArticleMidProductCTA
@@ -614,7 +617,7 @@ const GuideArticle = () => {
         </section>
       </main>
 
-      <ArticleSlideInCTA slug={slug} title={article.title} />
+      {!readerPath && <ArticleSlideInCTA slug={slug} title={article.title} />}
       <Footer />
     </>
   );

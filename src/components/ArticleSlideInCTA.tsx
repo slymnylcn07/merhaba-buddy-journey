@@ -16,7 +16,6 @@ import {
 } from "@/lib/guide-offer";
 import { NEWSLETTER_DISCOUNT_CODE, NEWSLETTER_DISCOUNT_PCT } from "@/lib/newsletter-config";
 import {
-  formatFreeShippingThreshold,
   formatMarketMoney,
   getSafeUsdFallbackPrice,
   hasProductPriceRange,
@@ -536,7 +535,7 @@ export const ArticleSlideInCTA = ({ slug, title: _title }: ArticleSlideInCTAProp
                   <ArrowRight className="h-3.5 w-3.5" />
                 </Link>
                 <p className="mt-2 text-center text-[10px] leading-4 text-slate-500">
-                  30-day returns · Free shipping over {formatFreeShippingThreshold()}
+                  30-day returns · Shipping calculated at checkout
                 </p>
               </div>
         </div>

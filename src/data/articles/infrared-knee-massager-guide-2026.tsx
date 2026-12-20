@@ -18,10 +18,11 @@ export const infraredKneeMassagerGuide2026: ArticleExport = {
       "session runs 15 to 20 minutes to ease stiffness before or after activity. That is different from " +
       "treating the cause of knee pain. They do not repair cartilage or correct a mechanical problem, and " +
       "pain with swelling, locking, giving way, or a recent injury should be assessed first.",
-    metaTitle: "Infrared Knee Massager Guide 2026: How They Work & Best Options",
-    metaDescription: "Complete 2026 guide to infrared knee massagers. Learn how infrared therapy works for knees, what to expect, key features to look for, and the best devices available.",
+    metaTitle: "Infrared Knee Massager Guide: Heat, Light and Settings",
+    metaDescription: "Learn how to read an infrared knee massager label. Compare light specifications, heat settings and vibration controls with an ordinary heating pad.",
     heroImage: heroInfraredMassager,
     publishedDate: "February 24, 2026",
+    lastUpdated: "December 20, 2026",
     nextSlug: "flexiknee-review-2026",
     nextTitle: "FlexiKnee Review 2026: Full Breakdown",
     faqs: [
@@ -110,6 +111,7 @@ export const infraredKneeMassagerGuide2026: ArticleExport = {
           For more on how warmth and infrared compare in daily routines, check out our <Link to="/guides/warmth-vs-infrared-knee-routines" className="text-primary hover:underline">warmth vs. infrared comparison guide</Link>.
         </p>
 <h2>Key Features to Look for in an Infrared Knee Massager</h2>
+        <p>Read the controls before counting the modes. Can the light run with the heater off? Can vibration be adjusted separately? A single button may cycle through presets without offering independent control. If warmth is the only feature you want, compare <Link className="font-medium text-primary underline underline-offset-4" to="/guides/infrared-vs-heating-pads">infrared devices and heating pads</Link>.</p>
         <p>
           Not all infrared knee massagers are created equal. Here are the features that separate effective devices from basic ones:
         </p>

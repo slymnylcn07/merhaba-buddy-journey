@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState, type FormEvent } from "react";
+import { Link } from "react-router-dom";
 import { toast } from "sonner";
 import { navigateToCheckout, runCheckoutOnce } from "@/lib/checkout-navigation";
 import { Button } from "@/components/ui/button";
@@ -635,6 +636,16 @@ export const CartDrawer = () => {
                           : "Syncing..."}
                       </span>
                     </div>
+                    <p className="mt-1 text-xs leading-4 text-slate-600">
+                      Shipping options and costs are confirmed after you enter your delivery address at checkout.{" "}
+                      <Link
+                        to="/shipping-policy"
+                        onClick={() => setIsOpen(false)}
+                        className="font-semibold text-blue-700 underline underline-offset-2"
+                      >
+                        Shipping policy
+                      </Link>
+                    </p>
                   </div>
 
                   <Button

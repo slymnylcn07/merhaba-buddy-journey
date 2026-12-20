@@ -16,11 +16,11 @@ export const bestRunningShoesKneePain: ArticleExport = {
     title: "Best Running Shoes for Bad Knees & Knee Pain",
     subtitle: "How to compare cushioning, stability, fit, and running habits without relying on brand hype",
     intro: "The best running shoes for bad knees are not one universal model. Fit, comfort, platform stability, cushioning feel, training load, and the surface you run on all influence the decision. This guide keeps the main target on shoes for bad knees and knee pain while explaining what footwear can and cannot change.",
-    metaTitle: "Best Running Shoes for Bad Knees & Knee Pain (2026 Guide)",
-    metaDescription: "Compare the best running shoes for bad knees by fit, cushioning, stability and surface. Learn what may help knee pain and which buying mistakes to avoid.",
+    metaTitle: "Best Running Shoes for Bad Knees: A Fit Checklist",
+    metaDescription: "Compare running shoes for knee pain by cushioning, stability, fit and terrain. Use a side-by-side fitting checklist before choosing a new pair.",
     heroImage: heroRunningShoesKnee,
     publishedDate: "January 19, 2026",
-    lastUpdated: "December 8, 2026",
+    lastUpdated: "December 20, 2026",
     nextSlug: "running-knee-pain-guide",
     nextTitle: "Running Knee Pain: Common Injuries & What Runners Can Do",
     sources: [
@@ -118,6 +118,7 @@ export const bestRunningShoesKneePain: ArticleExport = {
         </InfoBox>
 
         <h2>Best Running Shoes for Bad Knees: Features to Compare</h2>
+        <p>Take your current shoes and usual running socks to the shop. Try two pairs on the same surface and note heel slip, toe room and pressure across the midfoot. Change one feature at a time so you can tell what feels different. If the change began with a new pair, see <Link className="font-medium text-primary underline underline-offset-4" to="/guides/can-running-shoes-cause-knee-pain">how to compare your old and new running shoes</Link>.</p>
         <p>
           When searching for <strong>shoes for knee pain running</strong>, runners typically evaluate several key characteristics. Understanding these features helps you make more informed choices about <strong>cushioned running shoes knee</strong> support.
         </p>
