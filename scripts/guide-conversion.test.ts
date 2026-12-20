@@ -364,24 +364,33 @@ test("symptom and supplements guides promote the primary massager in both placem
   }
 });
 
-test("delivery estimate shows one policy link and hides the dates when the price market differs", () => {
+test("product shipping badges and delivery card follow the discounted offer total and market", () => {
   const { DeliveryEstimate } = loadBrowserModule<typeof import("../src/components/DeliveryEstimate")>(
     "src/components/DeliveryEstimate.tsx",
   );
-  const renderEstimate = (currencyCode: string) =>
-    renderToStaticMarkup(createElement(StaticRouter, { location: `/product/${primaryHandle}` },
-      createElement(DeliveryEstimate, { currencyCode }),
-    ));
-
-  const matching = renderEstimate("USD");
-  assert.match(matching, /Delivery to United States/);
-  assert.match(matching, /Est\. [^<]*\d/);
-  const mismatched = renderEstimate("GBP");
-  assert.doesNotMatch(mismatched, /Delivery to United States|Est\./);
-  for (const markup of [matching, mismatched]) {
-    assert.equal((markup.match(/href="\/shipping-policy"/g) || []).length, 1);
-    assert.match(markup, /Cost confirmed at checkout/);
-    assert.doesNotMatch(markup, /free shipping|Shipping and delivery/i);
+  const { getShippingBadgeLabel, isFreeShippingEligible, getShippingPolicy } =
+    loadBrowserModule<typeof import("../src/lib/shipping-policy")>("src/lib/shipping-policy.ts");
+  const render = (total: number, currencyCode = "USD") =>
+    renderToStaticMarkup(createElement(DeliveryEstimate, {
+      currencyCode, freeShipping: isFreeShippingEligible(total, currencyCode),
+    }));
+  for (const country of ["US", "GB", "CA", "AU"]) {
+    const { currencyCode, freeShippingThreshold: threshold } = getShippingPolicy(country);
+    assert.equal(getShippingBadgeLabel(threshold, currencyCode, country), "Free Shipping");
+    assert.equal(isFreeShippingEligible(threshold - 0.01, currencyCode, country), false);
+    assert.equal(isFreeShippingEligible(threshold, currencyCode, country), true);
   }
-  assert.doesNotMatch(source("src/components/product-page-blocks.tsx"), /Options at checkout/);
+  assert.match(render(24.99), /Free Standard Delivery/);
+  assert.match(render(24.98), /Standard Delivery · \$2\.99/);
+  assert.match(render(79.99, "GBP"), /calculated at checkout/);
+  assert.doesNotMatch(render(estimateProductOffer(25, 1, "USD", true, 15).total), /Free Standard Delivery/);
+  assert.match(render(estimateProductOffer(20, 2, "USD", false, 15).total), /Free Standard Delivery/);
+  for (const page of ["ProductDetail", "SecondaryProductDetail"]) {
+    const code = source(`src/pages/${page}.tsx`);
+    assert.match(code, /isFreeShippingEligible\(\s*selectedOfferTotal,/);
+    assert.match(code, /freeShipping=\{selectedOfferHasFreeShipping\}/);
+  }
+  const offers = source("src/components/product-page-blocks.tsx");
+  assert.match(offers, /getShippingBadgeLabel\(single.total, currencyCode\)/);
+  assert.match(offers, /getShippingBadgeLabel\(duo.total, currencyCode\)/);
 });

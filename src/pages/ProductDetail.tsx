@@ -36,6 +36,7 @@ import { PremiumProductStory } from "@/components/PremiumProductStory";
 import { ProductMarketplaceRating } from "@/components/ProductMarketplaceRating";
 import { DirectProductDiscountPopup } from "@/components/DirectProductDiscountPopup";
 import { buildMerchantOffer } from "@/lib/merchant-schema";
+import { isFreeShippingEligible } from "@/lib/shipping-policy";
 import { trackProductView as trackShopifyProductView } from "@/lib/shopify-analytics";
 import {
   trackAddToCart as trackGA4AddToCart,
@@ -174,6 +175,10 @@ export default function ProductDetail() {
   const pageConfig = getProductPageConfig("main");
   const selectedOffer = estimateProductOffer(basePrice, bundleQty, currency, guideOfferReady, pageConfig.duoDiscountPct);
   const selectedOfferTotal = selectedOffer.total;
+  const selectedOfferHasFreeShipping = isFreeShippingEligible(
+    selectedOfferTotal,
+    currency,
+  );
   const displayPrice = formatMoney(String(selectedOfferTotal), currency);
   const compareAtAmount = variant?.compareAtPrice?.amount
     ? Number(variant.compareAtPrice.amount)
@@ -472,6 +477,7 @@ export default function ProductDetail() {
                 <DeliveryEstimate
                   className="mt-4"
                   currencyCode={currency}
+                  freeShipping={selectedOfferHasFreeShipping}
                 />
 
                 <PaymentOptionsRow />

@@ -47,6 +47,7 @@ import { ProductMarketplaceRating } from "@/components/ProductMarketplaceRating"
 import { ProductReviewSummary } from "@/components/ProductReviews";
 import { DirectProductDiscountPopup } from "@/components/DirectProductDiscountPopup";
 import { buildMerchantOffer } from "@/lib/merchant-schema";
+import { isFreeShippingEligible } from "@/lib/shipping-policy";
 
 function formatMoney(amount?: string, currencyCode?: string) {
   const value = Number(amount || 0);
@@ -132,6 +133,10 @@ export default function SecondaryProductDetail() {
   const unitPriceNum = price ? Number(price.amount) : 0;
   const selectedOffer = estimateProductOffer(unitPriceNum, quantity as 1 | 2, price?.currencyCode || "USD", guideOfferReady, pageConfig.duoDiscountPct);
   const selectedOfferTotal = selectedOffer.total;
+  const selectedOfferHasFreeShipping = isFreeShippingEligible(
+    selectedOfferTotal,
+    price?.currencyCode,
+  );
   const selectedOfferDisplay = price
     ? formatMoney(String(selectedOfferTotal), price.currencyCode)
     : null;
@@ -531,6 +536,7 @@ export default function SecondaryProductDetail() {
                 <DeliveryEstimate
                   className="mt-4"
                   currencyCode={price?.currencyCode}
+                  freeShipping={selectedOfferHasFreeShipping}
                 />
 
                 <PaymentOptionsRow />

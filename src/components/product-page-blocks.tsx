@@ -1,5 +1,4 @@
-import { RotateCcw, Lock } from "lucide-react";
-import { Link } from "react-router-dom";
+import { Truck, RotateCcw, Lock } from "lucide-react";
 import {
   Accordion,
   AccordionContent,
@@ -8,6 +7,12 @@ import {
 } from "@/components/ui/accordion";
 import type { ProductBenefit } from "@/data/product-page-config";
 import { DELIVERY_ESTIMATES, RETURN_WINDOW_DAYS } from "@/lib/policy-config";
+import {
+  formatFreeShippingThreshold,
+  formatStandardShippingRate,
+  getFreeShippingThresholdLabel,
+  getShippingBadgeLabel,
+} from "@/lib/shipping-policy";
 import sleeveMeasurementDiagram from "@/assets/fig-sleeve-measure.svg";
 import { estimateProductOffer } from "@/lib/offer-pricing";
 import { NEWSLETTER_DISCOUNT_CODE, NEWSLETTER_DISCOUNT_PCT } from "@/lib/newsletter-config";
@@ -75,6 +80,7 @@ export const OfferSelector = ({
     value: 1 | 2;
     title: string;
     badges: string[];
+    corner: string | null;
     price: number;
     strike: number | null;
     note?: string;
@@ -83,6 +89,7 @@ export const OfferSelector = ({
       value: 1,
       title: "Buy 1",
       badges: guideOfferReady ? [`${NEWSLETTER_DISCOUNT_CODE} · ${NEWSLETTER_DISCOUNT_PCT}% off`] : [],
+      corner: getShippingBadgeLabel(single.total, currencyCode),
       price: single.total,
       strike: guideOfferReady ? unitPrice : unitCompareAt && unitCompareAt > unitPrice ? unitCompareAt : null,
       note: guideOfferReady ? `Estimated with ${NEWSLETTER_DISCOUNT_CODE}. Confirmed in cart.` : undefined,
@@ -91,6 +98,7 @@ export const OfferSelector = ({
       value: 2,
       title: "Buy 2",
       badges: [`Get Extra ${duoDiscountPct}%`],
+      corner: getShippingBadgeLabel(duo.total, currencyCode),
       price: duo.total,
       strike: duoFull,
       note: guideOfferReady
@@ -110,12 +118,17 @@ export const OfferSelector = ({
             role="radio"
             aria-checked={selected}
             onClick={() => onSelect(row.value)}
-            className={`flex w-full items-center gap-2 rounded-2xl border-2 bg-white px-3 py-4 text-left transition sm:gap-3 sm:px-4 ${
+            className={`relative flex w-full items-center gap-3 overflow-hidden rounded-2xl border-2 bg-white px-4 py-4 pr-4 text-left transition ${
               selected
                 ? "border-slate-950 shadow-[0_12px_35px_-20px_rgba(15,23,42,0.5)]"
                 : "border-slate-200 hover:border-slate-400"
             }`}
           >
+            {row.corner && (
+              <span className="absolute right-0 top-0 rounded-bl-xl bg-emerald-500 px-2 py-1 text-[9px] font-bold uppercase tracking-wide text-white sm:px-2.5 sm:text-[10px]">
+                {row.corner}
+              </span>
+            )}
             <span
               className={`flex h-5 w-5 flex-shrink-0 items-center justify-center rounded-full border-2 ${
                 selected ? "border-slate-950" : "border-slate-300"
@@ -124,10 +137,10 @@ export const OfferSelector = ({
               {selected && <span className="h-2.5 w-2.5 rounded-full bg-slate-950" />}
             </span>
             <span className="min-w-0 flex-1">
-              <span className="flex flex-wrap items-center gap-x-2 gap-y-1 sm:gap-x-2.5">
+              <span className="flex items-center gap-2 sm:gap-2.5">
                 <span className="whitespace-nowrap text-base font-bold text-slate-950">{row.title}</span>
                 {row.badges.length > 0 && (
-                  <span className="hidden text-base font-bold text-emerald-600 sm:inline">+</span>
+                  <span className="text-base font-bold text-emerald-600">+</span>
                 )}
                 {row.badges.length > 0 && (
                   <span className="flex min-w-0 flex-col items-start gap-0.5">
@@ -141,7 +154,7 @@ export const OfferSelector = ({
                 <span className="mt-1 hidden text-[11px] text-slate-400 sm:block">{row.note}</span>
               )}
             </span>
-            <span className="flex shrink-0 flex-col items-end">
+            <span className="flex flex-col items-end pt-3">
               <span className="text-base font-bold text-slate-950">{fm(row.price)}</span>
               {row.strike && (
                 <s className="text-xs text-slate-400">{fm(row.strike)}</s>
@@ -160,12 +173,13 @@ export const OfferSelector = ({
 };
 
 /* ------------------------------------------------------------------ */
-/* 4) Güven şeridi, tek satır, iki hücre, Thrive stili                 */
+/* 4) Güven şeridi, tek satır, üç hücre, Thrive stili                 */
 /* ------------------------------------------------------------------ */
 
 export const TrustStrip = () => (
-  <div className="mt-5 grid grid-cols-2 divide-x divide-slate-200 rounded-2xl border border-slate-200 bg-slate-50">
+  <div className="mt-5 grid grid-cols-3 divide-x divide-slate-200 rounded-2xl border border-slate-200 bg-slate-50">
     {[
+      { icon: Truck, top: "FREE SHIPPING", bottom: `From ${formatFreeShippingThreshold()}` },
       { icon: RotateCcw, top: "30-DAY RETURNS", bottom: "From delivery" },
       { icon: Lock, top: "SECURE CHECKOUT", bottom: "SSL encrypted" },
     ].map(({ icon: Icon, top, bottom }) => (
@@ -244,13 +258,7 @@ export const ProductInfoAccordion = ({ howToUse, faqs, specs }: ProductInfoAccor
       </AccordionTrigger>
       <AccordionContent className="text-sm text-slate-600">
         <p>
-          {`After dispatch, estimated delivery is ${DELIVERY_ESTIMATES.primary} for the US, UK, supported European destinations, Australia and New Zealand, ${DELIVERY_ESTIMATES.canada} for Canada, and ${DELIVERY_ESTIMATES.singapore} for Singapore. For other supported regions, allow ${DELIVERY_ESTIMATES.other}. Enter your delivery address at checkout to confirm availability and shipping costs.`}
-        </p>
-        <p className="mt-2">
-          <Link to="/shipping-policy" className="font-semibold text-blue-700 underline underline-offset-2">Shipping policy</Link>
-        </p>
-        <p className="mt-2">
-          {`Eligible orders are covered by our ${RETURN_WINDOW_DAYS}-day return policy, counted from the day your order is delivered.`}
+          {`${getFreeShippingThresholdLabel()}; standard shipping below that threshold is ${formatStandardShippingRate()}. Delivery typically takes ${DELIVERY_ESTIMATES.primary} to the US, UK, Europe, Australia and New Zealand, ${DELIVERY_ESTIMATES.canada} to Canada, and ${DELIVERY_ESTIMATES.singapore} to Singapore; other regions take ${DELIVERY_ESTIMATES.other}. Eligible orders are covered by our ${RETURN_WINDOW_DAYS}-day return policy, counted from the day your order is delivered.`}
         </p>
       </AccordionContent>
     </AccordionItem>
