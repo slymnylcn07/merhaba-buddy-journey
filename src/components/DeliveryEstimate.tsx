@@ -30,7 +30,8 @@ export const DeliveryEstimate = ({
 }: DeliveryEstimateProps) => {
   const country = getMarketCountry();
   const shippingPolicy = getShippingPolicy(country);
-  const matchingMarket = !currencyCode || currencyCode === shippingPolicy.currencyCode;
+  const matchingMarket = country.toUpperCase() === shippingPolicy.country &&
+    (!currencyCode || currencyCode === shippingPolicy.currencyCode);
 
   const window_ = getDeliveryWindow(country);
   const now = new Date();

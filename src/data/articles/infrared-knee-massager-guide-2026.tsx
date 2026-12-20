@@ -22,6 +22,7 @@ export const infraredKneeMassagerGuide2026: ArticleExport = {
     metaDescription: "Learn how to read an infrared knee massager label. Compare light specifications, heat settings and vibration controls with an ordinary heating pad.",
     heroImage: heroInfraredMassager,
     publishedDate: "February 24, 2026",
+    lastUpdated: "December 20, 2026",
     nextSlug: "flexiknee-review-2026",
     nextTitle: "FlexiKnee Review 2026: Full Breakdown",
     faqs: [

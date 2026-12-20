@@ -21,6 +21,7 @@ export const bestInfraredKneeMassagers: ArticleExport = {
     metaDescription: "Compare infrared knee massagers by fit, power, timer and documented light output. See which specifications to check before buying a wrap.",
     heroImage: heroInfraredMassager,
     publishedDate: "January 19, 2026",
+    lastUpdated: "December 20, 2026",
     nextSlug: "intermittent-knee-pain-guide",
     nextTitle: "Why Sharp Knee Pain Comes and Goes",
     content: (
