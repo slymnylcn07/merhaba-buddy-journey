@@ -13,6 +13,7 @@ import { articleCTAs, type ArticleCtaCopy } from "@/data/article-ctas";
 import { estimatePercentagePrice } from "@/lib/offer-pricing";
 import { recentArticleCTAs } from "@/data/recent-article-ctas";
 import { getArticleProductDemo } from "@/data/article-product-demos";
+import { guideCtaLabels } from "@/data/guide-cta-labels";
 import { ArticleProductDemo } from "@/components/ArticleProductDemo";
 import { NEWSLETTER_DISCOUNT_CODE, NEWSLETTER_DISCOUNT_PCT } from "@/lib/newsletter-config";
 import {
@@ -263,6 +264,7 @@ const PremiumCTA = ({
   const rec: ProductRec = tileProduct ? PRODUCT_RECS[tileProduct] : compactProduct ? PRODUCT_RECS[compactProduct] : pickProductForSlug(slug);
   const demo = getArticleProductDemo(slug, placement, rec.handle);
   const path = slug ? readerPaths[slug] : undefined;
+  const labels = path ?? (slug ? guideCtaLabels[slug] : undefined);
   const isMidArticle = placement === "mid_article";
   const pathButton = (isMidArticle ? undefined : path?.end?.button) || path?.button;
   const ctaVariant = tileProduct ? `row-${tileSection}-${tileProduct}` : compactProduct ? "gift-" + compactProduct : path ? "reader-fit-v1" : demo?.variant || mappedCopy?.variant || "guide-product-card-v3";
@@ -482,7 +484,7 @@ const PremiumCTA = ({
     >
       <div className="bg-slate-950 px-4 py-1.5 sm:px-5">
         <p className="!m-0 !text-[9px] font-semibold uppercase !leading-4 tracking-[0.13em] !text-slate-200 sm:!text-[10px]">
-          {path ? (isMidArticle ? path.midLabel : path.endLabel) : "From the FlexiKnee shop"}
+          {labels ? (isMidArticle ? labels.midLabel : labels.endLabel) : "From the FlexiKnee shop"}
         </p>
       </div>
 
