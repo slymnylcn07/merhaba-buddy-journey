@@ -414,13 +414,16 @@ const PremiumCTA = ({
       <div ref={cardRef} className={tileProduct === "main" ? "gp-item gp-main" : "gp-item"}
         data-cta="guide-tile" data-cta-variant={ctaVariant}>
         <Link className="gp-link" to={offerProductPath} onClick={handleProductClick}>
-          <img src={portrait || rec.fallbackImage} alt="" width={240} height={portrait ? 240 : 208}
-            style={portrait ? { aspectRatio: "1 / 1" } : undefined} loading="lazy" decoding="async"
-            onError={event => {
-              if (portrait && event.currentTarget.getAttribute("src") === portrait) {
-                event.currentTarget.src = rec.fallbackImage;
-              } else if (liveImage && event.currentTarget.src !== liveImage) event.currentTarget.src = liveImage;
-            }} />
+          {portrait ? (
+            // Keep decorative gift photos inside the link and outside the article image lightbox.
+            <span aria-hidden="true" className="block w-full shrink-0 bg-cover bg-center"
+              style={{ aspectRatio: "1 / 1", backgroundImage: `url("${portrait}")` }} />
+          ) : (
+            <img src={rec.fallbackImage} alt="" width={240} height={208} loading="lazy" decoding="async"
+              onError={event => {
+                if (liveImage && event.currentTarget.src !== liveImage) event.currentTarget.src = liveImage;
+              }} />
+          )}
           <span className="gp-info">
             <span className="gp-name">{tileNames[tileProduct]}</span>
             <span className="gp-price">{guidePrice || safeFallbackPrice}
