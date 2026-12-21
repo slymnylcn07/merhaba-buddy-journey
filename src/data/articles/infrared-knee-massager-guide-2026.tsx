@@ -161,7 +161,7 @@ export const infraredKneeMassagerGuide2026: ArticleExport = {
         </p>
 
         <h3>Checking a PekaFlexi V1 knee massager or a Levide review</h3>
-        <p>If a search for “Peka Flexi knee massager” brings up several devices, match the model code on the wrap to the manual before using any button sequence. For a Levide review, check whether the reviewer shows the exact version, the controller and the settings used. A similar photograph cannot establish that two wraps share a timer or light source. We have not tested those models.</p>
+        <p>If a search for “Peka Flexi knee massager” brings up several devices, match the model code on the wrap to the manual before using any button sequence. For a Levide review, check whether the reviewer shows the exact version, the controller and the settings used. A similar photograph cannot establish that two wraps share a timer or light source. The same check applies to search results for Ignio Wave. We have not tested those models.</p>
         <h3>Infrared knee therapy: what if the instructions are for a mat?</h3>
         <p>Compare the diagram in the instructions with your device. A mat may specify a distance from the light source, while a wrap sits against the knee. If the instructions show a different setup, ask the manufacturer for the matching guide before choosing a session length.</p>
 

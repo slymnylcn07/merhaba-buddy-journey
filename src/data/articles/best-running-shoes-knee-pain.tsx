@@ -239,7 +239,7 @@ export const bestRunningShoesKneePain: ArticleExport = {
           How the upper part of the shoe fits around your foot affects overall comfort and security. A good lockdown means your foot feels secure without pressure points. Width, lacing systems, and upper materials all contribute to this feeling.
         </p>
 
-        <h3>Trainers for knee pain: running, walking or court sports?</h3>
+        <h3>Best trainers for knee pain: running, walking or court sports?</h3>
         <p>When a shop lists running sneakers for bad knees, ask to try them at your usual pace. A shoe that feels soft while standing may feel unsteady when you slow down. If you alternate walking and running, try that transition twice in each pair. If you play tennis, compare a court shoe during side steps as well. A straight jog tells you little about how the upper holds your foot when you change direction.</p>
         <h3>Running shoes for knee support: what should feel different?</h3>
         <p>Compare a neutral trainer with a guided model at the same speed. Check three things: whether your heel slips, whether the arch presses into your foot and whether you feel steady turning. For a high instep, loosen the laces over the pressure point and check heel hold again. If a pair only works when you tie it painfully tight, try another shape.</p>
@@ -395,13 +395,13 @@ export const bestRunningShoesKneePain: ArticleExport = {
         <p>
           Foot shape varies enormously between individuals. Wide feet, narrow feet, high arches, flat arches, bunions, and other structural differences all affect which shoes feel comfortable. Some brands naturally accommodate certain foot shapes better than others, which is why trying multiple brands is valuable regardless of reputation.
         </p>
-        <h4>Flat feet: width, guidance or an insole?</h4>
+        <h4>Running shoes for flat feet and bad knees: width, guidance or an insole?</h4>
         <p>An arch that sits low does not tell you which shoe to buy. First separate pressure at the sides of the forefoot from a heel that shifts when you turn. Compare the same model in two widths before changing the support category. If you use a prescribed insole, try it in the shoe: removing the stock liner may make enough room, but the heel must still sit inside the heel cup.</p>
 
         <h3>Fit for Women and Men</h3>
         <p>Measure both feet in your usual running socks and fit the larger foot. Compare the brand’s length and width chart for the specific model. Standard widths can differ across the women’s and men’s ranges, so use the actual width and check the heel hold, toe room and pressure under the laces. For example, Brooks lists B as standard in its women’s range and D as standard in its men’s range. <a href="https://www.brooksrunning.com/en_us/main-size-guide/">Brooks size and width chart</a>.</p>
 
-        <h3>Running Shoes for Heavier Runners</h3>
+        <h3>How to compare running shoes for heavy runners with bad knees</h3>
         <p>At an easy jog, compare two shoes with similar drops and different foam firmness. Check whether the cushioning feels even under your heel and forefoot, whether the platform tips when you turn, and whether the upper holds your foot without squeezing it. A trial of two prototype shoes did not establish that softer cushioning reduced overall injury risk in the heavier subgroup. Use comfort and a steady ride to make the choice. <a href="https://events.lih.lu/crp/publication/shoe-cushioning-influences-the-running-injury-risk-according-to-body-mass-a-randomized-controlled-trial-involving-848-recreational-runners-14059">Cushioning and body mass trial</a>.</p>
 
         <h3>First Pair, Walk-Run Sessions and Mixed Terrain</h3>
