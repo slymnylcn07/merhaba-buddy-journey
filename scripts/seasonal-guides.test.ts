@@ -77,7 +77,9 @@ for (const slug of slugs) {
     assert.equal(registry.length, 1);
     assert.equal(registry[0].title, body.match(/title: "([^"]+)"/)?.[1]);
     assert.equal(registry[0].publishedDate, "2026-10-06");
-    assert.equal(registry[0].lastModified, "2026-10-06");
+    const giftGuide = slug === "gifts-for-parents-with-knee-pain";
+    assert.equal(registry[0].lastModified, giftGuide ? "2026-12-21" : "2026-10-06");
+    if (giftGuide) assert.match(body, /lastUpdated: "December 21, 2026"/);
     assert.ok(source("src/data/recent-article-loaders.ts").includes(`"${slug}":`));
     assert.ok(source("src/data/guide-thumbnail-loaders.ts").includes(`${slug}-thumb.webp`));
     assert.ok(source("src/pages/Guides.tsx").includes(`${slug}-thumb.webp`));
