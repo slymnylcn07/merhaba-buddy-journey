@@ -19,7 +19,7 @@ export const recumbentVsUprightBikeKnees: ArticleExport = {
     seoTags: "recumbent vs upright bike for bad knees, exercise bike for knee arthritis, recumbent bike knee pain, upright stationary bike knees, stationary bike knee comfort, recumbent exercise bike fit",
     heroImage,
     publishedDate: "August 30, 2026",
-    lastUpdated: "December 8, 2026",
+    lastUpdated: "December 21, 2026",
     nextSlug: "cycling-knee-pain-bike-fit", nextTitle: "Cycling Knee Pain and Bike Fit",
     faqs: [
       { question: "Is a recumbent bike better for arthritic knees?", answer: "It may be more comfortable if you benefit from back support or easier access, but the format alone does not determine knee load or tolerance. Seat distance, available bend, resistance, and exercise dose still matter." },
@@ -47,7 +47,16 @@ export const recumbentVsUprightBikeKnees: ArticleExport = {
       <p>These categories contain very different machines. One recumbent bike may have a low open entry and a seat that slides easily; another may have a bulky console or difficult adjustment lever. An upright exercise bike may offer an easy neutral position, while a spin-style model may feel more forward-leaning. Compare actual equipment rather than a category photograph.</p>
       <p>This guide helps you choose a format. If you already own a bicycle and need to troubleshoot saddle position or cleats, use the more specific <Link to="/guides/cycling-knee-pain-bike-fit" className={linkClass}>cycling knee pain and bike-fit guide</Link>. Repeating those detailed outdoor-fitting instructions would miss the purchasing and accessibility questions here.</p>
 
-      <h2>What exercise research can tell you</h2>
+      <h3>Is a recumbent bike good for bad knees?</h3>
+        <p>A backrest may make sitting easier, but the important test is the nearest pedal position. If the knee feels crowded near your chest, move the seat back one notch and recheck the far pedal. If you now have to slide forward to reach it, compare another frame before adding resistance.</p>
+
+        <h3>Recumbent bike vs upright bike for knees: which is stationary?</h3>
+        <p>Both can be stationary exercise bikes. On a recumbent model, look for the seat rail and its locking handle. On an upright model, check saddle height and how far you reach to the bars. Compare the same easy effort on each bike rather than matching resistance numbers across brands.</p>
+
+        <h3>Choosing a stationary bike for seniors with bad knees</h3>
+        <p>Before pedaling, check whether you can step through the frame, reach the seat release and get off without catching a foot on a pedal strap. If you use a prescribed knee brace, ask your clinician about cycling with it. A brace and an exercise bike serve different purposes. Neither replaces the other.</p>
+
+        <h2>What exercise research can tell you</h2>
       <p>Stationary cycling has been studied as one exercise option for people with knee osteoarthritis. Trials have measured pain, walking, chair-rise performance, fitness, and quality of life. Those outcomes are more meaningful than simply labeling a bike low impact, but results vary across participants, programme design, and follow-up time.</p>
       <p>A trial in older adults compared lower- and higher-intensity cycling programmes over ten weeks. Both groups improved on several outcomes, without a clear difference between the intensities. That finding does not mean everyone should copy the study session length. It does suggest that pushing harder is not automatically necessary to make exercise worthwhile.</p>
       <p>A community group-cycling trial and a later study comparing strength training, cycling, and usual care also examined functional outcomes. The later trial did not find a statistically significant advantage in its primary quality-of-life outcome at one year. A balanced guide should acknowledge that a bike is not a guaranteed solution, even when exercise is part of recommended care.</p>

@@ -21,7 +21,7 @@ export const stairmasterVsInclineTreadmillKnees: ArticleExport = {
       "Compare StairMaster and incline treadmill workouts for bad knees, including joint demand, Zone 2 cardio, calories, technique, and a controlled first test.",
     heroImage,
     publishedDate: "August 1, 2026",
-    lastUpdated: "August 1, 2026",
+    lastUpdated: "December 21, 2026",
     nextSlug: "incline-walking-knee-pain",
     nextTitle: "Incline Walking With Knee Pain",
     seoTags:
@@ -163,6 +163,15 @@ export const stairmasterVsInclineTreadmillKnees: ArticleExport = {
             </tbody>
           </table>
         </div>
+
+        <h3>Is the StairMaster bad for your knees?</h3>
+        <p>There is no universal yes or no. The rotating stairs set a step height you cannot reduce by slowing the machine. If even a slow step requires a knee bend you find uncomfortable, an incline treadmill gives you a different adjustment: lower the grade and shorten your stride. If both hurt, stop the comparison.</p>
+
+        <h3>Is a stair stepper different from a rotating staircase?</h3>
+        <p>On a pedal stepper you may be able to shorten the stroke. Check the model before assuming the lowest speed means a smaller step. Record the machine type alongside the level so you can repeat the same setup.</p>
+
+        <h3>Zone 2 training: StairMaster vs incline treadmill</h3>
+        <p>Use the same effort target on separate days. Record minutes at that effort, how often you leaned on the rails and how your knees felt afterward. If one machine only reaches your target when you hang on the handles, its calorie display is a poor tie-breaker.</p>
 
         <h2>What Joint-Loading Research Can and Cannot Tell Us</h2>
         <p>
