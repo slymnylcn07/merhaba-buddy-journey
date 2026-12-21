@@ -9,6 +9,45 @@ import runningShoeDiscomfortVisual from "@/assets/article-hero-running-shoes-dis
 import blogDeviceMovement from "@/assets/blog-device-movement.jpg";
 import sectionRunnerForm from "@/assets/article-section-runner-form.jpg";
 
+const shoeExamples = [
+  {
+    model: "Nike Pegasus 41",
+    feature: "Road daily trainer with responsive cushioning",
+    compare: "Try it beside the Structure 26 to compare how much guidance you feel through the midfoot.",
+    url: "https://www.nike.com/at/en/t/pegasus-41-mens-road-running-shoes-tThEi9vS/FD2722-120",
+  },
+  {
+    model: "Nike Structure 26",
+    feature: "Daily trainer with a midfoot support system",
+    compare: "Check whether the support around the arch and heel feels steady without pressing into the foot.",
+    url: "https://www.nike.com/t/nike-structure-26-M4sx9fru/HJ1102-001",
+  },
+  {
+    model: "HOKA Bondi 9",
+    feature: "Plush neutral road trainer",
+    compare: "If you prefer thick cushioning, check whether the platform still feels steady through turns.",
+    url: "https://nz.hoka.com/blog/introducing-the-bondi-9",
+  },
+  {
+    model: "Brooks Adrenaline GTS 25",
+    feature: "Structured support with GuideRails and a listed 10 mm drop",
+    compare: "Compare the guided feel with your current daily trainer and check how the heel sits.",
+    url: "https://www.brooksrunning.com/en_us/mens/shoes/road-running-shoes/adrenaline-gts-25/1104542E044.095.html",
+  },
+  {
+    model: "ASICS GEL-KAYANO 32",
+    feature: "Stability trainer with the 4D Guidance System",
+    compare: "Try it against a neutral trainer to see whether you prefer the extra guidance.",
+    url: "https://www.asics.com/ca/en-ca/gel-kayano-32-1011c052-400",
+  },
+  {
+    model: "New Balance Fresh Foam X 880v15",
+    feature: "Neutral road trainer offered in several widths",
+    compare: "Try the same length in two widths if the forefoot feels squeezed or the heel shifts.",
+    url: "https://www.newbalance.com/pd/fresh-foam-x-880v15/M880B15-4E-15.html",
+  },
+];
+
 export const bestRunningShoesKneePain: ArticleExport = {
   cta: "",
   article: {
@@ -20,7 +59,7 @@ export const bestRunningShoesKneePain: ArticleExport = {
     metaDescription: "Compare running shoes for knee pain by cushioning, stability, fit and terrain. Use a side-by-side fitting checklist before choosing a new pair.",
     heroImage: heroRunningShoesKnee,
     publishedDate: "January 19, 2026",
-    lastUpdated: "December 20, 2026",
+    lastUpdated: "December 21, 2026",
     nextSlug: "running-knee-pain-guide",
     nextTitle: "Running Knee Pain: Common Injuries & What Runners Can Do",
     sources: [
@@ -44,12 +83,32 @@ export const bestRunningShoesKneePain: ArticleExport = {
         publisher: "British Journal of Sports Medicine via PubMed",
         url: "https://pubmed.ncbi.nlm.nih.gov/39401870/",
       },
+      {
+        title: "Shoes: Finding the Right Fit",
+        publisher: "American Academy of Orthopaedic Surgeons",
+        url: "https://orthoinfo.aaos.org/en/staying-healthy/shoes-finding-the-right-fit/",
+      },
+      {
+        title: "Shoe Cushioning and Injury Risk by Body Mass in Recreational Runners",
+        publisher: "Luxembourg Institute of Health",
+        url: "https://events.lih.lu/crp/publication/shoe-cushioning-influences-the-running-injury-risk-according-to-body-mass-a-randomized-controlled-trial-involving-848-recreational-runners-14059",
+      },
+      {
+        title: "Progressive Tendon-Loading Exercise for Patellar Tendinopathy",
+        publisher: "British Journal of Sports Medicine via PubMed",
+        url: "https://pubmed.ncbi.nlm.nih.gov/33219115/",
+      },
+      {
+        title: "Rehabilitation Protocol for Arthroscopic Meniscal Repair",
+        publisher: "Mass General Brigham Sports Medicine",
+        url: "https://www.massgeneral.org/assets/MGH/pdf/orthopaedics/sports-medicine/physical-therapy/rehabilitation-protocol-for-meniscus-repair.pdf",
+      },
     ],
     content: (
       <>
         <InfoBox title="Quick answer">
           <p>
-            The <strong>best running shoes for bad knees</strong> are the pair that fits securely, feels comfortable on your usual surface, and remains stable through your stride. More cushioning is not automatically better, and no brand can guarantee relief from knee pain. Compare cushioning and stability categories, test the fit while running, change shoe type gradually, and review training load alongside footwear. Persistent pain, swelling, locking, or instability needs more than a shoe change.
+            The <strong>best running shoes for bad knees</strong> are the pair that fits securely, feels comfortable on your usual surface, and remains stable through your stride. More cushioning is not automatically better, and no brand can guarantee relief from knee pain. Compare a neutral daily trainer with a stability trainer at your usual pace. Change shoe type gradually and review training load alongside footwear. Persistent pain, swelling, locking, or instability needs more than a shoe change.
           </p>
         </InfoBox>
 
@@ -139,7 +198,7 @@ export const bestRunningShoesKneePain: ArticleExport = {
           <strong>Running shoe cushioning</strong> varies from very soft and plush to firm and responsive. Neither is inherently better; they simply feel different and serve different purposes. Some runners prefer the soft, cloud-like feeling of maximum cushioning for longer runs, while others prefer the ground feedback of firmer shoes for tempo work and shorter distances. Understanding your cushioning preference is one of the most important factors in finding comfortable footwear.
         </p>
         <p>
-          Soft cushioning tends to absorb more impact with each stride, which some runners find helpful for knee comfort over longer distances. Firm cushioning, on the other hand, provides a more stable platform and quicker energy return, which can feel more supportive during faster-paced running. Many runners eventually discover they prefer different cushioning levels for different types of runs.
+          Foam softness describes how the shoe feels underfoot. To assess stability, check whether your heel stays centered and the platform feels steady when you jog and turn. A plush shoe can have a broad base, and a guided shoe can be soft. The Cochrane review found mostly low- or very-low-certainty evidence on whether different running shoe categories change overall lower-limb injury rates.
         </p>
 
         <h3>Energy Return vs. Stability</h3>
@@ -180,6 +239,12 @@ export const bestRunningShoesKneePain: ArticleExport = {
           How the upper part of the shoe fits around your foot affects overall comfort and security. A good lockdown means your foot feels secure without pressure points. Width, lacing systems, and upper materials all contribute to this feeling.
         </p>
 
+        <h3>Best trainers for knee pain: running, walking or court sports?</h3>
+        <p>When a shop lists running sneakers for bad knees, ask to try them at your usual pace. A shoe that feels soft while standing may feel unsteady when you slow down. If you alternate walking and running, try that transition twice in each pair. If you play tennis, compare a court shoe during side steps as well. A straight jog tells you little about how the upper holds your foot when you change direction.</p>
+        <h3>Running shoes for knee support: what should feel different?</h3>
+        <p>Compare a neutral trainer with a guided model at the same speed. Check three things: whether your heel slips, whether the arch presses into your foot and whether you feel steady turning. For a high instep, loosen the laces over the pressure point and check heel hold again. If a pair only works when you tie it painfully tight, try another shape.</p>
+        <p>Choosing between cushioned running shoes for bad knees? Try the firmer pair first, then the softer one, then repeat in reverse order. Keep the socks, route and pace the same. Write down which feels more predictable on landing. For hip pain alongside knee pain, or questions about heel drop after a meniscus injury, ask your clinician about returning to running before testing a new drop.</p>
+
         <h2>Popular Running Shoe Brands Runners Commonly Explore</h2>
         <p>
           When searching for the <strong>best running shoes for knee pain</strong>, runners often explore shoes from several well-known brands. Each brand has developed a distinct approach to cushioning, stability, and fit. Understanding these differences can help you narrow your search, though personal comfort and fit should always be the deciding factors.
@@ -190,7 +255,7 @@ export const bestRunningShoesKneePain: ArticleExport = {
           <li><strong>Adidas:</strong> Focuses on energy return and comfort through foam technologies. Their Boost and Lightstrike foam platforms aim to provide a responsive, bouncy ride. Runners who enjoy a springy feel underfoot often explore this brand</li>
           <li><strong>Asics:</strong> Has a strong reputation for structured support and stability features. Their gel cushioning systems and guidance technology are popular among runners who need pronation control and a more structured ride</li>
           <li><strong>Brooks:</strong> Emphasizes stability and durability, with a range designed for different foot types and running styles. Their adaptive cushioning systems adjust to each runner's stride, and they offer some of the most popular stability shoes on the market</li>
-          <li><strong>Hoka:</strong> Pioneered the maximalist cushioning approach with thick midsoles designed to absorb more impact. Their rocker geometry encourages a smooth heel-to-toe transition. Runners who prioritize shock absorption and a plush feel often gravitate here</li>
+          <li><strong>Hoka:</strong> Pioneered the maximalist cushioning approach with thick midsoles that can feel plush underfoot. Their rocker geometry encourages a smooth heel-to-toe transition. Runners who prefer substantial cushioning often try these models</li>
           <li><strong>New Balance:</strong> Stands out for its wide range of width options, making it a popular choice for runners with wider feet or those who find standard widths too narrow. They offer a balanced mix of cushioning and support across their lineup</li>
           <li><strong>Saucony:</strong> Known for balanced cushioning and flexibility. Their shoes tend to feel responsive yet comfortable, appealing to runners who want a middle ground between soft cushioning and firm responsiveness</li>
           <li><strong>On Running:</strong> Features a distinctive design philosophy centered on a lightweight, responsive feel. Their CloudTec cushioning system provides a unique sensation that some runners describe as a blend of soft landings and firm push-offs</li>
@@ -213,40 +278,40 @@ export const bestRunningShoesKneePain: ArticleExport = {
           <table className="w-full border-collapse text-left text-sm">
             <thead>
               <tr className="border-b-2 border-slate-300">
-                <th className="py-3 pr-4 font-semibold text-slate-950">If your knees feel</th>
-                <th className="py-3 pr-4 font-semibold text-slate-950">Prioritise this shoe type</th>
+                <th className="py-3 pr-4 font-semibold text-slate-950">If you want</th>
+                <th className="py-3 pr-4 font-semibold text-slate-950">Try this shoe type</th>
                 <th className="py-3 pr-4 font-semibold text-slate-950">Look for</th>
                 <th className="py-3 font-semibold text-slate-950">Brands known for it</th>
               </tr>
             </thead>
             <tbody className="align-top">
               <tr className="border-b border-slate-200">
-                <td className="py-3 pr-4 text-slate-600">Feel jarred by impact or hard surfaces</td>
+                <td className="py-3 pr-4 text-slate-600">A softer ride on hard surfaces</td>
                 <td className="py-3 pr-4 text-slate-600">Maximum cushioning</td>
                 <td className="py-3 pr-4 text-slate-600">Thick, soft midsole; smooth rocker shape</td>
                 <td className="py-3 text-slate-600">Hoka, New Balance Fresh Foam, adidas soft-foam models</td>
               </tr>
               <tr className="border-b border-slate-200">
-                <td className="py-3 pr-4 text-slate-600">Roll inward (overpronate) or want more support</td>
+                <td className="py-3 pr-4 text-slate-600">A steadier feel under the foot</td>
                 <td className="py-3 pr-4 text-slate-600">Stability / support</td>
-                <td className="py-3 pr-4 text-slate-600">Guided midsole, firmer inner (medial) side</td>
+                <td className="py-3 pr-4 text-slate-600">A guided midsole that feels comfortable under the arch</td>
                 <td className="py-3 text-slate-600">Brooks (Adrenaline), Asics (GT, Kayano)</td>
               </tr>
               <tr className="border-b border-slate-200">
-                <td className="py-3 pr-4 text-slate-600">Prefer a responsive but comfortable ride</td>
+                <td className="py-3 pr-4 text-slate-600">A responsive but comfortable ride</td>
                 <td className="py-3 pr-4 text-slate-600">Balanced cushioning</td>
                 <td className="py-3 pr-4 text-slate-600">Moderate, responsive midsole</td>
                 <td className="py-3 text-slate-600">Saucony, Nike daily trainers</td>
               </tr>
               <tr className="border-b border-slate-200">
-                <td className="py-3 pr-4 text-slate-600">Need a roomier or wider fit</td>
+                <td className="py-3 pr-4 text-slate-600">A roomier fit</td>
                 <td className="py-3 pr-4 text-slate-600">Wide-fit options</td>
                 <td className="py-3 pr-4 text-slate-600">Multiple width sizes, roomy toe box</td>
                 <td className="py-3 text-slate-600">New Balance, Brooks</td>
               </tr>
               <tr>
-                <td className="py-3 pr-4 text-slate-600">Feel worse after switching shoes</td>
-                <td className="py-3 pr-4 text-slate-600">Gradual transition</td>
+                <td className="py-3 pr-4 text-slate-600">A familiar feel when switching shoes</td>
+                <td className="py-3 pr-4 text-slate-600">A similar daily trainer</td>
                 <td className="py-3 pr-4 text-slate-600">A heel-to-toe drop similar to your current shoes</td>
                 <td className="py-3 text-slate-600">Any brand; change gradually</td>
               </tr>
@@ -254,34 +319,29 @@ export const bestRunningShoesKneePain: ArticleExport = {
           </table>
         </div>
 
-        <div className="my-8">
-          <h3 className="text-lg font-semibold mb-4">Running Shoe Brand Comparison at a Glance</h3>
-          <div className="overflow-x-auto rounded-lg border border-border">
-            <table className="w-full text-sm">
-              <thead>
-                <tr className="bg-muted/50">
-                  <th className="border border-border/50 p-3 text-left font-semibold">Brand</th>
-                  <th className="border border-border/50 p-3 text-left font-semibold">Primary Focus</th>
-                  <th className="border border-border/50 p-3 text-left font-semibold">Cushioning Level</th>
-                  <th className="border border-border/50 p-3 text-left font-semibold">Stability</th>
-                  <th className="border border-border/50 p-3 text-left font-semibold">Notable Characteristic</th>
+        <h3>Running Shoe Models to Try Side by Side</h3>
+        <p>Use these models to shortlist one pair close to your current shoe and one with a feature you want to try. Confirm the version, width and heel-to-toe drop on the exact pair you try. The specifications describe how the shoe is built.</p>
+        <div className="my-6 overflow-x-auto rounded-lg border border-border">
+          <table className="w-full text-left text-sm">
+            <thead className="bg-muted/50">
+              <tr>
+                <th scope="col" className="p-3 font-semibold">Model</th>
+                <th scope="col" className="p-3 font-semibold">Design</th>
+                <th scope="col" className="p-3 font-semibold">What to check</th>
+                <th scope="col" className="p-3 font-semibold">Source</th>
+              </tr>
+            </thead>
+            <tbody className="align-top">
+              {shoeExamples.map(({ model, feature, compare, url }) => (
+                <tr key={model} className="border-t border-border">
+                  <th scope="row" className="p-3 font-medium">{model}</th>
+                  <td className="p-3">{feature}</td>
+                  <td className="p-3">{compare}</td>
+                  <td className="p-3"><a href={url} aria-label={`${model} manufacturer specifications`}>Specs</a></td>
                 </tr>
-              </thead>
-              <tbody>
-                <tr><td className="border border-border/50 p-3 font-medium">Nike</td><td className="border border-border/50 p-3">Performance and versatility</td><td className="border border-border/50 p-3">Moderate to high</td><td className="border border-border/50 p-3">Varies by model</td><td className="border border-border/50 p-3">Wide range across price points</td></tr>
-                <tr className="bg-muted/20"><td className="border border-border/50 p-3 font-medium">Adidas</td><td className="border border-border/50 p-3">Energy return and comfort</td><td className="border border-border/50 p-3">Moderate to high</td><td className="border border-border/50 p-3">Moderate</td><td className="border border-border/50 p-3">Responsive Boost/Lightstrike foam</td></tr>
-                <tr><td className="border border-border/50 p-3 font-medium">Asics</td><td className="border border-border/50 p-3">Structured support</td><td className="border border-border/50 p-3">Moderate (gel-based)</td><td className="border border-border/50 p-3">High</td><td className="border border-border/50 p-3">Strong pronation control options</td></tr>
-                <tr className="bg-muted/20"><td className="border border-border/50 p-3 font-medium">Brooks</td><td className="border border-border/50 p-3">Stability and durability</td><td className="border border-border/50 p-3">Moderate (adaptive)</td><td className="border border-border/50 p-3">High</td><td className="border border-border/50 p-3">DNA cushioning adapts to stride</td></tr>
-                <tr><td className="border border-border/50 p-3 font-medium">Hoka</td><td className="border border-border/50 p-3">Maximum cushioning</td><td className="border border-border/50 p-3">Very high</td><td className="border border-border/50 p-3">Moderate</td><td className="border border-border/50 p-3">Rocker geometry for smooth transition</td></tr>
-                <tr className="bg-muted/20"><td className="border border-border/50 p-3 font-medium">New Balance</td><td className="border border-border/50 p-3">Fit variety and width</td><td className="border border-border/50 p-3">Moderate</td><td className="border border-border/50 p-3">Moderate to high</td><td className="border border-border/50 p-3">Extensive width options available</td></tr>
-                <tr><td className="border border-border/50 p-3 font-medium">Saucony</td><td className="border border-border/50 p-3">Balanced cushioning</td><td className="border border-border/50 p-3">Moderate</td><td className="border border-border/50 p-3">Moderate</td><td className="border border-border/50 p-3">Flexible and responsive ride</td></tr>
-                <tr className="bg-muted/20"><td className="border border-border/50 p-3 font-medium">On Running</td><td className="border border-border/50 p-3">Lightweight responsiveness</td><td className="border border-border/50 p-3">Moderate</td><td className="border border-border/50 p-3">Moderate</td><td className="border border-border/50 p-3">CloudTec cushioning system</td></tr>
-              </tbody>
-            </table>
-          </div>
-          <p className="text-sm text-muted-foreground mt-2 italic">
-            Note: Features vary by specific model within each brand. This table reflects general brand tendencies, not individual shoe specifications.
-          </p>
+              ))}
+            </tbody>
+          </table>
         </div>
 
         <h2>Why Runners Often Search for Specific Shoe Brands</h2>
@@ -335,8 +395,17 @@ export const bestRunningShoesKneePain: ArticleExport = {
         <p>
           Foot shape varies enormously between individuals. Wide feet, narrow feet, high arches, flat arches, bunions, and other structural differences all affect which shoes feel comfortable. Some brands naturally accommodate certain foot shapes better than others, which is why trying multiple brands is valuable regardless of reputation.
         </p>
-        <h4>Flat feet: width, guidance or an insole?</h4>
+        <h4>Running shoes for flat feet and bad knees: width, guidance or an insole?</h4>
         <p>An arch that sits low does not tell you which shoe to buy. First separate pressure at the sides of the forefoot from a heel that shifts when you turn. Compare the same model in two widths before changing the support category. If you use a prescribed insole, try it in the shoe: removing the stock liner may make enough room, but the heel must still sit inside the heel cup.</p>
+
+        <h3>Fit for Women and Men</h3>
+        <p>Measure both feet in your usual running socks and fit the larger foot. Compare the brand’s length and width chart for the specific model. Standard widths can differ across the women’s and men’s ranges, so use the actual width and check the heel hold, toe room and pressure under the laces. For example, Brooks lists B as standard in its women’s range and D as standard in its men’s range. <a href="https://www.brooksrunning.com/en_us/main-size-guide/">Brooks size and width chart</a>.</p>
+
+        <h3>How to compare running shoes for heavy runners with bad knees</h3>
+        <p>At an easy jog, compare two shoes with similar drops and different foam firmness. Check whether the cushioning feels even under your heel and forefoot, whether the platform tips when you turn, and whether the upper holds your foot without squeezing it. A trial of two prototype shoes did not establish that softer cushioning reduced overall injury risk in the heavier subgroup. Use comfort and a steady ride to make the choice. <a href="https://events.lih.lu/crp/publication/shoe-cushioning-influences-the-running-injury-risk-according-to-body-mass-a-randomized-controlled-trial-involving-848-recreational-runners-14059">Cushioning and body mass trial</a>.</p>
+
+        <h3>First Pair, Walk-Run Sessions and Mixed Terrain</h3>
+        <p>If you are starting out or alternating walking and jogging, try an everyday trainer at both speeds. Include a few turns and check that your heel stays seated when you slow down. For mostly pavement with occasional packed paths, check grip on the surfaces you actually use. If most of your route is loose or muddy, try a trail shoe with deeper tread. When comparing a discounted prior model, check fit and drop again since revisions can change both.</p>
 
         <InfoBox title="Brand Does Not Equal Comfort">
           <p>No brand guarantees knee comfort. The right shoe for you is determined by your individual foot shape, gait pattern, cushioning preference, and running surfaces. Use brand reputations as a starting point for exploration, not as a final answer.</p>
@@ -397,7 +466,7 @@ export const bestRunningShoesKneePain: ArticleExport = {
 
         <h3>Size and Fit Issues</h3>
         <p>
-          Running shoes should fit differently than casual shoes. Many runners benefit from going half a size larger to accommodate foot swelling during runs. Width is equally important; narrow feet in wide shoes or wide feet in narrow shoes creates compensatory movements that can affect the entire kinetic chain up to the knee. If you have wider feet, exploring brands like New Balance that offer extended width options can be particularly helpful.
+          With both shoes on, leave about half an inch beyond your longest toe and check that your heel stays seated. If the length feels right but the forefoot is squeezed, try a wider fit in the same length. Compare your options in your running socks and judge the fit on your feet instead of choosing an automatic half-size increase.
         </p>
 
         <h3>Buying Based on Brand Hype</h3>
@@ -456,6 +525,13 @@ export const bestRunningShoesKneePain: ArticleExport = {
         <p>
           Shoes are one factor among many that influence running comfort. Form, training habits, rest, surface choices, and individual factors all play roles. No shoe can compensate for running habits that don't suit your body, and the "perfect" shoe alone isn't a complete solution. Runners dealing with <Link to="/guides/weight-affects-knee-pain" className="text-primary hover:underline">weight-related knee pressure</Link> should also consider how body composition affects the demands placed on footwear.
         </p>
+
+        <h3>Runner’s Knee, Patellar Tendon Pain and Knock Knees</h3>
+        <p>Pain around the kneecap and pain focused at the patellar tendon can call for different assessments. For runner’s knee, clinical guidance emphasizes exercise and education, with options like running retraining or insoles tailored to the individual. For diagnosed patellar tendinopathy, ask about a progressive loading plan. If knee alignment is your concern, compare neutral and guided shoes by comfort and ask a clinician how your alignment relates to your symptoms. <a href="https://bjsm.bmj.com/content/58/24/1486">Patellofemoral pain guidance</a> and <a href="https://pubmed.ncbi.nlm.nih.gov/33219115/">patellar tendon loading trial</a>.</p>
+
+        <h3>Meniscus Injury, Knee Surgery and Arthritis</h3>
+        <p>After a meniscus injury or knee surgery, check with your care team before trying a running shoe on a run. Ask when impact is appropriate and whether you should use your current shoes, insoles or brace for the first sessions. The criteria for returning to running depend on the injury and procedure. <a href="https://www.massgeneral.org/assets/MGH/pdf/orthopaedics/sports-medicine/physical-therapy/rehabilitation-protocol-for-meniscus-repair.pdf">Meniscal repair rehabilitation protocol</a>.</p>
+        <p>For knee osteoarthritis, one trial in adults with moderate to severe medial knee osteoarthritis found greater improvement in walking pain with stable supportive shoes than with flat flexible shoes. The study measured walking pain and did not compare running shoes for running pain. If you want one pair for both activities, assess the walking fit separately and discuss any limits on running with your clinician. <a href="https://pubmed.ncbi.nlm.nih.gov/33428439/">Knee osteoarthritis footwear trial</a>.</p>
 
         <figure className="my-8">
           <img
@@ -541,8 +617,8 @@ export const bestRunningShoesKneePain: ArticleExport = {
       { question: "Which running shoe brand is best for knee comfort?", answer: "There is no single best brand for knee comfort. Nike, Adidas, Asics, Brooks, Hoka, New Balance, Saucony, and On Running each approach shoe design differently. The right choice depends on your individual foot shape, gait pattern, cushioning preference, and the surfaces you run on. Personal fit matters more than brand name." },
       { question: "Should I buy running shoes based on what other runners recommend?", answer: "Other runners' recommendations are a helpful starting point for research, but they shouldn't be the sole basis for your decision. Every runner has a unique combination of foot shape, gait, weight, and preferences. What works perfectly for one runner may not work for you. Use recommendations as research input and make your final choice based on your own testing." },
       { question: "How do I know if my running shoes are causing knee discomfort?", answer: "Watch for patterns: discomfort that started around the time you got new shoes, gradually worsened as shoes aged, or improves when wearing different footwear. Uneven wear on the sole can also indicate alignment issues. If discomfort persists across different shoes, other factors like running form, training volume, or muscle strength may be involved." },
-      { question: "What are the best running shoes for bad knees?", answer: "For most people with sensitive or 'bad' knees, the best running shoes combine generous, shock-absorbing cushioning with a stable platform and a secure, comfortable fit. Maximum-cushion models (a category Hoka is known for) suit runners who want more impact absorption, while stability shoes from Brooks or Asics help runners whose knees feel better with extra support. The best shoe is still the one that fits your foot and feels comfortable on your usual runs, so try before you buy and change to new shoes gradually." },
-      { question: "Are cushioned or stability running shoes better for knee pain?", answer: "It depends on why your knees feel uncomfortable. Extra cushioning tends to help runners who feel jarred by impact, especially on hard surfaces or over longer distances. Stability shoes help runners whose feet roll inward (overpronate) or who simply feel more supported by a firmer, guided midsole. Many runners try one type, notice how their knees respond, and adjust from there. Neither is universally better for knee pain." },
+      { question: "What are the best running shoes for bad knees?", answer: "Start with a running shoe that holds your heel securely, gives your toes room and feels steady at your usual pace. Compare a cushioned neutral trainer and a guided trainer on the same surface. Choose based on fit and feel, then introduce a different shoe gradually." },
+      { question: "Are cushioned or stability running shoes better for knee pain?", answer: "Cushioning describes the feel underfoot. Stability features guide movement or give the foot a steadier platform. A shoe can offer both. Try two pairs at the same pace and check heel hold, arch pressure and how stable you feel when you turn. Research does not establish a winning shoe category for knee pain." },
       { question: "What are the best running shoes for runner's knee?", answer: "Runner's knee (pain around the kneecap) is shaped by training load and movement patterns as much as by footwear, so shoes are only part of the picture. Runners often look for well-cushioned, stable shoes that feel comfortable and reduce the sense of impact, then pair them with gradual mileage increases, strength work for the hips and thighs, and adequate recovery. Persistent kneecap pain deserves an assessment from a clinician or physiotherapist." }
     ],
     seoTags: "best running shoes for knee pain, running shoes knee comfort, shoes for knee pain running, cushioned running shoes knee, running shoe brands knee, shoe fit knee impact, cushioning knee support, runner footwear choices, knee-friendly running shoes, shoe replacement knee, running form knee comfort, stride shoe connection, running shoe comparison, running shoe fit mistakes, knee impact running shoes, post-run knee comfort",

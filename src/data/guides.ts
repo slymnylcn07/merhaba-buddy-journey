@@ -82,9 +82,9 @@ export const guidesData: GuideData[] = [
   {
     slug: "best-infrared-knee-massagers",
     title: "Best Infrared Knee Massagers: 2026 Buying Guide",
-    description: "Explore what infrared knee massagers offer, key features to consider, and how they can support your daily knee comfort routine.",
-    readTime: 10,
-    lastModified: "2026-12-20",
+    description: "Compare FlexiKnee, TIANO CURE and HYDRAGUN HeatPulse 2 by price, heat, vibration and light specifications. See which wrap lists an 850 nm wavelength.",
+    readTime: 6,
+    lastModified: "2026-12-21",
   },
   {
     slug: "red-light-therapy-for-knees",
@@ -154,7 +154,7 @@ export const guidesData: GuideData[] = [
     title: "Best Running Shoes for Bad Knees & Knee Pain",
     description: "Compare running shoes for bad knees by fit, cushioning, stability, and surface, plus what footwear can and cannot change.",
     readTime: 11,
-    lastModified: "2026-12-20",
+    lastModified: "2026-12-21",
   },
   {
     slug: "front-knee-tightness-after-activity",
@@ -204,7 +204,7 @@ export const guidesData: GuideData[] = [
     title: "Best Smart Heated Knee Braces in 2026: 5 Cordless Picks",
     description: "Compare five smart heated knee braces by programmable controls, rechargeable power, fit, heat, portability, and safety.",
     readTime: 13,
-    lastModified: "2026-12-20",
+    lastModified: "2026-12-21",
   },
   {
     slug: "heat-red-light-therapy-benefits-2026",
@@ -215,10 +215,10 @@ export const guidesData: GuideData[] = [
   },
   {
     slug: "infrared-knee-massager-guide-2026",
-    title: "Infrared Knee Massager Guide 2026: How They Work",
-    description: "Complete 2026 guide to infrared knee massagers. Learn how infrared therapy works for knees, what to expect, key features to look for, and the best devices available.",
-    readTime: 13,
-    lastModified: "2026-12-20",
+    title: "Do Infrared Knee Massagers Work? Heat, Light and Vibration",
+    description: "See what knee studies found about pain and mobility. Learn to tell red LEDs from near-infrared light and check the timer on your knee massager.",
+    readTime: 8,
+    lastModified: "2026-12-21",
   },
   {
     slug: "infrared-vs-heating-pads",
@@ -395,7 +395,7 @@ export const guidesData: GuideData[] = [
     title: "Best Supplements for Knee Pain: Evidence, Safety & Comparisons",
     description: "Compare glucosamine, turmeric, collagen, omega-3, vitamin D, and magnesium by evidence limits, safety checks, and knee condition.",
     readTime: 13,
-    lastModified: "2026-12-20",
+    lastModified: "2026-12-21",
   },
   {
     slug: "knee-pain-after-exercise",
