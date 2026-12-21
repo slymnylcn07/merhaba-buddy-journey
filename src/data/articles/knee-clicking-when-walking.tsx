@@ -13,11 +13,11 @@ export const kneeClickingWhenWalking = {
     title: "Knee Clicking When Walking or Bending: Why It Happens & What It Means",
     subtitle: "Separate clicking during walking, bending, straightening, squatting, and stairs by the symptoms that accompany it",
     intro: "A knee may click when walking, bending, straightening, squatting, or using stairs for several reasons, and the sound alone cannot identify one cause. This guide separates each movement pattern, explains why pain and swelling matter more than the noise, and shows when clicking deserves an assessment.",
-    metaTitle: "Knee Clicking When Walking, Bending or Squatting: Why?",
-    metaDescription: "Knee clicking when walking, bending, squatting, straightening or using stairs? Compare painless sounds with pain, swelling or locking and when to seek help.",
+    metaTitle: "Knee Clicking When Walking or Squatting: Why It Happens",
+    metaDescription: "Does your knee click with every step or only as you rise from a squat? Compare painless sounds with painful clicking, swelling and locking.",
     heroImage: heroImage,
     publishedDate: "March 3, 2026",
-    lastUpdated: "August 29, 2026",
+    lastUpdated: "December 21, 2026",
     nextSlug: "why-do-my-knees-crack-or-pop",
     nextTitle: "Why Do My Knees Crack or Pop?",
     content: (
@@ -87,6 +87,13 @@ export const kneeClickingWhenWalking = {
         </InfoBox>
 
         {/* ── Section 2: Clicking When Walking ── */}
+        <h3>Why does my knee click when squatting but not walking?</h3>
+        <p>A squat takes the knee through a deeper bend than an ordinary step. Describe when the sound happens: going down, near the bottom or on the way up. If it happened with a weight, note the load and depth rather than doing another set to reproduce it.</p>
+
+        <h3>What if the knee clicks with every step?</h3>
+        <p>Separate the sound from what happens to your stride. A regular painless click with uninterrupted movement is different from a painful catch that makes you stop. Note any swelling or giving way. Seek urgent advice for painful clicking, locking or inability to bear weight.</p>
+        <p>Further reading: <a href="https://www.nhs.uk/symptoms/knee-pain/">NHS guidance on knee pain</a>.</p>
+
         <h2>Knee Clicking When Walking: What Does It Mean?</h2>
         <p>
           Walking is a repetitive, rhythmic movement that puts your knee through a consistent range of motion. If you notice a quiet click with each step, or only at certain points in your stride, here's what's likely happening:

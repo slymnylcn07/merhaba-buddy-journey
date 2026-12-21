@@ -41,7 +41,7 @@ export const guidesData: GuideData[] = [
     title: "Side Knee Pain: Inner vs Outer Causes and What Helps",
     description: "Compare outer and inner side knee pain by exact location, activity trigger, swelling, tenderness, and warning signs, including common lateral knee pain patterns.",
     readTime: 10,
-    lastModified: "2026-07-31",
+    lastModified: "2026-12-21",
   },
   {
     slug: "running-knee-pain-guide",
@@ -62,7 +62,7 @@ export const guidesData: GuideData[] = [
     title: "Sharp or Stabbing Knee Pain: Causes & Warning Signs",
     description: "Compare sharp, stabbing and shooting knee pain by location and trigger. Learn what to track, what may help and which warning signs need medical care.",
     readTime: 16,
-    lastModified: "2026-07-29",
+    lastModified: "2026-12-21",
   },
   {
     slug: "how-to-strengthen-knees",
@@ -105,7 +105,7 @@ export const guidesData: GuideData[] = [
     title: "Heat or Ice for Knee Pain: A Practical Decision Guide",
     description: "Compare cold for recent swelling with gentle heat for stiffness, including post-exercise examples, timing, skin safety, and warning signs.",
     readTime: 18,
-    lastModified: "2026-07-29",
+    lastModified: "2026-12-21",
   },
   {
     slug: "do-knee-massagers-work",
@@ -268,7 +268,7 @@ export const guidesData: GuideData[] = [
     title: "IT Band Pain Location: Visual Guide to Outer Knee",
     description: "Use an IT band pain location diagram and chart to compare outer knee, lateral thigh and hip zones, plus other causes of pain on the outside of the knee.",
     readTime: 7,
-    lastModified: "2026-07-19",
+    lastModified: "2026-12-21",
   },
   {
     slug: "why-do-my-knees-hurt-when-sleeping",
@@ -381,7 +381,7 @@ export const guidesData: GuideData[] = [
     title: "Knee Clicking When Walking or Bending: Why It Happens & What It Means",
     description: "Compare knee clicking while walking, bending, straightening, squatting, and using stairs, including painless sounds and warning patterns.",
     readTime: 14,
-    lastModified: "2026-08-29",
+    lastModified: "2026-12-21",
   },
   {
     slug: "cold-weather-knee-pain",
@@ -542,7 +542,7 @@ export const guidesData: GuideData[] = [
     title: "Knee Pain After Leg Day: Squats, Lunges & Leg Press",
     description: "Why do knees hurt after leg day? Compare squats, lunges, Bulgarian split squats, leg press, inner-knee pain, stiffness, popping, and next-session adjustments.",
     readTime: 14,
-    lastModified: "2026-12-08",
+    lastModified: "2026-12-21",
   },
   {
     slug: "burning-knees-after-exercise",

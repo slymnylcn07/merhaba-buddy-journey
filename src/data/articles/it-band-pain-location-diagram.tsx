@@ -19,11 +19,11 @@ export const itBandPainLocationDiagram = {
     title: "IT Band Pain Location Diagram: A Simple Visual Guide to Outer Knee Discomfort",
     subtitle: "See exactly where IT band discomfort is commonly felt",
     intro: "If you've ever wondered exactly where IT band discomfort shows up, this visual guide is for you. Using simple diagrams, we'll walk through the IT band's path from hip to knee, highlight the most common discomfort zones, and help you distinguish IT band sensations from other types of side knee discomfort. Whether you're searching for an it band pain location diagram or trying to understand iliotibial band syndrome knee pain, this guide is especially useful for runners and active individuals who want to understand their body better.",
-    metaTitle: "IT Band Pain Location Diagram: Hip, Thigh & Knee",
-    metaDescription: "Use an IT band pain location diagram and chart to compare outer knee, lateral thigh and hip zones, plus other causes of pain on the outside of the knee.",
+    metaTitle: "IT Band Diagram: Where Pain Starts at the Hip or Knee",
+    metaDescription: "Trace the IT band from your hip to the outside of your knee. Use the diagram to tell the outer thigh, knee crease and upper shin apart.",
     heroImage: heroImage,
     publishedDate: "February 25, 2026",
-    lastUpdated: "July 19, 2026",
+    lastUpdated: "December 21, 2026",
     nextSlug: "it-band-foam-rolling-step-by-step",
     nextTitle: "IT Band Foam Rolling: A Safer Step-by-Step Guide",
     faqs: [
@@ -112,6 +112,13 @@ export const itBandPainLocationDiagram = {
         <SectionDivider />
 
         {/* --- SECTION 2: IT Band Pain Location Diagram Explained --- */}
+        <h3>Where is the IT band located on a leg diagram?</h3>
+        <p>Start at the outer hip and follow the broad strip down the outside of the thigh. It crosses the outside of the knee and attaches to the upper shinbone. If you are looking at a front view, use the side facing away from the other leg as your reference.</p>
+
+        <h3>IT band knee pain location: above or below the crease?</h3>
+        <p>Mark your sore spot separately from the line on the drawing. Is it above the outer knee crease, right on the crease or farther down the shin? Add when you first notice it, such as ten minutes into a downhill run. The diagram shows anatomy. It cannot confirm which structure hurts.</p>
+        <p>Further reading: <a href="https://my.clevelandclinic.org/health/diseases/21967-iliotibial-band-syndrome">Cleveland Clinic on IT band syndrome</a>.</p>
+
         <h2>IT Band Pain Location Diagram Explained</h2>
         <p>
           An <strong>it band pain location diagram</strong> is one of the most useful visual tools for understanding where iliotibial band discomfort typically appears. The pain pathway follows a consistent route: it begins at the hip, travels down the outer thigh, and concentrates at the outer knee where the band crosses the joint.

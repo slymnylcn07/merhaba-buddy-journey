@@ -13,11 +13,11 @@ export const sideKneePainComfortGuide: ArticleExport = {
     title: "Side Knee Pain: Inner vs Outer Causes and What Helps",
     subtitle: "Use the exact location, trigger, and accompanying symptoms to compare medial and lateral patterns",
     intro: "Side knee pain is easier to understand when you stop treating the entire side of the joint as one area. Pain at the outer joint line after running, tenderness below the inner joint line, and a sharp pain after a twist point to different patterns. This guide starts with the exact location and trigger, then explains which symptoms make home adjustments reasonable and which ones need assessment.",
-    metaTitle: "Side Knee Pain: Inner vs Outer Causes & What Helps",
-    metaDescription: "Compare inner and outer side knee pain by location, activity trigger, swelling, tenderness, and warning signs, including common lateral knee pain patterns.",
+    metaTitle: "Pain on the Side of the Knee: Inner vs Outer Knee Pain",
+    metaDescription: "Use the side knee pain chart to locate the sore spot. Compare pain along the joint line with pain beside the kneecap, even if there is no swelling.",
     heroImage: heroSideKneePain,
     publishedDate: "December 17, 2025",
-    lastUpdated: "July 31, 2026",
+    lastUpdated: "December 21, 2026",
     nextSlug: "why-knee-pain-doesnt-go-away",
     nextTitle: "Why Knee Pain Doesn't Go Away",
     content: (
@@ -44,6 +44,13 @@ export const sideKneePainComfortGuide: ArticleExport = {
         </p>
 
         <SideKneePainTypesChart />
+
+        <h3>Pain on the side of the knee: which side counts as outside?</h3>
+        <p>Sit facing forward. The sides of the knees facing each other are the inner sides. The side facing away from your other leg is the outer side, also called lateral. On a photo, mark the sore knee and the exact spot before using the words left or right.</p>
+
+        <h3>Sore outside of the knee without swelling?</h3>
+        <p>Describe the location in relation to the crease. For example, “just above the outside crease after a mile” and “right on the crease after a turn” give different histories. No visible swelling alone cannot identify the cause. Mention any catching or feeling that the knee will give way.</p>
+        <p>Further reading: <a href="https://www.aafp.org/pubs/afp/issues/2018/1101/p576.html">AAFP guide to knee assessment</a>.</p>
 
         <h2>Inner Side Knee Pain: Common Medial Patterns</h2>
         <p>

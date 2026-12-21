@@ -140,7 +140,7 @@ export const recentGuidesData: PublishedGuideData[] = [
     description: "Learn what a new hyperextended knee injury can involve, which symptoms need urgent assessment, how imaging is chosen and why recovery timelines vary.",
     readTime: 11,
     publishedDate: "2026-08-30",
-    lastModified: "2026-08-30",
+    lastModified: "2026-12-21",
   },
   {
     slug: "leg-length-discrepancy-knee-pain",
@@ -260,7 +260,7 @@ export const recentGuidesData: PublishedGuideData[] = [
     description: "Learn where Hoffa's fat pad sits, how irritation can overlap other knee pain, why MRI edema is not a diagnosis, and which changes and warning signs matter.",
     readTime: 14,
     publishedDate: "2026-08-30",
-    lastModified: "2026-08-30",
+    lastModified: "2026-12-21",
   },
   {
     slug: "knee-locking-vs-catching",
@@ -330,7 +330,7 @@ export const recentGuidesData: PublishedGuideData[] = [
       "Learn where a patellar strap sits, how tight it should feel, what the evidence says, who may benefit and when a strap is the wrong tool.",
     readTime: 21,
     publishedDate: "2026-08-29",
-    lastModified: "2026-08-29",
+    lastModified: "2026-12-21",
   },
   {
     slug: "knee-sleeves-for-running",
@@ -591,7 +591,7 @@ export const recentGuidesData: PublishedGuideData[] = [
       "A location-first guide to knee numbness from local pressure, surgery, peroneal and saphenous nerves, sciatica, neuropathy, and urgent warning signs.",
     readTime: 18,
     publishedDate: "2026-07-30",
-    lastModified: "2026-07-30",
+    lastModified: "2026-12-21",
   },
   {
     slug: "osteochondral-lesion-knee",

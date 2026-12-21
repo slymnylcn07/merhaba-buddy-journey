@@ -57,7 +57,14 @@ const articleContent = (
       Quadriceps and adductor soreness can feel close to the kneecap or inner knee. General muscle soreness usually affects a broader area, appears later, and improves over a few days. Sharp pain at one point in the joint, visible swelling, or instability is a different pattern.
     </p>
 
-    <h2>Knee Pain After Squats</h2>
+    <h3>Why do my knees hurt after leg day if the workout felt fine?</h3>
+        <p>Reconstruct the session in order. A familiar leg press performed after several sets of split squats is a different workload from the same press performed first. Write down exercise order, load, depth and when the ache began. Distinguish soreness across the thigh from a spot you can point to at the knee.</p>
+
+        <h3>One knee hurts after squats, lunges or leg press: what changed?</h3>
+        <p>For a split squat, note whether the sore side was the front or rear leg. For a press, record the seat setting and how far the platform came back. If training is comfortable again, change one variable at a time so you can tell what made a difference. Stop if sharp pain returns.</p>
+        <p>Further reading: <a href="https://pubmed.ncbi.nlm.nih.gov/38576836/">Review of squat biomechanics</a>.</p>
+
+        <h2>Knee Pain After Squats</h2>
     <p>
       Squat demand changes with depth, stance width, foot angle, trunk position, bar position, and load. Deeper squats are not automatically harmful, but a depth that exceeds your current mobility or control may shift stress toward the knee. A more upright trunk generally increases the knee moment, while more forward trunk inclination shifts more demand toward the hips.
     </p>
@@ -241,11 +248,11 @@ export const kneeAcheAfterLegWorkouts = {
     title: "Knee Pain After Leg Day: Squats, Lunges & Leg Press",
     subtitle: "Why knees ache after lower-body strength training",
     intro: "Why do knees hurt after leg day? Compare knee pain after squats, lunges, Bulgarian split squats, and leg press, including inner-knee pain, stiffness, popping, load, depth, fatigue, and technique.",
-    metaTitle: "Knee Pain After Leg Day: Squats, Lunges & Leg Press",
-    metaDescription: "Why do my knees hurt after leg day? Compare squats, lunges, Bulgarian split squats, leg press, inner-knee pain and next-session adjustments.",
+    metaTitle: "Knee Pain After Leg Day: Squats, Lunges or Leg Press?",
+    metaDescription: "Why do your knees hurt after leg day? Compare muscle soreness with joint pain and track which squat, lunge or leg press changes preceded the ache.",
     heroImage,
     publishedDate: "March 19, 2026",
-    lastUpdated: "December 8, 2026",
+    lastUpdated: "December 21, 2026",
     content: articleContent,
     sources: [
       {

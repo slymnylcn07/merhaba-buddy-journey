@@ -18,12 +18,12 @@ export const patellarTendonStrapKneePain: ArticleExport = {
       "A patellar tendon strap is small enough to look self-explanatory, yet most problems begin with where it is placed and what the wearer expects it to do. The band belongs below the kneecap, not across the kneecap or behind the knee. It may reduce pain during a specific activity for some people with patellar tendinopathy, but it does not repair a tendon or make every type of front knee pain a strap problem. A useful test is simple: place it carefully, repeat one familiar movement, and keep it only if comfort improves without numbness, pinching, or a change in circulation.",
     quickAnswer:
       "Place a patellar tendon strap across the tendon just below the bottom edge of the kneecap. It should feel snug enough to stay put but not so tight that it causes numbness, tingling, throbbing, skin color change, or swelling below the band. Short-term studies suggest a strap can reduce activity pain for some people with patellar tendinopathy, sometimes called jumper's knee, but the response varies and part of the benefit may be contextual or placebo-related. A strap does not heal the tendon, replace progressive strengthening, or suit pain from every cause. Stop using it and seek assessment for an acute pop with loss of straightening, marked swelling, locking, giving way, or worsening pain.",
-    metaTitle: "Patellar Tendon Strap: Placement, Fit and Evidence",
+    metaTitle: "Patellar Tendon Strap: Placement and Tightness Guide",
     metaDescription:
-      "Learn patellar tendon strap placement, fit, evidence and safety, plus when a patellar band may help jumper's knee and when it will not.",
+      "Find the spot below your kneecap, check the fit as you bend and see what research says about patellar straps for tendon pain during sport.",
     heroImage,
     publishedDate: "August 29, 2026",
-    lastUpdated: "August 29, 2026",
+    lastUpdated: "December 21, 2026",
     nextSlug: "spanish-squat-patellar-tendon",
     nextTitle: "Spanish Squat for Patellar Tendon Pain",
     seoTags:
@@ -116,6 +116,13 @@ export const patellarTendonStrapKneePain: ArticleExport = {
         <p>
           A strap also creates a clear tactile cue. The feeling of support, expectation, and confidence can affect pain during activity. In a randomized trial of athletes with patellar tendinopathy, both a patellar strap and sports tape reduced short-term pain compared with control conditions, while placebo taping also produced benefit. The practical message is balanced: a real short-term response is possible, but the mechanism and size of that response vary.
         </p>
+
+        <h3>How tight should a patella strap be when you bend your knee?</h3>
+        <p>Fit the pad just below the lower edge of the kneecap, following the diagram for your model. Check it again seated and standing. If the pad rolls onto the kneecap as you bend, check its position and size before pulling the strap tighter. Remove it if you notice tingling, numbness or a change in skin color.</p>
+
+        <h3>Do patellar tendon straps work during sport?</h3>
+        <p>A trial in athletes with patellar tendinopathy looked at short-term pain during specific tasks. Feeling better on one task cannot show that a tendon has healed. If a clinician has cleared you to train, compare the same activity at the same load and record how it feels later that day.</p>
+        <p>Further reading: <a href="https://pubmed.ncbi.nlm.nih.gov/26376953/">Clinical trial of patellar straps and taping</a>.</p>
 
         <h2>Patellar Tendon Strap Placement</h2>
         <figure className="my-8">
