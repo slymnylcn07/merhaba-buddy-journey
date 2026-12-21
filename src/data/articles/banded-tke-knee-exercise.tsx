@@ -18,12 +18,11 @@ export const bandedTkeKneeExercise: ArticleExport = {
       "A banded terminal knee extension looks almost too small to count as strength work. The knee starts slightly bent, the band pulls it forward, and the runner or patient straightens the leg against that pull. Yet the details decide whether the drill feels clear or awkward. Anchor height, band position, foot pressure, and resistance all matter. Used well, a TKE can provide a simple way to practice quadriceps control near straightening. It is one exercise option, not a diagnosis, a special way to isolate one tiny muscle, or a complete knee program.",
     quickAnswer:
       "For a banded TKE, secure a long resistance band to a fixed anchor around knee height, place the loop behind the working knee, and step back until the band is taut. Begin with that knee softly bent while the foot stays flat. Tighten the front of the thigh and straighten the knee without lifting the heel, thrusting the hips, or snapping into the joint. Pause briefly, then return under control. Start with light resistance and two or three sets of controlled repetitions. Use a clinician's plan after surgery or a significant injury.",
-    metaTitle: "Banded TKE for Knee Strength: Setup and Form",
-    metaDescription:
-      "Learn banded terminal knee extension setup, form cues, common mistakes, dosage, and progressions for controlled quadriceps strengthening.",
+    metaTitle: "Banded TKE Exercise: Standing Terminal Knee Extension",
+    metaDescription: "Set up a terminal knee extension with a band. Check your stance, heel contact and the last few degrees of movement without snapping the knee back.",
     heroImage,
     publishedDate: "August 2, 2026",
-    lastUpdated: "August 2, 2026",
+    lastUpdated: "December 22, 2026",
     nextSlug: "spanish-squat-patellar-tendon",
     nextTitle: "Spanish Squat for Patellar Tendon Pain",
     seoTags:
@@ -61,6 +60,7 @@ export const bandedTkeKneeExercise: ArticleExport = {
       }
     ],
     sources: [
+      { title: "Knee strengthening protocol, standing TKE", publisher: "UCSF Sports Rehabilitation", url: "https://sportsrehab.ucsf.edu/sites/g/files/tkssra10961/files/doc/Knee_Strengthening_Protocol_Nov2025.pdf#page=1" },
       {
         title: "Strengthening of the Hip and Core Versus Knee Muscles for the Treatment of Patellofemoral Pain: A Multicenter Randomized Controlled Trial",
         publisher: "Journal of Athletic Training via PubMed Central",
@@ -111,6 +111,12 @@ export const bandedTkeKneeExercise: ArticleExport = {
         <p>
           Clinical research rarely tests a banded TKE as a stand-alone treatment. One multicenter patellofemoral pain trial included TheraBand terminal knee extensions inside a six-week knee-focused program that also progressed squats, lunges, wall squats, and step-downs. Participants improved, but the study cannot tell us that TKE alone caused the result. Think of it as an accessible piece of a program rather than the centerpiece of every recovery plan.
         </p>
+
+        <h3>Standing terminal knee extension with a band or seated leg extension?</h3>
+        <p>Watch the foot to tell the exercises apart. In a standing TKE the working foot stays on the floor and the knee moves through the last part of straightening. In a seated leg extension the lower leg swings forward. If your plan says TKE and the demonstration shows a band around the ankle, confirm which exercise was prescribed.</p>
+
+        <h3>What changes in a split-stance banded TKE?</h3>
+        <p>Place the free foot a little behind you for balance if that matches your exercise plan. Keep the working heel down. Viewed from the side, the working knee should straighten without the whole pelvis moving backward. If you finish by pushing off the rear foot, reduce tension and try the movement without resistance first. Follow any weight-bearing restrictions after surgery.</p>
 
         <h2>How to Set Up a Terminal Knee Extension With a Band</h2>
         <figure className="my-8">

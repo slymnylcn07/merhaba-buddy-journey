@@ -14,12 +14,12 @@ export const kneePadsForKneeling: ArticleExport = {
     title: "Knee Pads for Kneeling: Gardening, Work, and Everyday Tasks",
     intro: "A quick job at floor level can turn into half an hour without you noticing. By the time the last plant is in or the last tile is cleaned, the front of your knees may feel every minute of it. The right padding can make that task more manageable, but the pad has to suit both your knee and the surface underneath it.",
     quickAnswer: "Choose knee pads for the task: broad comfortable padding, a stable outer surface, and a fit that stays in place without tight pressure behind the knee. A portable kneeling mat may suit gardening; wearable pads are more convenient when moving between floor-level jobs. Neither a pad nor a compression sleeve makes prolonged kneeling harmless. Change position, raise the work when possible, and avoid kneeling on an injured, hot, swollen, or recently operated knee unless your clinician permits it.",
-    metaTitle: "Knee Pads for Kneeling: Gardening, Work & Fit Guide",
-    metaDescription: "Choose knee pads for gardening and floor work. Compare foam, gel, hard shells, straps and kneeling mats, with fit checks and ways to reduce kneeling time.",
+    metaTitle: "Kneeling Pads vs. Knee Pads for Floor Work and Gardening",
+    metaDescription: "Choose a kneeling mat or wearable knee pads for hard floors, wet ground and moving jobs. Check grip, strap placement and how easily you can stand up.",
     seoTags: "knee pads for kneeling, gardening knee pads, knee pads for work, kneeling pad, gel knee pads, foam knee pads, flooring knee pads, leather knee pads, knee protection gardening",
     heroImage,
     publishedDate: "August 30, 2026",
-    lastUpdated: "August 30, 2026",
+    lastUpdated: "December 22, 2026",
     nextSlug: "knee-pain-when-kneeling", nextTitle: "Knee Pain When Kneeling",
     faqs: [
       { question: "Are gel knee pads better than foam?", answer: "Not automatically. Padding shape, thickness under load, stability, and fit matter alongside the material. Try the pad on the intended surface rather than choosing from the word gel alone." },
@@ -46,6 +46,12 @@ export const kneePadsForKneeling: ArticleExport = {
       <p>Planting seedlings, laying flooring, cleaning a low cupboard, and working on machinery all place the knees in different situations. One involves damp soil, another a smooth finished surface, and another repeated walking between tools. Before comparing products, list where the pad will touch, how often you will move, and how long the task tends to last.</p>
       <p>A pad that feels luxurious when squeezed in a shop may be awkward when you reach forward or move sideways. A hard outer shell may slide usefully in one job and feel unstable in another. The choice is not simply maximum softness. It is a balance between cushioning, grip, coverage, movement, and compatibility with the work environment.</p>
       <p>This is a selection guide, not a ranking based on laboratory tests of particular products. We have not measured the pressure reduction of individual retail pads. Any safety rating, protective claim, or certification should be checked in the actual manufacturer's documentation and, for work equipment, against your employer's task assessment.</p>
+
+      <h3>Which knee pads are best for working on your knees?</h3>
+      <p>For a repair under one sink, a mat wide enough for both knees may be easier to position than two straps in a deep bend. For a row of floor tiles, wearable pads move with you. Try a short reach to either side. If the edge rolls under the kneecap or the shell catches on a joint, try a different shape before a long shift.</p>
+
+      <h3>Can a kneeling mat be used on wet ground?</h3>
+      <p>Check whether both the cover and underside are intended for damp surfaces. A wipe-clean top says little about grip underneath. Check for sliding on the actual surface before putting weight on the pad. On a slope or slick tile, move the task to a stable dry area if possible. Let the pad dry before folding it away.</p>
 
       <h2>What padding changes, and what it does not</h2>
       <p>Kneeling creates contact between the front of the knee region and the supporting surface. Padding can spread that contact and reduce the feel of a hard point underneath you. NIOSH research has examined pressure, posture, and loading during occupational kneeling. Those studies support looking at both protection and work position rather than treating the pad as the whole solution.</p>

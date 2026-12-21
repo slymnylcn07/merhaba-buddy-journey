@@ -17,7 +17,7 @@ import imgInflammation from "@/assets/diagram-knee-inflammation-after-exercise.j
 const faqs = [
   {
     question: "Why do my knees hurt after exercise?",
-    answer: "During exercise, your body releases endorphins and adrenaline that can mask discomfort. Once you stop and these chemicals drop, your body's natural inflammatory response kicks in to repair micro-stress on the joint, which is why knee pain often appears hours after your workout rather than during it.",
+    answer: "Pain can appear later when a session is longer or harder than usual. Notice the location and whether swelling or difficulty walking develops. Timing alone cannot distinguish soreness from an injury.",
   },
   {
     question: "Why do my knees hurt after working out?",
@@ -103,10 +103,10 @@ const articleContent = (
     {/* ?? Section 1: Why Knees Hurt After But Not During ?? */}
     <h2>Why Do Knees Hurt After a Workout But Not During?</h2>
     <p>
-      It seems counterintuitive: if exercise is causing knee stress, why don't you feel it <em>while</em> you are exercising? The answer lies in your body's built-in pain management system.
+      A workout may feel fine until you cool down or try the stairs later. Timing is one clue, but it cannot tell you which tissue is involved.
     </p>
     <p>
-      During physical activity, your body releases a cocktail of natural chemicals, including endorphins, adrenaline, and norepinephrine, that act as powerful natural painkillers. These substances temporarily reduce your sensitivity to discomfort, allowing you to push through your workout without feeling the full impact on your joints.
+      Short-term changes in pain sensitivity may play a role. Also consider how the session differed from your normal routine, especially longer descents or extra sets.
     </p>
 
     <figure className="my-8">
@@ -117,15 +117,15 @@ const articleContent = (
         loading="lazy"
       />
       <figcaption className="text-sm text-muted-foreground mt-3 text-center">
-        During exercise, active muscles protect the joint. After exercise, the recovery and inflammation response begins.
+        Compare symptoms during the session with the first few hours afterward.
       </figcaption>
     </figure>
 
     <p>
-      Once you stop exercising, these chemicals gradually decrease. As your body transitions from "activity mode" to "recovery mode," your nervous system becomes more sensitive again. At the same time, your body's natural inflammatory response begins, sending blood, nutrients, and repair cells to the areas that experienced the most stress.
+      Check whether the discomfort is spread across the thigh muscles or concentrated in one part of the knee.
     </p>
     <p>
-      For many people, this means <strong>knee pain from workout</strong> sessions becomes noticeable 2 to 12 hours after the activity ends, with some experiencing peak discomfort the following morning. This delayed pattern is why so many people wonder, <em>"Why do my knees hurt after exercise when they felt perfectly fine during it?"</em> Some also notice their <strong>knees feel weak after workout</strong> routines, which is closely related to delayed muscle fatigue.
+      Some people first notice discomfort that evening or the next morning. This delayed pattern is why so many people wonder, <em>"Why do my knees hurt after exercise when they felt perfectly fine during it?"</em> Some also notice their <strong>knees feel weak after workout</strong> routines, which is closely related to delayed muscle fatigue.
     </p>
 
     <figure className="my-8">
@@ -136,7 +136,7 @@ const articleContent = (
         loading="lazy"
       />
       <figcaption className="text-sm text-muted-foreground mt-3 text-center">
-        During exercise, adrenaline and endorphins mask discomfort. After exercise, the body's repair response can create temporary soreness.
+        Symptoms can change during recovery. Pain timing alone does not establish inflammation.
       </figcaption>
     </figure>
 
@@ -145,6 +145,12 @@ const articleContent = (
     </InfoBox>
 
     {/* ?? NEW: Sore Knees After Exercise vs Sharp Pain ?? */}
+    <h3>What if the back of the knee hurts after exercise?</h3>
+    <p>A new soft lump or fullness behind the knee can occur with a Baker’s cyst. A sudden increase in calf pain or swelling can also resemble a blood clot. Seek urgent medical assessment for these changes instead of trying to massage them away. If leg pain and swelling come with chest pain or breathlessness, call emergency services.</p>
+
+    <h3>Why does knee pain return after rest days?</h3>
+    <p>A quiet day tells you how the knee feels at rest. It tells you less about the hill, deep squat or quick turn that brought the pain on. If ordinary walking is comfortable and there are no warning signs, compare a shorter, easier version of the activity with your usual session. Record symptoms afterward and the next morning. Repeated swelling or worsening pain warrants assessment.</p>
+
     <h2>Sore Knees After Exercise vs Sharp Pain: What Is the Difference?</h2>
     <p>
       Understanding the difference between general <strong>sore knees after exercise</strong> and sharp, localized pain is important for knowing how to respond. Normal <strong>knee aches after exercise</strong> tend to feel diffuse, dull, and spread across the general knee area. This type of soreness usually affects both knees similarly and improves with gentle movement.
@@ -185,7 +191,7 @@ const articleContent = (
     </figure>
 
     <p>
-      <strong>Back of the knee pain after exercise</strong> is another common pattern. <strong>Pain behind knee after working out</strong> is often related to tightness in the hamstrings or calf muscles, or to the way fluid accumulates in the popliteal space behind the joint. This area can feel particularly tight or full after intense activity. For a deeper look at all knee discomfort zones, our <Link to="/guides/knee-pain-locations-visual-guide" className="text-primary hover:underline">knee pain locations visual guide</Link> maps out each area and its comfort strategies.
+      <strong>Back of the knee pain after exercise</strong> can feel like fullness, a pulling sensation or a localized ache. Record any visible swelling. For a deeper look at all knee discomfort zones, our <Link to="/guides/knee-pain-locations-visual-guide" className="text-primary hover:underline">knee pain locations visual guide</Link> maps out each area and its comfort strategies.
     </p>
 
     {/* ?? NEW: Stiff Knee Without Pain ?? */}
@@ -505,16 +511,17 @@ export const kneePainAfterExercise: ArticleExport = {
     title: "Knee Pain After Exercise or a Workout (But Not During)",
     subtitle: "Why delayed knee soreness appears and how to judge the next-day response",
     intro: "Why do knees hurt after exercise or a workout but not during it? Learn what delayed knee soreness may mean, how to check your 24-hour response, what to change next, and which warning signs need medical advice.",
-    metaTitle: "Knee Pain After Exercise or Workout (But Not During)",
-    metaDescription: "Why do knees hurt after exercise but not during? Compare delayed soreness, pain after workouts, the 24-hour response, practical adjustments and warning signs.",
+    metaTitle: "Knee Pain After Exercise but Not During: What to Check",
+    metaDescription: "Pain behind the knee after a workout? Compare delayed soreness, swelling and pain that returns after a rest day, and learn when to seek urgent care.",
     heroImage: heroImage,
     publishedDate: "March 4, 2026",
-    lastUpdated: "July 29, 2026",
+    lastUpdated: "December 22, 2026",
     content: articleContent,
     nextSlug: "cold-weather-knee-pain",
     nextTitle: "Cold Weather Knee Pain",
     faqs,
     sources: [
+      { title: "Baker’s cyst", publisher: "NHS", url: "https://www.nhs.uk/conditions/bakers-cyst/" },
       {
         title: "Exercise-induced hypoalgesia in people with knee osteoarthritis",
         publisher: "PubMed",

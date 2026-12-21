@@ -17,12 +17,11 @@ export const kneePainGettingUpAfterSitting: ArticleExport = {
     subtitle: "Why the first stand or first few steps can hurt after a chair, desk, sofa, car ride, or another period of rest",
     intro:
       "Knee pain after sitting can show up as stiff knees, a dull ache, pressure behind the kneecap, or pain when standing up that eases after a few steps. The useful clues are not just how long you sat, but whether the knee hurts while resting or only when movement begins, how quickly it loosens, where the discomfort sits, and whether swelling, locking, or instability is present. This guide brings knee stiffness after sitting, chair and desk triggers, sit-to-stand pain, and first-movement patterns into one clear framework.",
-    metaTitle: "Knee Pain After Sitting: Why Standing Up Hurts",
-    metaDescription:
-      "Why do knees hurt or feel stiff after sitting? Learn about standing from a chair, first-step pain, symptoms that ease with walking, tips, and warning signs.",
+    metaTitle: "Stiff Knees After Sitting: Why Standing Up Hurts",
+    metaDescription: "Does your knee hurt as you leave the chair or after standing for a while? Compare the first few steps, seat height and stiffness after a long drive.",
     heroImage,
     publishedDate: "March 2, 2026",
-    lastUpdated: "July 29, 2026",
+    lastUpdated: "December 22, 2026",
     nextSlug: "knee-tightness-without-pain",
     nextTitle: "Knee Tightness Without Pain",
     seoTags:
@@ -139,6 +138,12 @@ export const kneePainGettingUpAfterSitting: ArticleExport = {
             Timing, location, and associated symptoms help separate ordinary first-movement stiffness from a pattern that needs assessment.
           </figcaption>
         </figure>
+
+        <h3>Stiff knees from sitting or from standing still?</h3>
+        <p>Use three moments to describe the pattern. Does it hurt while you are still seated, just as your weight leaves the chair, or only after several minutes in a queue? Note how long the stiffness lasts once you walk. A single phrase like “pain when standing” can describe all three, and each gives a clinician different information.</p>
+
+        <h3>Why does getting out of the car feel harder than standing from a chair?</h3>
+        <p>A low seat can combine a long period with the knee bent and a turn as you stand. With the car parked, compare turning to face the open door and placing both feet on stable ground before rising. Use secure support if needed. If the knee catches or gives way, stop the comparison and seek assessment.</p>
 
         <h2>Why Standing Up Can Hurt After Sitting</h2>
 

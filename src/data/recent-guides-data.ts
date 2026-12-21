@@ -52,7 +52,7 @@ export const recentGuidesData: PublishedGuideData[] = [
     description: "Choose knee pads for gardening and floor work. Compare foam, gel, hard shells, straps and kneeling mats, with fit checks and ways to reduce kneeling time.",
     readTime: 12,
     publishedDate: "2026-08-30",
-    lastModified: "2026-08-30",
+    lastModified: "2026-12-22",
   },
   {
     slug: "recumbent-vs-upright-bike-knees",
@@ -348,7 +348,7 @@ export const recentGuidesData: PublishedGuideData[] = [
       "Compare walking sandals for knee pain by heel security, arch shape, cushioning, flexibility, traction, and a practical fit test.",
     readTime: 20,
     publishedDate: "2026-08-04",
-    lastModified: "2026-08-04",
+    lastModified: "2026-12-22",
   },
   {
     slug: "best-hiking-poles-bad-knees",
@@ -438,7 +438,7 @@ export const recentGuidesData: PublishedGuideData[] = [
       "Use wall tibialis raises with clear setup, form, range, and progression while understanding what stronger ankle dorsiflexors can and cannot do for knee comfort.",
     readTime: 17,
     publishedDate: "2026-08-02",
-    lastModified: "2026-08-02",
+    lastModified: "2026-12-22",
   },
   {
     slug: "banded-tke-knee-exercise",
@@ -447,7 +447,7 @@ export const recentGuidesData: PublishedGuideData[] = [
       "Set up terminal knee extension with a resistance band, find a controlled quadriceps squeeze, troubleshoot form, and progress the drill one variable at a time.",
     readTime: 17,
     publishedDate: "2026-08-02",
-    lastModified: "2026-08-02",
+    lastModified: "2026-12-22",
   },
   {
     slug: "spanish-squat-patellar-tendon",
@@ -564,7 +564,7 @@ export const recentGuidesData: PublishedGuideData[] = [
       "Why an old Osgood-Schlatter bump can hurt in adulthood, including tibial tubercle pressure, residual ossicles, imaging, treatment, and surgery.",
     readTime: 19,
     publishedDate: "2026-07-30",
-    lastModified: "2026-07-30",
+    lastModified: "2026-12-22",
   },
   {
     slug: "peroneal-nerve-compression-knee",
@@ -627,7 +627,7 @@ export const recentGuidesData: PublishedGuideData[] = [
       "Compare varicose-vein aching, Baker's cyst, joint pain, superficial thrombosis and DVT, with treatment options and urgent warning signs.",
     readTime: 20,
     publishedDate: "2026-07-28",
-    lastModified: "2026-08-04",
+    lastModified: "2026-12-22",
   },
   {
     slug: "knee-osteoarthritis-vs-rheumatoid-arthritis",

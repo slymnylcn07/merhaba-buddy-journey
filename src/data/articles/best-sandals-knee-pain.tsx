@@ -19,12 +19,11 @@ export const bestSandalsKneePain: ArticleExport = {
       "Sandals often feel comfortable in a store because the test lasts two minutes. The more useful question is what happens after a mile on pavement, a warm afternoon of standing, or the second day of a trip. A sandal that feels soft at first can still slide, make the toes grip, or place an arch contour in the wrong spot. The best choice is the pair that fits your foot, stays secure for the intended task, and remains comfortable later that day and the next morning.",
     quickAnswer:
       "For longer walking, start with a sandal that matches your foot length and width, secures the heel, adjusts across the foot, bends mainly near the forefoot, and has traction for the surface. Choose cushioning and arch contour by comfort rather than assuming more is always better. Research in knee osteoarthritis has studied shoes much more than sandals, so no sandal type or brand can guarantee less knee pain. Test new sandals indoors, then on a short flat walk, and check both foot and knee symptoms the next day before increasing distance.",
-    metaTitle: "Best Sandals for Knee Pain: Support and Fit Guide",
-    metaDescription:
-      "Compare sandals for knee pain by heel security, arch shape, cushioning, flexibility and traction, plus a simple fit test for walking and travel.",
+    metaTitle: "Best Sandals for Knee Pain: Walking and Arthritic Knees",
+    metaDescription: "Compare walking sandals, slides and adjustable straps for bad knees. Try a simple side-by-side fit check and see what arthritis research actually tested.",
     heroImage,
     publishedDate: "August 4, 2026",
-    lastUpdated: "August 4, 2026",
+    lastUpdated: "December 22, 2026",
     nextSlug: "best-hiking-poles-bad-knees",
     nextTitle: "Best Hiking Poles for Bad Knees",
     seoTags:
@@ -135,6 +134,12 @@ export const bestSandalsKneePain: ArticleExport = {
         <p>
           A systematic review of footwear and lower-limb osteoarthritis found too little consistent high-quality evidence for a universal long-term rule. EULAR guidance therefore places footwear within an individualized plan that also includes education, exercise, weight management where relevant, and other supports. The honest buying goal is a sandal that passes a personal fit and walking test, not one that claims to correct the whole body.
         </p>
+
+        <h3>Can supportive sandals help knee pain from arthritis?</h3>
+        <p>One randomized trial in people with knee osteoarthritis found greater improvement in walking pain with stable, supportive shoes than with flat, flexible shoes. The trial compared shoes. It did not rank sandals or establish that a high arch suits everyone. Treat support as a feature to try on a familiar walk before relying on it for a holiday.</p>
+
+        <h3>How do you compare women’s and men’s walking sandals for bad knees?</h3>
+        <p>Try the same route in each pair, including a slow turn and a stop. If your heel slides sideways or your toes grip to keep a slide on, compare a sandal with an adjustable back strap. If the forefoot feels squeezed while the heel already fits, try another width. Simply buying a longer sandal can leave extra sole in front of your toes.</p>
 
         <h2>Best Sandal Type by Situation</h2>
         <div className="my-8 overflow-x-auto rounded-3xl border border-slate-200 bg-white shadow-sm">
