@@ -15,7 +15,7 @@ export const recumbentVsUprightBikeKnees: ArticleExport = {
     intro: "In the gym, the recumbent bike looks reassuring: a broad seat, a backrest, and pedals out in front. The upright bike takes less space and feels more familiar. If your knees are sensitive, the better choice is not always obvious until you sit down, turn the pedals, and try getting off again.",
     quickAnswer: "Neither recumbent nor upright exercise bikes are universally better for bad knees. A recumbent bike offers back support and may have easier step-through access; an upright bike offers a more conventional cycling position and often a smaller footprint. The important checks are comfortable knee bending, controlled pedal reach, stable seating, easy mounting, and a light adjustable workload. Try both when possible, and follow clinical restrictions after injury or surgery.",
     metaTitle: "Recumbent vs Upright Bike for Bad Knees: Fit & Comfort",
-    metaDescription: "Compare recumbent and upright exercise bikes for knee comfort. Check seat support, pedal reach, step-through access, resistance and a practical trial ride.",
+    metaDescription: "Is a recumbent bike good for bad knees? Compare it with an upright bike and check seat distance, pedal reach and how easily you can get on and off.",
     seoTags: "recumbent vs upright bike for bad knees, exercise bike for knee arthritis, recumbent bike knee pain, upright stationary bike knees, stationary bike knee comfort, recumbent exercise bike fit",
     heroImage,
     publishedDate: "August 30, 2026",

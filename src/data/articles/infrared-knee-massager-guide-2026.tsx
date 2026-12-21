@@ -15,7 +15,7 @@ export const infraredKneeMassagerGuide2026: ArticleExport = {
     quickAnswer:
       "Some people find a heated wrap comfortable. Research on light therapy for knee osteoarthritis suggests a possible reduction in pain at rest, but the evidence is very uncertain. A study of a specific light dose cannot predict the effect of a retail massager. Check the wavelength, timer and controls for your exact model.",
     metaTitle: "Do Infrared Knee Massagers Work? Evidence and Settings",
-    metaDescription: "See what knee studies found about pain and mobility. Learn to tell red LEDs from near-infrared light and check the timer on your knee massager.",
+    metaDescription: "Can an infrared knee massager help with pain or walking? See what studies measured and how to check the light wavelength and timer on your device.",
     heroImage: heroInfraredMassager,
     publishedDate: "February 24, 2026",
     lastUpdated: "December 21, 2026",
