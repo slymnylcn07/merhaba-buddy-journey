@@ -14,7 +14,8 @@ export const giftsForParentsWithKneePain: ArticleExport = { cta: "", article: {
   metaTitle: "Gifts for People With Bad Knees: Ideas for Parents",
   metaDescription: "Choose a gift your parent can use comfortably. Compare help with everyday tasks, easy controls and footwear, with questions to ask before buying.",
   seoTags: "gifts for parents with knee pain, gifts for mom with knee pain, gifts for dad with knee pain, practical gifts for older parents, knee comfort gifts",
-  publishedDate: "October 6, 2026", lastUpdated: "December 21, 2026", medicalReviewPending: false, medicalReviewDate: "2026-10-06", heroImage,
+  publishedDate: "October 6, 2026",
+  lastUpdated: "December 21, 2026", medicalReviewPending: false, medicalReviewDate: "2026-10-06", heroImage,
   nextSlug: "do-knee-massagers-work", nextTitle: "Do Knee Massagers Work?",
   faqs: [
     { question: "What is a thoughtful gift for a parent with knee pain?", answer: "Start with something the parent wants and can use easily. Practical help, a flexible outing, a footwear-shopping contribution or a suitable comfort product may be useful. Avoid presenting any gift as a cure or a substitute for assessment." },
