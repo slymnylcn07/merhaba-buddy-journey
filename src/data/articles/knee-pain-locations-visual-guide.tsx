@@ -262,7 +262,7 @@ export const kneePainLocationsVisualGuide: ArticleExport = {
       "Use this visual knee pain location chart to compare front, inner, outer, back, kneecap and joint-line pain, plus warning signs and next steps.",
     heroImage,
     publishedDate: "February 25, 2026",
-    lastUpdated: "December 8, 2026",
+    lastUpdated: "December 21, 2026",
     nextSlug: "runners-knee-pain-location",
     nextTitle: "Runner's Knee Pain Location: Causes & Patterns",
     seoTags:
@@ -319,6 +319,16 @@ export const kneePainLocationsVisualGuide: ArticleExport = {
         </NoteBox>
 
         <SectionDivider />
+
+        <h3>How to use a knee pain diagnosis chart without guessing the injury</h3>
+        <p>First mark the smallest area you can identify. Then note what you were doing when it hurt. For example, “inside my right knee, level with the crease, when I turned to leave the car” gives a clinician more information than a tissue name copied from a picture. If you cannot narrow it down, shade the whole area.</p>
+
+        <h3>Reading a knee pain location diagram for the left or right knee</h3>
+        <p>Use your own body as the reference. The inner side faces the other knee. The outer side faces away. On a front-facing drawing, the person’s right knee appears on your left. Check the label before switching to the back view.</p>
+
+        <h3>What to add to a knee injury symptom chart</h3>
+        <p>Keep the time of injury and the time you first noticed swelling in separate boxes. Add whether you could put weight on the leg and whether the knee became stuck. If you cannot bear weight or move the knee, seek urgent care instead of completing the chart.</p>
+        <p>Further reading: <a href="https://www.aafp.org/pubs/afp/issues/2018/1101/p576.html">AAFP guide to knee pain assessment</a>.</p>
 
         <h2>Knee Pain Location Chart: Front, Sides, and Back</h2>
         <VisualFigure

@@ -23,7 +23,7 @@ export const hipToKneePainLocationChart: ArticleExport = {
       "Use a hip-to-knee pain location chart to compare referred hip pain, hip arthritis, lateral hip pain, sciatica and local knee symptoms.",
     heroImage,
     publishedDate: "August 29, 2026",
-    lastUpdated: "August 29, 2026",
+    lastUpdated: "December 21, 2026",
     nextSlug: "seated-knee-exercises-limited-mobility",
     nextTitle: "Seated Knee Exercises for Limited Mobility",
     seoTags:
@@ -118,6 +118,16 @@ export const hipToKneePainLocationChart: ArticleExport = {
             </tbody>
           </table>
         </div>
+
+        <h3>How to read a hip pain location chart when your knee hurts</h3>
+        <p>Mark where you feel discomfort most strongly, then mark any second area separately. For example, the groin may ache while you put on a shoe, yet the front of the knee may bother you most on a walk. Record both even if the space between them feels normal.</p>
+
+        <h3>Hip pain referral pattern or two separate sore spots?</h3>
+        <p>Use an arrow on a hip pain map only if you actually feel pain travel. Use two dots if you notice two separate spots. A clinician can assess whether the hip, knee or another area contributes. A line drawn between two points cannot establish the source.</p>
+
+        <h3>What to label on a hip pain location diagram</h3>
+        <p>Use a front view for the groin and front of the thigh, a side view for the outer hip and a back view for the buttock. Label each side independently. If the left hip and right knee hurt, say so explicitly rather than drawing a single continuous path.</p>
+        <p>Further reading: <a href="https://orthoinfo.aaos.org/en/diseases--conditions/osteoarthritis-of-the-hip/">AAOS guide to hip osteoarthritis</a>.</p>
 
         <h2>Why the Hip Can Be Felt at the Knee</h2>
         <p>
