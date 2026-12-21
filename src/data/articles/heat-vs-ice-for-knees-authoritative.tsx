@@ -57,7 +57,7 @@ export const heatVsIceForKneesAuthoritative: ArticleExport = {
       "Choosing between heat and ice becomes easier when you separate two questions: Is the knee swollen or unusually warm, and is the main problem stiffness or muscle tightness? This guide uses those signs instead of a one-size-fits-all rule. It helps you choose a brief, skin-safe comfort routine and recognize when self-care should stop.",
     metaTitle: "Ice or Heat for Knee Pain? Swelling vs Stiffness",
     metaDescription:
-      "A sore knee after a walk can feel stiff or look newly swollen. Compare when to use ice or heat, how to protect your skin and when to skip both.",
+      "Heat or ice for knee pain after walking? Compare a newly swollen knee with familiar stiffness, learn how to protect your skin and when to skip both.",
     heroImage,
     publishedDate: "January 19, 2026",
     lastUpdated: "December 21, 2026",
