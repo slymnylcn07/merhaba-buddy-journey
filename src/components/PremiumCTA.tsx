@@ -1,3 +1,4 @@
+import { giftRowPortrait } from "@/lib/gift-row-portrait";
 import { type CSSProperties, useEffect, useRef, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { ArrowRight, CheckCircle2, Star } from "lucide-react";
@@ -408,13 +409,17 @@ const PremiumCTA = ({
   };
 
   if (tileProduct) {
+    const portrait = giftRowPortrait(slug, tileSection, tileProduct);
     return (
       <div ref={cardRef} className={tileProduct === "main" ? "gp-item gp-main" : "gp-item"}
         data-cta="guide-tile" data-cta-variant={ctaVariant}>
         <Link className="gp-link" to={offerProductPath} onClick={handleProductClick}>
-          <img src={rec.fallbackImage} alt="" width={240} height={208} loading="lazy" decoding="async"
+          <img src={portrait || rec.fallbackImage} alt="" width={240} height={portrait ? 240 : 208}
+            style={portrait ? { aspectRatio: "1 / 1" } : undefined} loading="lazy" decoding="async"
             onError={event => {
-              if (liveImage && event.currentTarget.src !== liveImage) event.currentTarget.src = liveImage;
+              if (portrait && event.currentTarget.getAttribute("src") === portrait) {
+                event.currentTarget.src = rec.fallbackImage;
+              } else if (liveImage && event.currentTarget.src !== liveImage) event.currentTarget.src = liveImage;
             }} />
           <span className="gp-info">
             <span className="gp-name">{tileNames[tileProduct]}</span>
