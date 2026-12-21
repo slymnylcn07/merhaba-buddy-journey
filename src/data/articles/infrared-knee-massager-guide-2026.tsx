@@ -160,6 +160,11 @@ export const infraredKneeMassagerGuide2026: ArticleExport = {
           FlexiKnee combines integrated red light with adjustable warmth and three vibration modes in a cordless, knee-specific design. The current product page does not publish an exact light wavelength, so it should not be presented as an 850 nm device. For a current head-to-head comparison, see our <Link to="/guides/flexiknee-vs-competitors-2026" className="text-primary hover:underline">FlexiKnee vs Peka Flexi, HeatPulse, Nooro and other competitors</Link>.
         </p>
 
+        <h3>Checking a PekaFlexi V1 knee massager or a Levide review</h3>
+        <p>If a search for “Peka Flexi knee massager” brings up several devices, match the model code on the wrap to the manual before using any button sequence. For a Levide review, check whether the reviewer shows the exact version, the controller and the settings used. A similar photograph cannot establish that two wraps share a timer or light source. We have not tested those models.</p>
+        <h3>Infrared knee therapy: what if the instructions are for a mat?</h3>
+        <p>Compare the diagram in the instructions with your device. A mat may specify a distance from the light source, while a wrap sits against the knee. If the instructions show a different setup, ask the manufacturer for the matching guide before choosing a session length.</p>
+
         <h2>How long should a session last?</h2>
         <p>Use the instructions for your model. A timer that shuts off automatically is a limit, not a reason to run another cycle. Stop if the skin feels too hot or uncomfortable. Avoid heat on a <a href="https://www.tims.nhs.uk/wp-content/uploads/2021/12/knee-pain-information-booklet.pdf">new knee injury</a>.</p>
         <p>Seek urgent medical advice if you cannot put weight on the knee, it locks or gives way, or it is hot and red with a fever. See the <a href="https://www.nhs.uk/symptoms/knee-pain/">NHS knee pain guidance</a> for other warning signs.
