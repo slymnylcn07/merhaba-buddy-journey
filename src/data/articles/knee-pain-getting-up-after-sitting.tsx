@@ -27,6 +27,7 @@ export const kneePainGettingUpAfterSitting: ArticleExport = {
     seoTags:
       "knee pain after sitting,knee stiffness after sitting,knee pain when standing up from sitting,knee pain when getting up from sitting,knee pain when getting up,knees hurt after sitting,stiff knees from sitting,first step knee pain,knee pain after resting,knees hurt after being still,knee gets stiff after sitting,knee pain getting up from chair,pain in knees when standing up,knee pain that goes away after a few steps,back of knee tightness after sitting,sit to stand knee pain",
     sources: [
+      { title: "Good posture at a workstation", publisher: "Health and Safety Executive", url: "https://www.hse.gov.uk/msd/dse/good-posture.htm" },
       {
         title: "Osteoarthritis",
         publisher: "National Institute of Arthritis and Musculoskeletal and Skin Diseases",
@@ -249,6 +250,9 @@ export const kneePainGettingUpAfterSitting: ArticleExport = {
         <p>
           Do not forcefully stretch an unexplained lump behind the knee. A Baker&apos;s cyst, joint swelling, or another condition may create fullness in that area. Unexplained calf swelling, redness, warmth, or one-sided leg enlargement requires prompt medical assessment.
         </p>
+
+        <h3>Can an office chair press on the back of your knee?</h3>
+        <p>Sit back against the backrest with your feet supported. Check the space between the front edge of the seat and the crease behind each knee. If the edge presses into your legs, shorten the seat depth if possible. If your feet dangle at the height you need for your desk, try a footrest. Persistent swelling or a new lump needs assessment even if the chair feels better.</p>
 
         <h2>A Gentle First-Movement Sequence</h2>
         <p>

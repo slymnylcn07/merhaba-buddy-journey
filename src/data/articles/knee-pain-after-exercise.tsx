@@ -424,7 +424,10 @@ const articleContent = (
     </p>
 
     {/* ?? Section 7: Recovery Strategies ?? */}
-    <h2>Recovery Strategies That Support Knee Comfort</h2>
+    <h3>Why can agility drills hurt even when your shoes fit?</h3>
+        <p>Compare a straight run with the point in the drill where you brake, plant a foot or turn. A well-fitting shoe cannot rule out an injury during a pivot. Stop the drill if the knee hurts. A pop followed by rapid swelling, instability or trouble bearing weight warrants urgent assessment. Avoid repeating the turn just to see if it happens again.</p>
+
+        <h2>Recovery Strategies That Support Knee Comfort</h2>
     <p>
       Recovery is not just about resting. It is about giving your body the right conditions to repair and adapt. Here are evidence-informed strategies that support <strong>knee comfort after exercise</strong>:
     </p>
@@ -521,6 +524,7 @@ export const kneePainAfterExercise: ArticleExport = {
     nextTitle: "Cold Weather Knee Pain",
     faqs,
     sources: [
+      { title: "Anterior cruciate ligament injuries", publisher: "AAOS OrthoInfo", url: "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/" },
       { title: "Baker’s cyst", publisher: "NHS", url: "https://www.nhs.uk/conditions/bakers-cyst/" },
       {
         title: "Exercise-induced hypoalgesia in people with knee osteoarthritis",
