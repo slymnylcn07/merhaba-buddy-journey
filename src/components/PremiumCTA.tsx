@@ -1,4 +1,4 @@
-import { giftRowPortrait } from "@/lib/gift-row-portrait";
+import { giftRowDetails } from "@/lib/gift-row-portrait";
 import { type CSSProperties, useEffect, useRef, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { ArrowRight, CheckCircle2, Star } from "lucide-react";
@@ -409,15 +409,18 @@ const PremiumCTA = ({
   };
 
   if (tileProduct) {
-    const portrait = giftRowPortrait(slug, tileSection, tileProduct);
+    const gift = giftRowDetails(slug, tileSection, tileProduct);
+    const catalogImage = gift && liveImage?.startsWith("https://cdn.shopify.com/")
+      ? liveImage + (liveImage.includes("?") ? "&width=480" : "?width=480")
+      : gift?.image;
     return (
       <div ref={cardRef} className={tileProduct === "main" ? "gp-item gp-main" : "gp-item"}
         data-cta="guide-tile" data-cta-variant={ctaVariant}>
         <Link className="gp-link" to={offerProductPath} onClick={handleProductClick}>
-          {portrait ? (
-            // Keep decorative gift photos inside the link and outside the article image lightbox.
-            <span aria-hidden="true" className="block w-full shrink-0 bg-cover bg-center"
-              style={{ aspectRatio: "1 / 1", backgroundImage: `url("${portrait}")` }} />
+          {gift ? (
+            <span aria-hidden="true" className="gp-catalog" style={{ backgroundImage: `url("${catalogImage}")` }}>
+              <span className="gp-face" style={{ backgroundImage: `url("${gift.portrait}")` }} />
+            </span>
           ) : (
             <img src={rec.fallbackImage} alt="" width={240} height={208} loading="lazy" decoding="async"
               onError={event => {
@@ -426,6 +429,7 @@ const PremiumCTA = ({
           )}
           <span className="gp-info">
             <span className="gp-name">{tileNames[tileProduct]}</span>
+            {gift && <span className="gp-terms">{gift.keywords}</span>}
             <span className="gp-price">{guidePrice || safeFallbackPrice}
               {guidePrice && crossedPrice && <s>{crossedPrice}</s>}
             </span>

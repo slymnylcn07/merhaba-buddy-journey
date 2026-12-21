@@ -2,6 +2,7 @@ import { useEffect, useId, useRef, useState } from "react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import PremiumCTA, { type GuideTileKey } from "./PremiumCTA";
 import { NEWSLETTER_DISCOUNT_CODE } from "@/lib/newsletter-config";
+import { isGiftRow } from "@/lib/gift-row-portrait";
 import "./GuideProductRow.css";
 
 interface Props {
@@ -55,7 +56,15 @@ export default function GuideProductRow({ articleSlug, title, section, products 
         {products.map(product => <PremiumCTA key={product} articleSlug={articleSlug}
           placement="mid_article" tileProduct={product} tileSection={section} />)}
       </div>
-      <div className="gp-note">Reader prices with <b>{NEWSLETTER_DISCOUNT_CODE}</b> · Check fit and options on each product page.</div>
+      {isGiftRow(articleSlug, section) ? (
+        <div className="gp-note gp-savings">
+          <div>Prices shown with <b>{NEWSLETTER_DISCOUNT_CODE}</b> (10% off, once per customer).</div>
+          <div><b>2 items · 15% off</b> <span aria-hidden="true">/</span> <b>3+ items · 20% off</b></div>
+          <div>Applied automatically to the same order at checkout. Discounts don’t stack.</div>
+        </div>
+      ) : (
+        <div className="gp-note">Reader prices with <b>{NEWSLETTER_DISCOUNT_CODE}</b> · Check fit and options on each product page.</div>
+      )}
     </aside>
   );
 }

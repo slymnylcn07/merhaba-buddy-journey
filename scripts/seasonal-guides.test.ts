@@ -1,4 +1,4 @@
-import { giftRowPortrait } from "../src/lib/gift-row-portrait";
+import { giftRowPortrait, giftRowDetails, isGiftRow } from "../src/lib/gift-row-portrait";
 import assert from "node:assert/strict";
 import { readFileSync, existsSync, statSync } from "node:fs";
 import test from "node:test";
@@ -73,6 +73,11 @@ for (const slug of slugs) {
         assert.equal(products[0], "main");
         assert.equal(new Set(products).size, 4);
         for (const product of products) {
+          const detail = giftRowDetails(slug, row[2], product);
+          assert.ok(detail?.image.startsWith("https://cdn.shopify.com/"));
+          assert.equal(detail?.keywords.split(" · ").length, 2);
+          assert.equal(giftRowDetails("other-guide", row[2], product), undefined);
+          assert.equal(isGiftRow("other-guide", row[2]), false);
           const path = giftRowPortrait(slug, row[2], product);
           assert.equal(path, `/images/guides/${slug}/${row[2]}-${product}.webp`);
           assert.ok(statSync(new URL(`../public${path}`, import.meta.url)).size < 80000);

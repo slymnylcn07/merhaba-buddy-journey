@@ -47,3 +47,18 @@
   .guide-picks .gp-track { grid-auto-columns: clamp(140px, 44%, 175px); }
   .guide-picks .gp-title { font-size: 17px; }
 }
+
+.guide-picks .gp-catalog {
+  position: relative; width: 100%; aspect-ratio: 1; flex: none;
+  background: white center / contain no-repeat;
+}
+.guide-picks .gp-face {
+  position: absolute; bottom: -5px; right: 6px; width: 23%; aspect-ratio: 1;
+  border: 2px solid white; border-radius: 50%; box-shadow: 0 1px 5px #153b5826;
+  background-size: 255%; background-position: 46% 0%; background-repeat: no-repeat;
+}
+.guide-picks .gp-catalog + .gp-info { gap: 6px; padding: 10px; }
+.guide-picks .gp-terms { font-size: 11px; line-height: 1.2; letter-spacing: -.015em; color: #50667a; }
+.guide-picks .gp-savings { display: grid; gap: 3px; padding: 9px 12px; border-radius: 12px; background: #f1f7f7; }
+.guide-picks .gp-savings div:nth-child(2) { color: #105d5b; font-size: 13px; }
+.guide-picks .gp-savings span { padding: 0 4px; color: #91afae; }
