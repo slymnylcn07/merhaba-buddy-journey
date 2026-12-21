@@ -53,7 +53,7 @@ const article = {
   metaDescription: "Why do knees hurt after flying? Learn what causes knee pain and stiffness after a long flight, what may help, and which one-sided symptoms need care.",
   heroImage: heroImage,
   publishedDate: "March 8, 2026",
-  lastUpdated: "July 29, 2026",
+  lastUpdated: "December 21, 2026",
   nextSlug: undefined,
   nextTitle: undefined,
   faqs: faqs,
@@ -124,7 +124,16 @@ const article = {
       </InfoBox>
 
       {/* Section 2 */}
-      <h2 id="circulation-changes-during-flights">Knee Pain After a Long Flight: Movement and Circulation</h2>
+      <h3>Why do my knees hurt when I fly but feel better at the gate?</h3>
+        <p>A narrow seat can hold your knee at one angle for much longer than a chair at home. Notice whether the discomfort starts while seated, when you first stand or later in the terminal. That timing is useful to describe to a clinician, but feeling better on standing cannot rule out a clot.</p>
+
+        <h3>Knee pain after flying: when does swelling need attention?</h3>
+        <p>Seek prompt medical assessment for new unexplained leg swelling, pain or tenderness, warmth or discoloration, especially on one side. For sudden trouble breathing, chest pain or coughing up blood, get emergency help immediately. See the <a href="https://www.cdc.gov/blood-clots/risk-factors/travel.html">CDC travel and blood clot guidance</a>.</p>
+
+        <h3>How to prepare for a long flight with a bad knee</h3>
+        <p>If you recently had surgery, ask your surgical team about travel timing and movement restrictions before booking. If walking is allowed, an aisle seat can make movement breaks easier. Keep the space under the seat clear enough to change foot position and follow the crew’s instructions about when you may get up.</p>
+
+        <h2 id="circulation-changes-during-flights">Knee Pain After a Long Flight: Movement and Circulation</h2>
       <p>
         Blood circulation in the lower legs naturally slows down when you sit for extended periods, and flying adds several additional factors that can make this more pronounced.
       </p>

@@ -112,7 +112,7 @@ export const guidesData: GuideData[] = [
     title: "Do Knee Massagers Really Work, and Are They Worth It?",
     description: "Do heated knee massagers really work, and are they worth it? Compare warmth, vibration and red light, realistic benefits, safety limits and value.",
     readTime: 10,
-    lastModified: "2026-07-29",
+    lastModified: "2026-12-21",
   },
   {
     slug: "is-infrared-safe-for-knees",
@@ -500,7 +500,7 @@ export const guidesData: GuideData[] = [
     title: "Knee Pain After Flying: Why Knees Hurt After a Long Flight",
     description: "Learn why knees may hurt after flying, what prolonged sitting changes, practical travel tips, and one-sided warning signs.",
     readTime: 14,
-    lastModified: "2026-07-29",
+    lastModified: "2026-12-21",
   },
   {
     slug: "knee-pain-when-kneeling",
