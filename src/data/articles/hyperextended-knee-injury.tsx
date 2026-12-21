@@ -10,11 +10,11 @@ slug: "hyperextended-knee-injury",
 title: "Hyperextended Knee Injury: Symptoms, Assessment, and Recovery Questions",
 intro: "The knee bends backward during a landing or a missed step, and suddenly an ordinary movement feels uncertain. It can be tempting to straighten it again to check what happened. After a new hyperextension injury, the more useful step is to stop testing it and assess the symptoms that determine what help is needed.",
 quickAnswer: "A hyperextended knee injury occurs when force takes the knee backward beyond its usual limit. Severity ranges from a milder sprain to damage involving ligaments, other joint structures, or rarely nerves and blood vessels. Stop the activity and seek assessment for swelling, instability, or restricted movement. Deformity, inability to bear weight, or a cold, discolored, numb, or weak foot needs urgent help.",
-metaTitle: "Hyperextended Knee Injury: Symptoms, Care & Recovery",
-metaDescription: "Learn what a new hyperextended knee injury can involve, which symptoms need urgent assessment, how imaging is chosen and why recovery timelines vary.",
+metaTitle: "Hyperextended Knee: Symptoms, Recovery Time and Care",
+metaDescription: "Did your knee bend backward? Learn which symptoms need urgent care, what affects recovery time and how hyperextension differs from deep bending.",
 seoTags: "hyperextended knee injury, hyperextended knee symptoms, hyperextended knee recovery time, knee bent backwards injury, hyperextension knee swelling",
 publishedDate: "August 30, 2026",
-lastUpdated: "August 30, 2026",
+lastUpdated: "December 21, 2026",
 nextSlug: "knee-injury-symptom-chart",
 nextTitle: "Knee Injury Symptom Chart",
 faqs: [
@@ -94,7 +94,14 @@ content: (<>
 <p>Some people habitually stand with knees that move beyond a neutral straight position. That range is not automatically an acute injury. A hyperextension injury describes a new event in which force pushes the knee backward beyond what its tissues can tolerate, such as during a landing, collision, or unexpected step.</p>
 <p>The distinction changes the next question. With longstanding flexibility, the discussion may center on control, symptoms, and everyday habits. After a sudden event, the priority is identifying possible tissue damage and deciding how urgently the knee needs assessment. Do not assume the injury is harmless because your knees have always been flexible.</p>
 <p>Our <Link to="/guides/hypermobile-knees" className={linkClass}>hypermobile knees guide</Link> covers the habitual pattern. This page focuses on a new backward-bending injury and the decisions that follow it. A person can have both, but they should not be treated as interchangeable explanations.</p>
-<h2>What may be affected when the knee bends backward</h2>
+<h3>Knee hyperextension or hyperflexion: which way did it bend?</h3>
+        <p>Picture the moment of injury. Hyperextension means the knee went backward beyond straight. Hyperflexion means the heel moved unusually far toward the back of the thigh. If you are unsure, describe how you landed and where the foot was planted. Do not recreate the injury to check.</p>
+
+        <h3>What changes hyperextended knee recovery time?</h3>
+        <p>A minor stretch and an injury involving a ligament can have very different timelines. Tell your clinician when swelling appeared, whether the leg gave way and whether you could walk afterward. Ask separately about everyday walking and returning to a sport that requires turning. Seek urgent care if you cannot bear weight or the knee looks deformed.</p>
+        <p>Further reading: <a href="https://my.clevelandclinic.org/health/diseases/22481-hyperextended-knee">Cleveland Clinic on knee hyperextension</a>.</p>
+
+        <h2>What may be affected when the knee bends backward</h2>
 <p>The knee's stability depends on several structures working together. A hyperextension event can stress ligaments, the joint capsule, cartilage, menisci, and surrounding tissues. The exact combination depends on the force and any additional rotation or contact. The word hyperextension describes the mechanism, not the complete diagnosis.</p>
 <p>A milder sprain and a more substantial ligament injury can initially share pain or swelling. You cannot reliably grade the injury by how dramatic the movement looked on video. Nor can the loudness of a pop tell you exactly which structure was affected. A clinician combines the history with examination and, when needed, imaging.</p>
 <p>Severe injuries can also involve nerves or blood vessels around the knee. This is one reason changes in the foot's color, temperature, sensation, or strength are important. Do not focus only on knee pain while overlooking a cold foot or new difficulty moving the ankle.</p>

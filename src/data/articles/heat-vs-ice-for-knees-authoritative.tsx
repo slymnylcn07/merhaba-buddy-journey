@@ -55,12 +55,12 @@ export const heatVsIceForKneesAuthoritative: ArticleExport = {
     subtitle: "How to choose between cold and warmth, and when self-care is not enough",
     intro:
       "Choosing between heat and ice becomes easier when you separate two questions: Is the knee swollen or unusually warm, and is the main problem stiffness or muscle tightness? This guide uses those signs instead of a one-size-fits-all rule. It helps you choose a brief, skin-safe comfort routine and recognize when self-care should stop.",
-    metaTitle: "Heat or Ice for Knee Pain? When to Use Each | FlexiKnee",
+    metaTitle: "Ice or Heat for Knee Pain? Swelling vs Stiffness",
     metaDescription:
-      "Use ice for recent swelling or injury and heat for stiffness without swelling. Compare timing, safety limits, common situations, and warning signs.",
+      "Heat or ice for knee pain after walking? Compare a newly swollen knee with familiar stiffness, learn how to protect your skin and when to skip both.",
     heroImage,
     publishedDate: "January 19, 2026",
-    lastUpdated: "July 29, 2026",
+    lastUpdated: "December 21, 2026",
     nextSlug: "knee-pain-after-exercise",
     nextTitle: "Knee Pain After Exercise: Common Patterns and Recovery",
     seoTags: "heat or ice for knee pain, ice or heat for knee pain, sore knee ice or heat, ice or heat for swollen knee, knee injury ice or heat, heat or cold for arthritic knee, how long to ice a knee",
@@ -124,6 +124,13 @@ export const heatVsIceForKneesAuthoritative: ArticleExport = {
         <p>
           Also notice how the knee behaves during normal movement. Can you bend and straighten it without locking? Can you place weight on the leg without the knee giving way? Is the discomfort improving, staying the same, or getting worse? These observations matter more than finding a perfect temperature rule online. A home pack may change how the knee feels for a short period, but loss of function, instability, or rapidly increasing swelling deserves professional assessment.
         </p>
+
+        <h3>Sore knee after walking: ice or heat?</h3>
+        <p>Compare the knee with how it looked before the walk. If it has just become swollen after a twist, pause the activity and consider a wrapped cold pack. If the usual stiffness returns after sitting and there is no new swelling or warmth, gentle warmth may feel more comfortable.</p>
+
+        <h3>When should you skip both heat and ice?</h3>
+        <p>If skin sensation or circulation is reduced, ask a clinician before using either. Do not use a pack to test whether you can feel temperature. A hot, red knee with fever or chills needs urgent assessment.</p>
+        <p>Further reading: <a href="https://orthoinfo.aaos.org/globalassets/pdfs/heat-or-ice-for-your-pain-infographic_final.pdf">AAOS guide to heat and ice</a>.</p>
 
         <h2>Heat or Ice After Exercise, Running, or Long Walks?</h2>
         <p>

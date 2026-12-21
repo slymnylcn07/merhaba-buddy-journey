@@ -113,12 +113,12 @@ export const sharpKneePainGuide: ArticleExport = {
       "Use the timing, location, trigger, swelling, and mechanical symptoms to describe a sharp knee pain pattern",
     intro:
       "Sharp knee pain can feel like a stab, pinch, jolt, or shooting sensation. The word sharp describes how the pain feels, but it does not identify one cause. This guide helps you compare common patterns, including pain around the kneecap, at the joint line, behind the knee, during straightening, at rest, or in brief episodes that come and go.",
-    metaTitle: "Sharp Knee Pain: Causes, Locations & Warning Signs",
+    metaTitle: "Sharp Pain in the Knee: Why It Comes and Goes",
     metaDescription:
-      "Compare sharp, stabbing and shooting knee pain by location and trigger. Learn what to track, what may help and which warning signs need medical care.",
+      "Where does the stabbing pain start? Compare sharp knee pain at rest, on stairs or when straightening your leg, and check which signs need urgent care.",
     heroImage,
     publishedDate: "December 20, 2025",
-    lastUpdated: "July 29, 2026",
+    lastUpdated: "December 21, 2026",
     nextSlug: "intermittent-knee-pain-guide",
     nextTitle: "Intermittent Knee Pain: Why It Comes and Goes",
     seoTags:
@@ -208,6 +208,13 @@ export const sharpKneePainGuide: ArticleExport = {
         />
 
         <SharpPainPatternsChart />
+
+        <h3>Sharp stabbing pain in the knee that comes and goes: what to record</h3>
+        <p>Use two entries for one episode. First note the exact spot and the movement just before the jab. Then note what happened immediately afterward. Could you keep walking normally, or did the knee feel blocked? Do not force a blocked knee straight.</p>
+
+        <h3>Shooting pain in the kneecap or across the joint?</h3>
+        <p>Point to where it starts and describe where it ends. For example, a jab beside the kneecap on the first stair and a streak down the shin while seated are different patterns to report. Seek urgent care if the knee locks, is badly swollen or cannot take your weight.</p>
+        <p>Further reading: <a href="https://www.nhs.uk/symptoms/knee-pain/">NHS guidance on urgent knee symptoms</a>.</p>
 
         <h2>Common Pattern Groups Behind Sharp Knee Pain</h2>
         <p>

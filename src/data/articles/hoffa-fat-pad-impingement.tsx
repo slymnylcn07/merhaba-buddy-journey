@@ -17,11 +17,11 @@ export const hoffaFatPadImpingement: ArticleExport = {
     subtitle: "Understand this small structure below the kneecap without treating every front-of-knee symptom or scan finding as the same condition",
     intro: "The words Hoffa fat pad can arrive unexpectedly in an MRI report, even when you were simply trying to understand pain below the kneecap. They sound like a precise answer, but a scan finding and the source of pain are not always the same thing. The useful next step is to connect the anatomy, your symptom pattern, and a clinician's examination without jumping straight to a treatment label.",
     quickAnswer: "Hoffa's fat pad is a normal, sensitive structure behind the patellar tendon at the front of the knee. Irritation or suspected impingement may be considered when pain near the lower kneecap is related to particular movements, but the diagnosis can be uncertain and overlaps other anterior knee problems. MRI swelling in the fat pad can occur without symptoms and does not confirm the cause by itself. Assessment, sensible activity changes, and individualized rehabilitation are usual starting points. A newly locked knee, major swelling, inability to bear weight, or heat and redness with fever needs urgent care.",
-    metaTitle: "Hoffa's Fat Pad Impingement: What It Means",
-    metaDescription: "Understand Hoffa's fat pad impingement, where discomfort occurs, how MRI findings fit the symptoms, and the treatment options discussed in this guide.",
+    metaTitle: "Hoffa’s Fat Pad Impingement: Knee Pain and MRI Findings",
+    metaDescription: "Does the front of your knee hurt as you straighten it? Find Hoffa’s fat pad below the kneecap and see why an MRI finding alone cannot explain the pain.",
     heroImage,
     publishedDate: "August 30, 2026",
-    lastUpdated: "August 30, 2026",
+    lastUpdated: "December 21, 2026",
     nextSlug: "pain-behind-kneecap",
     nextTitle: "Pain Behind the Kneecap",
     seoTags: "Hoffa fat pad impingement, Hoffas fat pad, infrapatellar fat pad syndrome, fat pad impingement knee, Hoffa fat pad edema MRI, pain below kneecap fat pad, superolateral Hoffa fat pad edema, Hoffa syndrome versus patellar tendon pain, fat pad impingement patella alta, fat pad impingement PFPS, Hoffa fat pad recovery, fat pad knee pain straightening",
@@ -52,7 +52,14 @@ export const hoffaFatPadImpingement: ArticleExport = {
       <p>Calling it a fat pad can make it sound like spare packing material. It is not. Anatomical research has identified nerve fibers within the pad and adjacent tissue, helping explain why irritation can be painful. Its presence is normal, and the word fat does not imply a weight problem or a need to remove it. Body size cannot establish whether this structure is responsible for knee symptoms.</p>
       <p>Impingement describes the possibility of tissue being repeatedly compressed or caught between nearby structures during movement. In practice, clinicians may use terms such as fat pad irritation, Hoffa syndrome, or infrapatellar fat pad impingement with different degrees of certainty. Ask whether the term represents a working clinical explanation, an imaging observation, or a firmly supported diagnosis.</p>
       <figure className="my-8"><img width={1536} height={1024} src={anatomyImage} alt="Simplified three-dimensional knee cutaway showing the yellow infrapatellar fat pad behind the patellar tendon and below the kneecap" className="h-auto w-full rounded-3xl" loading="lazy" decoding="async" /><figcaption className="mt-3 text-sm text-muted-foreground">Simplified anatomy illustration. The fat pad is a normal structure behind the patellar tendon, not an abnormal growth.</figcaption></figure>
-      <h2>Symptoms may suggest a pattern, but they do not confirm the source</h2>
+      <h3>Where is Hoffa’s fat pad in the knee?</h3>
+        <p>On a side view, find the tendon running from the lower edge of the kneecap to the shinbone. The infrapatellar fat pad sits behind that tendon. A sore spot beside the tendon can be difficult to distinguish from tendon pain by touch alone.</p>
+
+        <h3>Does fat pad impingement always explain pain when straightening?</h3>
+        <p>Describe whether discomfort starts as the knee approaches straight or after you have been standing with it straight for a while. Avoid pushing it backward to provoke pain. If an MRI mentions fat pad edema, ask whether the location matches your symptoms and examination before assuming it explains the pain.</p>
+        <p>Further reading: <a href="https://myjointhealthhub.bnssg.nhs.uk/knee-pain/hoffas-fat-pad-syndrome/">NHS guide to Hoffa’s fat pad syndrome</a>.</p>
+
+        <h2>Symptoms may suggest a pattern, but they do not confirm the source</h2>
       <p>People with suspected fat pad irritation may describe an ache, sensitivity, or pinching sensation near the lower part of the kneecap, sometimes to either side of the patellar tendon. Certain movements or prolonged positions may be more uncomfortable than others. Some notice symptoms as the knee approaches full straightening or rests into extra backward extension.</p>
       <p>These descriptions are not unique to Hoffa's fat pad. Nearby tendon, joint, bursal, and other soft-tissue problems can produce overlapping symptoms. Even a very tender spot does not prove which tissue is generating pain. Experimental research shows that stimulation of the fat pad can produce anterior knee pain, but a laboratory pain model is not a clinical test and cannot identify the cause of your symptoms.</p>
       <p>The useful information is the pattern: what started it, what changes it, whether the knee swells, and whether movement is genuinely restricted. Record ordinary activities that already reveal the problem, such as standing or walking. There is no need to repeatedly reproduce the pain by pressing into the area or snapping the knee straight.</p>

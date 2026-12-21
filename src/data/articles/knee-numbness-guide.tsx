@@ -14,12 +14,12 @@ export const kneeNumbnessGuide: ArticleExport = {
     subtitle: "A location-first guide to pressure, surgery, local nerves, lumbar causes, weakness, and urgent warning signs",
     intro:
       "Knee numbness is easy to dismiss when the joint still moves and the patch is small. Yet the location and the symptoms traveling with it can tell very different stories. A quiet numb area beside an old surgical scar is not the same pattern as new outer-knee numbness with a slapping foot, and neither is the same as tingling that begins in the back and runs down the leg. Start by mapping the altered skin, then check strength, walking, swelling, circulation, and the timeline.",
-    metaTitle: "Knee Numbness by Location: Causes & Warning Signs",
+    metaTitle: "Why Is My Knee Numb? A Map of Symptoms and Warning Signs",
     metaDescription:
-      "Map numbness around the kneecap, outer knee, above or below the knee. Compare local nerve pressure, surgery, sciatica, tests, care, and warning signs.",
+      "Find numbness around the kneecap or along the inner or outer shin. Learn what to note even without pain and when new weakness needs urgent help.",
     heroImage,
     publishedDate: "July 30, 2026",
-    lastUpdated: "July 30, 2026",
+    lastUpdated: "December 21, 2026",
     nextSlug: "osteochondral-lesion-knee",
     nextTitle: "Osteochondral Lesions of the Knee",
     seoTags:
@@ -75,6 +75,13 @@ export const kneeNumbnessGuide: ArticleExport = {
         <p>
           Then check function. Can you lift the ankle and toes, walk on the heels, straighten the knee, and climb a step as usual? Do not keep testing if you feel unsafe. Strength loss changes the priority because a purely cutaneous branch should not cause true motor weakness.
         </p>
+
+        <h3>Why is my knee numb if there is no pain?</h3>
+        <p>Pain and sensation are different things to report. If you notice a patch while getting dressed, describe whether normal fabric feels different over the kneecap, beside it or down the shin. Record when it started and whether it changes after you shift position. Avoid heat or sharp objects to test a numb patch.</p>
+
+        <h3>Numb kneecap or numbness spreading down the leg?</h3>
+        <p>Draw the edge of the patch and add the time. Note whether it stays near the knee or reaches the foot. New weakness, difficulty walking or numbness after a spine injury warrants emergency medical help. Arrange assessment for persistent or unexplained numbness even when it does not hurt.</p>
+        <p>Further reading: <a href="https://medlineplus.gov/ency/article/003206.htm">MedlinePlus on numbness and tingling</a>.</p>
 
         <h2>Numbness Around the Kneecap</h2>
         <p>
