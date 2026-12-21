@@ -1,3 +1,4 @@
+import { giftRowDetails } from "@/lib/gift-row-portrait";
 import { type CSSProperties, useEffect, useRef, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { ArrowRight, CheckCircle2, Star } from "lucide-react";
@@ -24,7 +25,20 @@ import {
   hasProductPriceRange,
 } from "@/lib/shipping-policy";
 
+const tileNames = {
+  main: "Heated Knee Massager",
+  wrap: "USB Heated Knee Wrap",
+  sleeve: "Compression Knee Sleeve",
+  calf: "Rechargeable Calf Massager",
+  insoles: "Sport Insoles",
+  iceWrap: "Reusable Ice Wrap",
+} as const;
+export type GuideTileKey = keyof typeof tileNames;
+
 interface PremiumCTAProps {
+  tileProduct?: GuideTileKey;
+  tileSection?: string;
+  compactProduct?: "sleeve" | "wrap";
   headline?: string;
   text?: string;
   articleSlug?: string;
@@ -236,6 +250,9 @@ const PremiumCTA = ({
   headline,
   text,
   articleSlug,
+  tileProduct,
+  tileSection,
+  compactProduct,
   placement = "article_end",
 }: PremiumCTAProps) => {
   const location = useLocation();
@@ -243,12 +260,12 @@ const PremiumCTA = ({
     ? location.pathname.replace("/guides/", "")
     : undefined);
   const mappedCopy: ArticleCtaCopy | undefined = slug ? articleCTAs[slug] || recentArticleCTAs[slug] : undefined;
-  const rec: ProductRec = pickProductForSlug(slug);
+  const rec: ProductRec = tileProduct ? PRODUCT_RECS[tileProduct] : compactProduct ? PRODUCT_RECS[compactProduct] : pickProductForSlug(slug);
   const demo = getArticleProductDemo(slug, placement, rec.handle);
   const path = slug ? readerPaths[slug] : undefined;
   const isMidArticle = placement === "mid_article";
   const pathButton = (isMidArticle ? undefined : path?.end?.button) || path?.button;
-  const ctaVariant = path ? "reader-fit-v1" : demo?.variant || mappedCopy?.variant || "guide-product-card-v3";
+  const ctaVariant = tileProduct ? `row-${tileSection}-${tileProduct}` : compactProduct ? "gift-" + compactProduct : path ? "reader-fit-v1" : demo?.variant || mappedCopy?.variant || "guide-product-card-v3";
   const presentation =
     CTA_PRODUCT_PRESENTATIONS[rec.handle] || CTA_PRODUCT_PRESENTATIONS[PRODUCT_RECS.main.handle];
   const displayHeadline = path
@@ -390,6 +407,59 @@ const PremiumCTA = ({
       items: [{ item_id: rec.handle, item_name: rec.title }],
     });
   };
+
+  if (tileProduct) {
+    const gift = giftRowDetails(slug, tileSection, tileProduct);
+    return (
+      <div ref={cardRef} className={tileProduct === "main" ? "gp-item gp-main" : "gp-item"}
+        data-cta="guide-tile" data-cta-variant={ctaVariant}>
+        <Link className="gp-link" to={offerProductPath} onClick={handleProductClick}>
+          {gift ? (
+            <span aria-hidden="true" className="gp-lifestyle" style={{ backgroundImage: `url("${gift.portrait}")` }} />
+          ) : (
+            <img src={rec.fallbackImage} alt="" width={240} height={208} loading="lazy" decoding="async"
+              onError={event => {
+                if (liveImage && event.currentTarget.src !== liveImage) event.currentTarget.src = liveImage;
+              }} />
+          )}
+          <span className="gp-info">
+            <span className="gp-name">{tileNames[tileProduct]}</span>
+            {gift && <span className="gp-terms">{gift.keywords}</span>}
+            <span className="gp-price">{guidePrice || safeFallbackPrice}
+              {guidePrice && crossedPrice && <s>{crossedPrice}</s>}
+            </span>
+            <span className="gp-action">View gift <ArrowRight size={16} aria-hidden="true" /></span>
+          </span>
+        </Link>
+      </div>
+    );
+  }
+
+  if (compactProduct) {
+    const action = compactProduct === "sleeve" ? "View sleeve sizes" : "See heated wrap";
+    return (
+      <div ref={cardRef} data-cta="product-card" data-cta-placement={placement}
+        data-cta-variant={ctaVariant} data-offer-code={NEWSLETTER_DISCOUNT_CODE}
+        className="not-prose my-6 overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
+        <Link to={offerProductPath} onClick={handleProductClick}
+          className="group grid grid-cols-[30%_1fr] items-center gap-3 p-3 !no-underline focus-visible:outline focus-visible:outline-2 focus-visible:-outline-offset-4 focus-visible:outline-blue-600 sm:grid-cols-[8rem_1fr] sm:gap-5 sm:p-4">
+          <img src={liveImage || rec.fallbackImage} alt="" width={160} height={160}
+            loading="lazy" decoding="async" className="!m-0 aspect-square w-full rounded-xl bg-slate-50 object-contain" />
+          <span className="flex min-w-0 flex-col items-start gap-2">
+            <span className="text-base font-semibold leading-tight text-slate-950 sm:text-lg">{rec.title}</span>
+            <span className="flex flex-wrap items-baseline gap-x-2 text-sm text-slate-600">
+              <span className="text-lg font-bold text-slate-950">{guidePrice || safeFallbackPrice}</span>
+              {guidePrice && crossedPrice && <s>{crossedPrice}</s>}
+              {guidePrice && <span className="text-xs">with {NEWSLETTER_DISCOUNT_CODE}</span>}
+            </span>
+            <span className="inline-flex min-h-11 items-center justify-center gap-2 rounded-xl bg-blue-700 px-3 py-2 text-center text-sm font-semibold leading-tight text-white group-hover:bg-blue-800">
+              {action}<ArrowRight aria-hidden="true" className="h-4 w-4 shrink-0" />
+            </span>
+          </span>
+        </Link>
+      </div>
+    );
+  }
 
   const warrantyCopy = rec.handle === PRODUCT_RECS.main.handle
     ? "30-day returns · 2-year limited warranty"

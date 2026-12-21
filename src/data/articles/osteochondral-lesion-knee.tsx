@@ -14,12 +14,12 @@ export const osteochondralLesionKnee: ArticleExport = {
     subtitle: "Symptoms, MRI findings, lesion stability, osteochondritis dissecans, treatment options, and recovery",
     intro:
       "A knee can keep swelling after a twist even when the major ligaments look intact. It may ache deeply with impact, catch during motion, or feel unreliable without a dramatic injury story. One possible explanation is an osteochondral lesion, an area where the smooth joint cartilage and the supporting bone beneath it are both affected. The term covers several causes and severities, so the useful questions are where the lesion sits, how large and stable it is, whether a fragment is loose, and whether it actually matches the symptoms.",
-    metaTitle: "Osteochondral Lesion of the Knee: What It Means",
+    metaTitle: "Osteochondral Lesion of the Knee: MRI Terms Explained",
     metaDescription:
-      "See what an osteochondral lesion of the knee means, how symptoms relate to MRI findings, and which factors guide treatment and recovery.",
+      "What does an osteochondral defect mean on a knee MRI? Compare lesions, fractures and OCD, and see what to ask about size, location and stability.",
     heroImage,
     publishedDate: "July 30, 2026",
-    lastUpdated: "July 30, 2026",
+    lastUpdated: "December 21, 2026",
     seoTags:
       "osteochondral lesion knee, osteochondral defect knee, knee cartilage injury, cartilage lesion knee, osteochondritis dissecans knee, knee cartilage and bone defect, loose body knee, osteochondral fracture",
     faqs: [
@@ -73,6 +73,13 @@ export const osteochondralLesionKnee: ArticleExport = {
         <p>
           A shallow chondral defect may involve cartilage alone. An osteochondral fracture can shear off cartilage with a piece of bone during trauma. Osteochondritis dissecans, often shortened to OCD, involves focal subchondral bone disease that can threaten the overlying cartilage and fragment stability. Osteoarthritis creates more diffuse cartilage and bone change rather than one isolated traumatic defect.
         </p>
+
+        <h3>Osteochondral lesion or osteochondral defect: what did the report say?</h3>
+        <p>Copy the sentence that names the part of the knee involved. A report about the kneecap and one about the end of the thighbone may use similar words for different sites. Keep the measurement with its units and note whether the report describes cartilage, the bone beneath it or both.</p>
+
+        <h3>Is every osteochondral knee lesion OCD?</h3>
+        <p>Osteochondritis dissecans (OCD) is one specific condition. If the report only says “osteochondral abnormality,” ask what the images suggest about the cause and whether a fragment is stable. The length of the lesion alone cannot answer those questions.</p>
+        <p>Further reading: <a href="https://orthoinfo.aaos.org/diseases--conditions/osteochondritis-dissecans/">AAOS guide to osteochondritis dissecans</a>.</p>
 
         <h2>What Causes an Osteochondral Knee Lesion?</h2>
         <h3>Acute trauma</h3>

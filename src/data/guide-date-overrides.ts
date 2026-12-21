@@ -15,7 +15,7 @@ export const guideDateOverrides: Record<string, GuideDateOverride> = {
   },
   "knee-brace-vs-compression-sleeve": {
     publishedDate: "2026-07-27",
-    lastModified: "2026-07-27",
+    lastModified: "2026-12-21",
   },
   "burning-sensation-in-knee": {
     lastModified: "2026-12-21",

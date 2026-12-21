@@ -1,0 +1,60 @@
+.guide-picks {
+  margin: 1.6rem 0 2.4rem;
+  container-type: inline-size;
+  color: #142b42;
+  font-size: 14px;
+  line-height: 1.4;
+}
+.guide-picks .gp-head, .guide-picks .gp-controls, .guide-picks .gp-action, .guide-picks .gp-price {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.guide-picks .gp-head { justify-content: space-between; margin-bottom: 10px; }
+.guide-picks .gp-label { color: #166b72; font-size: 10px; font-weight: 750; letter-spacing: .15em; text-transform: uppercase; }
+.guide-picks .gp-title { font-size: 19px; font-weight: 700; letter-spacing: -.025em; }
+.guide-picks .gp-controls button {
+  display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%;
+  background: #eff5f8; color: #143554; border: 1px solid #dfebef;
+}
+.guide-picks .gp-controls button:disabled { opacity: .4; }
+.guide-picks .gp-track {
+  display: grid; grid-auto-flow: column; grid-auto-columns: max(148px, calc((100% - 36px) / 4));
+  gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain;
+  scrollbar-width: none; padding: 3px 0 6px;
+}
+.guide-picks .gp-track::-webkit-scrollbar { display: none; }
+.guide-picks .gp-item { min-width: 0; scroll-snap-align: start; }
+.guide-picks a.gp-link {
+  display: flex; flex-direction: column; height: 100%; overflow: hidden; border: 1px solid #dbe6ed;
+  border-radius: 17px; text-decoration: none !important; color: #102b44 !important; background: white;
+  box-shadow: 0 3px 5px #18375507;
+}
+.guide-picks a.gp-link:hover { border-color: #308488; }
+.guide-picks a.gp-link:focus-visible { outline: 3px solid #2473bf; outline-offset: -3px; }
+.guide-picks .gp-link img {
+  display: block; width: 100%; height: auto; aspect-ratio: 1.15; object-fit: cover;
+  margin: 0 !important; border-radius: 0 !important; background: #f1f6fa;
+}
+.guide-picks .gp-info { display: flex; flex: 1; flex-direction: column; padding: 12px; gap: 8px; }
+.guide-picks .gp-name { font-weight: 700; font-size: 15px; line-height: 1.25; }
+.guide-picks .gp-price { margin-top: auto; flex-wrap: wrap; color: #126668; font-size: 15px; font-weight: 700; }
+.guide-picks .gp-price s { color: #627387; font-size: 12px; font-weight: 400; }
+.guide-picks .gp-action { justify-content: space-between; padding: 9px 11px; border-radius: 10px; background: #eaf2f6; font-size: 13px; font-weight: 650; }
+.guide-picks .gp-main .gp-action, .guide-picks .gp-link:hover .gp-action { color: white; background: #123d5c; }
+.guide-picks .gp-note { margin-top: 5px; color: #586c7c; font-size: 12px; }
+@container (max-width: 625px) {
+  .guide-picks .gp-track { grid-auto-columns: clamp(140px, 44%, 175px); }
+  .guide-picks .gp-title { font-size: 17px; }
+}
+
+.guide-picks .gp-lifestyle {
+  position: relative; width: 100%; aspect-ratio: 1; flex: none;
+  background: white center / contain no-repeat;
+}
+.guide-picks .gp-lifestyle + .gp-info { gap: 6px; padding: 10px; }
+.guide-picks .gp-terms { font-size: 11px; line-height: 1.2; letter-spacing: -.015em; color: #50667a; }
+.guide-picks .gp-savings { display: grid; gap: 3px; padding: 9px 12px; border-radius: 12px; background: #f1f7f7; }
+.guide-picks .gp-savings div:nth-child(2) { color: #105d5b; font-size: 12px; }
+.guide-picks .gp-savings div:last-child { font-size: 11px; line-height: 1.4; }
+.guide-picks .gp-savings span { padding: 0 4px; color: #91afae; }

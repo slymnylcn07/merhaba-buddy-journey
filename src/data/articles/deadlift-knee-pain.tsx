@@ -10,11 +10,11 @@ slug: "deadlift-knee-pain",
 title: "Knee Pain During Deadlifts: Conventional, Sumo, and Romanian Variations",
 intro: "Your warm-up sets feel normal, then the knee starts complaining as the plates get heavier. Changing to sumo or a Romanian deadlift might help, but only if the change addresses what is actually provoking the problem. The label on the lift is less informative than the load, range, and moment when pain appears.",
 quickAnswer: "Knee pain during deadlifts can relate to workload, setup, range, fatigue, or an underlying knee problem. Conventional, sumo, and Romanian deadlifts place different demands on the body, but none is universally safest. Stop a painful set, review recent training changes, and use a tolerable variation only when appropriate. New injury, swelling, locking, or instability needs assessment rather than repeated technique experiments.",
-metaTitle: "Knee Pain During Deadlifts: Sumo, Conventional & RDL",
-metaDescription: "Troubleshoot knee pain during conventional, sumo and Romanian deadlifts. Compare setup, range, load and fatigue without assuming one variation fixes every knee.",
+metaTitle: "Deadlift Knee Pain: RDL, Sumo and Conventional Lifts",
+metaDescription: "Does your knee hurt as the bar leaves the floor or after Romanian deadlifts? Compare the timing, stance and training changes worth recording.",
 seoTags: "deadlift knee pain, knee pain deadlifting, sumo deadlift knee pain, Romanian deadlift knee pain, conventional deadlift knees, RDL knee pain",
 publishedDate: "August 30, 2026",
-lastUpdated: "August 30, 2026",
+lastUpdated: "December 21, 2026",
 nextSlug: "nordic-hamstring-curl-knee-health",
 nextTitle: "Nordic Hamstring Curls and Knee Health",
 faqs: [
@@ -89,7 +89,14 @@ content: (<>
 <p>A deadlift asks several muscle groups to work together while you move an external load. Effort in the thighs, hips, or back is not automatically an injury signal. A distinct knee pain that changes your movement deserves more attention, especially if it is sharp, increases each repetition, or makes you shift away from one leg.</p>
 <p>Stop the set before troubleshooting. Repeating the same painful movement with progressively different foot positions can turn a small problem into a longer session of irritation. Put the load down safely, notice what happened, and decide whether you need assessment. A new pop with swelling or instability is not a cue to test another variation.</p>
 <p>This guide compares deadlift-specific decisions. It does not repeat a general squat-pain programme or prescribe rehabilitation for a diagnosed tendon or ligament injury. If pain occurs across many workouts, our <Link to="/guides/knee-pain-after-exercise" className={linkClass}>post-exercise knee pain guide</Link> helps organize the broader pattern before you focus on a single lift.</p>
-<h2>Locate the moment, not just the body part</h2>
+<h3>RDL knee pain: when does the discomfort start?</h3>
+        <p>In a Romanian deadlift, note whether discomfort begins on the way down, as you reverse the movement or after the set. Record where the bar was relative to your knees. That gives a coach a more useful starting point than simply writing “RDLs hurt.”</p>
+
+        <h3>Does switching to sumo change knee stress?</h3>
+        <p>A wider stance changes the starting position and direction of the knees. A comparison of lifting mechanics cannot tell you which lift will feel better. When reviewing two sessions, compare load, repetitions and starting height before attributing the difference to stance.</p>
+        <p>Further reading: <a href="https://pubmed.ncbi.nlm.nih.gov/10912892/">Deadlift biomechanics study</a>.</p>
+
+        <h2>Locate the moment, not just the body part</h2>
 <p>Write down whether pain begins while setting up, leaving the floor, passing the knees, standing tall, or lowering. These are different tasks. A setup that demands more knee bend may be uncomfortable before the bar moves, while a rushed lockout may provoke symptoms at the top. The timing helps a coach or clinician ask better questions.</p>
 <p>Also notice whether the issue appears only with heavy sets, only late in the workout, or even with an unloaded movement. A light repetition that looks tidy does not tell you how the movement changes under fatigue. Conversely, one uncomfortable heavy attempt does not establish that all hip-hinge exercise must be avoided forever.</p>
 <p>Location is useful but not diagnostic. Pain at the front, inner side, or back of the knee can have several explanations. Avoid assigning a tissue diagnosis from a social-media diagram. Describe the sensation, timing, swelling, and effect on walking; those observations are more valuable than arriving certain that a particular tendon is the problem.</p>

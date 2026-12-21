@@ -1,3 +1,4 @@
+import { giftRowPortrait, giftRowDetails, isGiftRow } from "../src/lib/gift-row-portrait";
 import assert from "node:assert/strict";
 import { readFileSync, existsSync, statSync } from "node:fs";
 import test from "node:test";
@@ -60,7 +61,44 @@ for (const slug of slugs) {
       assert.match(match[1], /\.webp$/);
     }
     assert.doesNotMatch(body, /<PremiumCTA|<svg\b|<table\b|<th>/);
-    assert.match(body, /<ArticleTable caption=/);
+    const giftGuide = slug === "gifts-for-parents-with-knee-pain";
+    if (giftGuide) {
+      assert.doesNotMatch(body, /<ArticleTable\b/);
+      assert.doesNotMatch(source("src/components/PremiumCTA.tsx"), /gp-product-inset/);
+      assert.doesNotMatch(body, /Saturday market|Three questions that keep the surprise intact/);
+      const rows = [...body.matchAll(/<GuideProductRow articleSlug="([^"]+)" title="[^"]+" section="([^"]+)" products=\{(\[[^\]]+\])\}/g)];
+      assert.deepEqual(rows.map(row => row[2]), ["mom", "dad", "christmas", "birthday"]);
+      assert.doesNotMatch(body, /How to split a \$100 gift|One sibling could buy|remaining \$20\.01/);
+      for (const row of rows) {
+        assert.equal(row[1], slug);
+        const products = JSON.parse(row[3]);
+        assert.equal(products[0], "main");
+        assert.equal(new Set(products).size, 4);
+        for (const product of products) {
+          const detail = giftRowDetails(slug, row[2], product);
+          assert.equal(detail?.portrait.split("?")[0], giftRowPortrait(slug, row[2], product));
+          assert.ok(detail && !("image" in detail));
+          assert.equal(detail?.keywords.split(" · ").length, 2);
+          assert.equal(giftRowDetails("other-guide", row[2], product), undefined);
+          assert.equal(isGiftRow("other-guide", row[2]), false);
+          const path = giftRowPortrait(slug, row[2], product);
+          const model = row[2] === "christmas" ? (["main", "calf"].includes(product) ? "dad" : "mom")
+            : row[2] === "birthday" ? (["main", "insoles"].includes(product) ? "mom" : "dad") : row[2];
+          assert.equal(path, `/images/guides/${slug}/${model}-${product}.webp`);
+          assert.ok(statSync(new URL(`../public${path}`, import.meta.url)).size < 80000);
+          assert.equal(giftRowPortrait("other-guide", row[2], product), undefined);
+          assert.equal(giftRowPortrait(slug, undefined, product), undefined);
+        }
+        assert.equal(giftRowPortrait(slug, "mom", "calf"), undefined);
+        assert.equal(giftRowPortrait(slug, "dad", "wrap"), undefined);
+      }
+      const cards = [...body.matchAll(/<\/p>\s*<ArticleMidProductCTA articleSlug="([^"]+)"(?: compactProduct="([^"]+)")? \/>/g)];
+      assert.deepEqual(cards.map(m => [m[1], m[2] ?? "main"]), [
+        [slug, "sleeve"], [slug, "wrap"], [slug, "main"],
+      ]);
+    } else {
+      assert.match(body, /<ArticleTable caption=/);
+    }
     assert.match(body, /medicalReviewPending: false/);
     assert.match(body, /medicalReviewDate: "2026-10-06"/);
     for (const [field, max] of [["metaTitle", 60], ["metaDescription", 160]] as const) {
@@ -77,7 +115,8 @@ for (const slug of slugs) {
     assert.equal(registry.length, 1);
     assert.equal(registry[0].title, body.match(/title: "([^"]+)"/)?.[1]);
     assert.equal(registry[0].publishedDate, "2026-10-06");
-    assert.equal(registry[0].lastModified, "2026-10-06");
+    assert.equal(registry[0].lastModified, giftGuide ? "2026-12-21" : "2026-10-06");
+    if (giftGuide) assert.match(body, /lastUpdated: "December 21, 2026"/);
     assert.ok(source("src/data/recent-article-loaders.ts").includes(`"${slug}":`));
     assert.ok(source("src/data/guide-thumbnail-loaders.ts").includes(`${slug}-thumb.webp`));
     assert.ok(source("src/pages/Guides.tsx").includes(`${slug}-thumb.webp`));

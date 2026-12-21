@@ -13,7 +13,7 @@ export interface PublishedGuideData extends GuideData {
 }
 
 export const recentGuidesData: PublishedGuideData[] = [
-  {"slug":"gifts-for-parents-with-knee-pain","title":"Practical Gifts for Parents With Knee Pain: Comfort, Easy Use, and Thoughtful Choices","description":"Choose thoughtful knee-comfort gifts for parents: compare easy-use devices, footwear choices, practical help and return checks without treatment promises.","readTime":12,"publishedDate":"2026-10-06","lastModified":"2026-10-06"},
+  {"slug":"gifts-for-parents-with-knee-pain","title":"Thoughtful Gifts for People With Bad Knees","description":"Find a gift for Mom, Dad or a friend with knee pain. Compare ideas under $50 and $100, from a Sunday outing to a heated knee massager.","readTime":10,"publishedDate":"2026-10-06","lastModified":"2026-12-21"},
   {"slug":"indoor-vs-outdoor-slippers-winter","title":"Indoor vs Outdoor Slippers in Winter: Grip, Warmth, and Secure Fit","description":"Can winter slippers go outside? Compare soles, moisture, lining and secure fit, and plan a dry indoor-outdoor change without assuming rubber means ice-safe.","readTime":12,"publishedDate":"2026-10-06","lastModified":"2026-10-06"},
   {"slug":"knee-braces-for-skiing","title":"Knee Braces for Skiing: Compression Sleeves, Hinged Support, and Fit","description":"Compare ski knee sleeves and functional braces, understand the evidence limits, and check clothing, boot clearance and fit before heading to the slopes.","readTime":12,"publishedDate":"2026-10-06","lastModified":"2026-10-06"},
   {"slug":"knee-pain-after-marathon","title":"Knee Pain After a Marathon: Next-Day Soreness, Stairs, and Recovery","description":"Knees hurt after a marathon? Separate muscle soreness from joint symptoms, manage stairs and travel, and plan a sensible return without rushing recovery.","readTime":12,"publishedDate":"2026-10-06","lastModified":"2026-10-06"},
@@ -33,7 +33,7 @@ export const recentGuidesData: PublishedGuideData[] = [
   { slug: "knee-pain-after-basketball", title: "Knee Pain After Basketball: Causes, Recovery, and Warning Signs", description: "Knees hurt after basketball? Compare pain during play, after games and the next morning, with workload adjustments, recovery options and warning signs.", readTime: 12, publishedDate: "2026-09-16", lastModified: "2026-09-16" },
   { slug: "jumpers-knee-basketball", title: "Jumper's Knee in Basketball: Pain Below the Kneecap and Return to Play", description: "Understand jumper's knee in basketball, pain below the kneecap, tendon-loading rehab, strap limitations and a measured return to jumping and court play.", readTime: 12, publishedDate: "2026-09-16", lastModified: "2026-09-16" },
   { slug: "knee-sleeves-for-basketball", title: "Knee Sleeves for Basketball: Compression, Padding, and Fit", description: "Compare basketball knee sleeves, padded knee pads and leg sleeves. Learn how to measure, check court fit and avoid mistaking compression for injury protection.", readTime: 12, publishedDate: "2026-09-16", lastModified: "2026-09-16" },
-  { slug: "basketball-shoes-knee-pain", title: "Basketball Shoes for Knee Pain: Cushioning, Stability, and Court Grip", description: "Compare basketball shoes for knee pain by cushioning, lateral stability, court grip and fit. Learn how to test shoes and assess optional insoles.", readTime: 12, publishedDate: "2026-09-16", lastModified: "2026-09-16" },
+  { slug: "basketball-shoes-knee-pain", title: "Basketball Shoes for Knee Pain: Cushioning, Stability, and Court Grip", description: "Compare basketball shoes for knee pain by cushioning, lateral stability, court grip and fit. Learn how to test shoes and assess optional insoles.", readTime: 12, publishedDate: "2026-09-16", lastModified: "2026-12-21" },
   { slug: "basketball-warm-up-knees", title: "Basketball Warm-Up for Knees: Prepare for Jumping and Cutting", description: "Build a basketball warm-up for knees with easy movement, landing, braking and lateral steps. Follow a practical sequence with ways to adapt it.", readTime: 12, publishedDate: "2026-09-16", lastModified: "2026-09-16" },
   { slug: "knee-pain-landing-basketball", title: "Knee Pain When Landing in Basketball: What the Pattern Can Tell You", description: "Separate sudden landing injuries from repeated jump-related knee pain in basketball. Learn what to note, when to stop and how to discuss a safe return.", readTime: 12, publishedDate: "2026-09-16", lastModified: "2026-09-16" },
   { slug: "return-to-basketball-knee-pain", title: "Returning to Basketball After Knee Pain: A Step-by-Step Court Progression", description: "Plan your return to basketball after knee pain through drills, landing, cutting and team play. Learn what to monitor and why readiness matters.", readTime: 12, publishedDate: "2026-09-16", lastModified: "2026-09-16" },
@@ -84,7 +84,7 @@ export const recentGuidesData: PublishedGuideData[] = [
     description: "Troubleshoot knee pain during conventional, sumo and Romanian deadlifts. Compare setup, range, load and fatigue without assuming one variation fixes every knee.",
     readTime: 11,
     publishedDate: "2026-08-30",
-    lastModified: "2026-08-30",
+    lastModified: "2026-12-21",
   },
   {
     slug: "knee-pain-after-skiing",
@@ -456,7 +456,7 @@ export const recentGuidesData: PublishedGuideData[] = [
       "Learn Spanish squat band setup, upright form, isometric holds, symptom monitoring, and where the exercise may fit within progressive patellar tendon loading.",
     readTime: 18,
     publishedDate: "2026-08-02",
-    lastModified: "2026-08-02",
+    lastModified: "2026-12-21",
   },
   {
     slug: "step-down-exercise-knee-control",
@@ -483,7 +483,7 @@ export const recentGuidesData: PublishedGuideData[] = [
       "Learn how treadmill grade, pace, duration, hills, downhill exposure, and the 12-3-30 workout can change knee demand.",
     readTime: 18,
     publishedDate: "2026-08-01",
-    lastModified: "2026-08-01",
+    lastModified: "2026-12-21",
   },
   {
     slug: "reformer-pilates-knee-pain",
@@ -600,7 +600,7 @@ export const recentGuidesData: PublishedGuideData[] = [
       "Understand osteochondral lesions and defects, cartilage and bone injury, MRI stability, osteochondritis dissecans, treatment, surgery, and recovery.",
     readTime: 18,
     publishedDate: "2026-07-30",
-    lastModified: "2026-07-30",
+    lastModified: "2026-12-21",
   },
   {
     slug: "collagen-peptides-knee-pain",

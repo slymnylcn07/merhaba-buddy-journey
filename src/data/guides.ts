@@ -304,7 +304,7 @@ export const guidesData: GuideData[] = [
     title: "Best Red Light Therapy for Knee Pain (2026 Guide)",
     description: "Discover the best red light therapy for knee pain. Learn how it works, benefits for arthritis and joint pain, device types, and realistic expectations.",
     readTime: 14,
-    lastModified: "2026-02-28",
+    lastModified: "2026-12-21",
   },
   {
     slug: "knee-pain-exercises-guide",
@@ -605,7 +605,7 @@ export const guidesData: GuideData[] = [
     title: "Knee Compression Sleeve Sizing Guide: Measure Right, Choose Right",
     description: "How to measure your knee for a compression sleeve, read any size chart, handle in-between sizes, and confirm the fit with a four-point check.",
     readTime: 12,
-    lastModified: "2026-07-12",
+    lastModified: "2026-12-21",
   },
   {
     slug: "glucosamine-chondroitin-knee-pain",
@@ -626,7 +626,7 @@ export const guidesData: GuideData[] = [
     title: "Red Light for Knees: How Long, How Often?",
     description: "Understand session time, frequency, irradiance, dose, device differences, safety, and why minutes alone do not define a protocol.",
     readTime: 16,
-    lastModified: "2026-07-18",
+    lastModified: "2026-12-21",
   },
   {
     slug: "pickleball-knee-recovery-routine",
