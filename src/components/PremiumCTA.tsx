@@ -24,7 +24,19 @@ import {
   hasProductPriceRange,
 } from "@/lib/shipping-policy";
 
+const tileNames = {
+  main: "Heated Knee Massager",
+  wrap: "USB Heated Knee Wrap",
+  sleeve: "Compression Knee Sleeve",
+  calf: "Rechargeable Calf Massager",
+  insoles: "Sport Insoles",
+  iceWrap: "Reusable Ice Wrap",
+} as const;
+export type GuideTileKey = keyof typeof tileNames;
+
 interface PremiumCTAProps {
+  tileProduct?: GuideTileKey;
+  tileSection?: string;
   compactProduct?: "sleeve" | "wrap";
   headline?: string;
   text?: string;
@@ -237,6 +249,8 @@ const PremiumCTA = ({
   headline,
   text,
   articleSlug,
+  tileProduct,
+  tileSection,
   compactProduct,
   placement = "article_end",
 }: PremiumCTAProps) => {
@@ -245,12 +259,12 @@ const PremiumCTA = ({
     ? location.pathname.replace("/guides/", "")
     : undefined);
   const mappedCopy: ArticleCtaCopy | undefined = slug ? articleCTAs[slug] || recentArticleCTAs[slug] : undefined;
-  const rec: ProductRec = compactProduct ? PRODUCT_RECS[compactProduct] : pickProductForSlug(slug);
+  const rec: ProductRec = tileProduct ? PRODUCT_RECS[tileProduct] : compactProduct ? PRODUCT_RECS[compactProduct] : pickProductForSlug(slug);
   const demo = getArticleProductDemo(slug, placement, rec.handle);
   const path = slug ? readerPaths[slug] : undefined;
   const isMidArticle = placement === "mid_article";
   const pathButton = (isMidArticle ? undefined : path?.end?.button) || path?.button;
-  const ctaVariant = compactProduct ? "gift-" + compactProduct : path ? "reader-fit-v1" : demo?.variant || mappedCopy?.variant || "guide-product-card-v3";
+  const ctaVariant = tileProduct ? `row-${tileSection}-${tileProduct}` : compactProduct ? "gift-" + compactProduct : path ? "reader-fit-v1" : demo?.variant || mappedCopy?.variant || "guide-product-card-v3";
   const presentation =
     CTA_PRODUCT_PRESENTATIONS[rec.handle] || CTA_PRODUCT_PRESENTATIONS[PRODUCT_RECS.main.handle];
   const displayHeadline = path
@@ -392,6 +406,27 @@ const PremiumCTA = ({
       items: [{ item_id: rec.handle, item_name: rec.title }],
     });
   };
+
+  if (tileProduct) {
+    return (
+      <div ref={cardRef} className={tileProduct === "main" ? "gp-item gp-main" : "gp-item"}
+        data-cta="guide-tile" data-cta-variant={ctaVariant}>
+        <Link className="gp-link" to={offerProductPath} onClick={handleProductClick}>
+          <img src={rec.fallbackImage} alt="" width={240} height={208} loading="lazy" decoding="async"
+            onError={event => {
+              if (liveImage && event.currentTarget.src !== liveImage) event.currentTarget.src = liveImage;
+            }} />
+          <span className="gp-info">
+            <span className="gp-name">{tileNames[tileProduct]}</span>
+            <span className="gp-price">{guidePrice || safeFallbackPrice}
+              {guidePrice && crossedPrice && <s>{crossedPrice}</s>}
+            </span>
+            <span className="gp-action">View gift <ArrowRight size={16} aria-hidden="true" /></span>
+          </span>
+        </Link>
+      </div>
+    );
+  }
 
   if (compactProduct) {
     const action = compactProduct === "sleeve" ? "View sleeve sizes" : "See heated wrap";

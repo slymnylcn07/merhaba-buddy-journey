@@ -1,3 +1,4 @@
+import GuideProductRow from "@/components/GuideProductRow";
 import { Link } from "react-router-dom";
 import ArticleMidProductCTA from "@/components/ArticleMidProductCTA";
 import type { ArticleExport } from "./types";
@@ -9,8 +10,8 @@ import photo3 from "@/assets/article-photos/seasonal-2026/gifts-for-parents-with
 export const giftsForParentsWithKneePain: ArticleExport = { cta: "", article: {
   slug: "gifts-for-parents-with-knee-pain",
   title: "Thoughtful Gifts for People With Bad Knees",
-  intro: "Think about the last invitation they almost accepted. Was it the long walk from the parking lot, the standing room at the concert or the thought of carrying everything home? Sometimes the best part of a gift is the detail you quietly take care of.",
-  quickAnswer: "For someone who misses going out, pair an aisle ticket with a ride home. For a homebody, try a tabletop herb garden or a family photo puzzle. If they already enjoy warmth and can use it safely, compare a USB wrap with a heated knee massager. When fit is uncertain, give a shopping date and let them choose.",
+  intro: "A thoughtful knee pain gift fits a routine your parent already enjoys. Start with how they spend their day, then choose something they can use comfortably on their own.",
+  quickAnswer: "For warmth while reading, consider a USB knee wrap. For someone who also likes vibration, choose a heated knee massager if heat is suitable for them. If you don’t know their size, a shoe fitting and lunch together make a good alternative.",
   metaTitle: "Gifts for People With Bad Knees | Ideas Under $50 & $100",
   metaDescription: "Find a gift for Mom, Dad or a friend with knee pain. Compare ideas under $50 and $100, from a Sunday outing to a heated knee massager.",
   seoTags: "gifts for parents with knee pain, gifts for mom with knee pain, gifts for dad with knee pain, practical gifts for older parents, knee comfort gifts",
@@ -34,30 +35,19 @@ export const giftsForParentsWithKneePain: ArticleExport = { cta: "", article: {
     { title: "Athletic Shoes", publisher: "AAOS OrthoInfo", url: "https://orthoinfo.aaos.org/en/staying-healthy/athletic-shoes/" },
   ],
   content: <>
-    <h2>Gifts for people with knee pain, in their own words</h2>
-    <p>“I miss the Saturday market.” When someone says that, it’s tempting to bring them a basket of their favorite produce. But what if the part they miss is chatting with the baker and picking out their own peaches?</p>
-    <p>Ask what would make the trip easier. If it’s the walk from the parking lot, arrange a drop-off near the entrance. If it’s carrying the bags, take charge of the shopping cart. Tuck a handwritten invitation into a canvas tote and let them choose the Saturday.</p>
-    <p>We sell the FlexiKnee products below. We’ve included other ways to spend the same budget, including ideas that cost only your time.</p>
-
-    <h3>Three questions that keep the surprise intact</h3>
-    <p>Try asking these while you’re already talking about weekend plans. You only need one good clue.</p>
-    <ul>
-      <li><strong>“What would you do with a completely free Saturday?”</strong> If the answer is a museum, look for a time slot with fewer crowds, check the seating map and find out whether tickets can move to another day. Put a postcard of their favorite painting in the envelope.</li>
-      <li><strong>“What’s the one thing you always leave in the car until someone visits?”</strong> If it’s a heavy bag of dog food, arrange the next delivery straight to the place they store it. Confirm how far the driver will carry it before you promise.</li>
-      <li><strong>“What have you borrowed lately that you wish you could keep?”</strong> A borrowed lap desk, book stand or pair of easy-on house shoes gives you a specific starting point. Ask the owner for the model and check whether your recipient liked the fit or simply the idea.</li>
-    </ul>
-    <p>If you’re buying as a group, have one person ask and one person organize. Five relatives separately asking about knee measurements can give away the surprise pretty quickly.</p>
-
     <h2>Best gifts for Mom with knee pain</h2>
-    <p>If she brings home basil every spring, wrap a tabletop planter, potting mix and three seedlings. Set everything on a table where she can sit to plant them. Tuck a handwritten recipe for pesto into the pot and put the first pasta night on your calendars.</p>
-    <p>If she loves browsing more than gardening, pick a bookstore with chairs and a café. Put a gift card inside a bookmark with the time you’ll pick her up.</p>
+    <p>Does Mom settle in with a book and a heating pad most evenings? If she likes warmth around her knee, the choice between a wrap and a massager comes down to two questions. Would she enjoy vibration? Would she rather sit anywhere without staying near a power outlet?</p>
+    <p>For a personal touch, tuck a bookmark inside her next novel with a date for your own two-person book club. If she prefers a gift for her morning walk, check the size of a sleeve she already likes before ordering a spare.</p>
+    <GuideProductRow articleSlug="gifts-for-parents-with-knee-pain" title="For Mom’s daily routine" section="mom" products={["main", "wrap", "sleeve", "insoles"]} />
 
     <h2>Best gifts for Dad with bad knees</h2>
-    <p>If he calls after every home game, make the next one a date. Before ordering tickets, check the route from the drop-off point to the seats, including stairs and the walk to the restroom. Give him a choice of two games with seats he likes.</p>
-    <p>For the fan who prefers his own commentary, bring his favorite game-day sandwiches and a printed scorecard. Leave your phone in the kitchen and watch the whole game with him.</p>
+    <p>If Dad never misses a home game, ask what he’d change about the trip. For the long walk from the car, he might appreciate a second sleeve like the one he already wears. For evenings back on the sofa, he may prefer a rechargeable massager. Check whether he wants something for his knee or his calves before choosing between the two.</p>
+    <p>For a gift you can share, find two seats near the entrance and check the route to them. A ticket marked “aisle” can still mean a long flight of stairs. Slip the tickets into a card with a promise to drive and a reservation at his favorite place for lunch.</p>
+    <GuideProductRow articleSlug="gifts-for-parents-with-knee-pain" title="For Dad’s game days" section="dad" products={["main", "sleeve", "calf", "iceWrap"]} />
 
     <h2>Gifts for elderly parents with knee problems</h2>
     <p>A digital frame works especially well for someone who keeps asking to see pictures on your phone. With their permission, set it up, load a dozen photos and put it where they can see it from a favorite chair. Include the lopsided pancakes and the muddy dog alongside the family portraits.</p>
+    <p>When you’re choosing gifts for people with knee pain from a distance, ask for a quick video call from the spot where they would use the gift. Can they reach the outlet from the chair? Is there a table within reach for the controls? A little planning can save them from having to rearrange a room every time they want to use it.</p>
     <h3>Gifts for people with bad knees who prefer practical help</h3>
         <p>Ask which part of a regular errand takes the most effort. If it is carrying groceries upstairs, a few scheduled deliveries may be more welcome than another gadget. If standing to cook is the issue, offer a batch of meals they choose. Check the timing and any recurring fees first.</p>
     <h3>How to choose a knee pain gift without guessing a size</h3>
@@ -92,9 +82,13 @@ export const giftsForParentsWithKneePain: ArticleExport = { cta: "", article: {
     <p>Ask them to show you where they keep it. If it lives in a drawer because the strap is awkward, a second device with the same fastening will probably end up beside it. If they use it every evening, find out what’s missing from that routine. A side table for a book, glasses and a drink may be the part they actually want.</p>
     <p>When someone has asked for a particular support, photograph the model and size label with permission. Check the exact version together. An unfamiliar brace, a walking aid or a stronger compression level is a poor substitute for something selected with their care team.</p>
 
+    <p>For a shared gift, give each person a job. One person can check the model, another can arrange delivery and a third can be there for the first setup. Write down who has the order confirmation. That way, if the size is wrong, your parent only needs to make one phone call.</p>
+
     <h2>Christmas gifts for people with knee pain</h2>
     <p>Order a jigsaw made from a family photo with a story behind it. Wrap it in a soft lap blanket and add a note asking everyone to save the hour after dinner for the puzzle. Set out a tray on a table so the unfinished puzzle can wait until tomorrow.</p>
     <p>If delivery is tight, print the photo locally and write a memory on the back. Leave room for everyone at dinner to add a line. For anything ordered early, check whether the return window will still be open after Christmas.</p>
+
+    <p>Another option is a small box of twelve envelopes, one for each month ahead. Put a specific invitation inside each one, from a January movie afternoon at home to a June picnic at a park with benches near the entrance. Leave the dates flexible so your parent can choose a day that works.</p>
 
     <h2>Birthday gifts for someone with bad knees</h2>
     <p>Book a seated pottery-painting session for two and pick a nearby spot for cake. When the pieces are ready, collect them yourself and deliver the finished mug with their favorite tea tucked inside.</p>
@@ -113,6 +107,10 @@ export const giftsForParentsWithKneePain: ArticleExport = { cta: "", article: {
     <p>Ask the store one specific question before you pay. “If my parent opens this on their birthday and the strap doesn’t fit, what can we do?” A warranty may cover a faulty switch without covering a change of mind. Check who pays return postage and whether a gift receipt allows the recipient to arrange an exchange directly.</p>
     <p>Before opening a sealed package, look up any hygiene restrictions. Put the order number, seller’s contact details and the last return date in a separate envelope. If the seller requires the original purchaser to arrange an exchange, offer to handle it yourself.</p>
     <p>If they decide to keep it, agree on a setup time. Let them operate the controls while you read the instructions aloud. Ask where they want to store the charger and keep the manual there too. A five-minute demonstration on a crowded holiday morning can be hard to remember a week later.</p>
+    <h3>What if the gift arrives before you do?</h3>
+    <p>If you’re sending a present directly to a parent, call before the package arrives. Ask whether they want to open it with you on a video call or wait for a visit. If the box is heavy, arrange for someone to bring it inside. Send the gift receipt separately so they can find it without searching through the packaging.</p>
+    <p>One small extra that’s easy to overlook is a printed copy of the instructions in a size they can read comfortably. Keep the original safety instructions with the product. Add your phone number and a good time to call on a separate card if they want help getting started.</p>
+
     <h2>A note to put inside the box</h2>
     <blockquote><p>“I thought of you when I saw this. I kept the receipt so we can swap it for something you love. Either way, I’ve saved Sunday afternoon for you.”</p></blockquote>
     <p>If you’re shopping because of new or worsening symptoms, help them arrange appropriate care. Severe pain, major swelling, inability to bear weight or a hot red knee with fever need urgent medical attention.</p>

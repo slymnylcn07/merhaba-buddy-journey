@@ -63,6 +63,15 @@ for (const slug of slugs) {
     const giftGuide = slug === "gifts-for-parents-with-knee-pain";
     if (giftGuide) {
       assert.doesNotMatch(body, /<ArticleTable\b/);
+      assert.doesNotMatch(body, /Saturday market|Three questions that keep the surprise intact/);
+      const rows = [...body.matchAll(/<GuideProductRow articleSlug="([^"]+)" title="[^"]+" section="([^"]+)" products=\{(\[[^\]]+\])\}/g)];
+      assert.deepEqual(rows.map(row => row[2]), ["mom", "dad"]);
+      for (const row of rows) {
+        assert.equal(row[1], slug);
+        const products = JSON.parse(row[3]);
+        assert.equal(products[0], "main");
+        assert.equal(new Set(products).size, 4);
+      }
       const cards = [...body.matchAll(/<\/p>\s*<ArticleMidProductCTA articleSlug="([^"]+)"(?: compactProduct="([^"]+)")? \/>/g)];
       assert.deepEqual(cards.map(m => [m[1], m[2] ?? "main"]), [
         [slug, "sleeve"], [slug, "wrap"], [slug, "main"],
