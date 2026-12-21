@@ -52,11 +52,6 @@
   position: relative; width: 100%; aspect-ratio: 1; flex: none;
   background: white center / contain no-repeat;
 }
-.guide-picks .gp-product-inset {
-  position: absolute; bottom: 6px; right: 6px; width: 25%; aspect-ratio: 1;
-  border: 2px solid white; border-radius: 9px; box-shadow: 0 1px 5px #153b5833;
-  background: white center / contain no-repeat;
-}
 .guide-picks .gp-lifestyle + .gp-info { gap: 6px; padding: 10px; }
 .guide-picks .gp-terms { font-size: 11px; line-height: 1.2; letter-spacing: -.015em; color: #50667a; }
 .guide-picks .gp-savings { display: grid; gap: 3px; padding: 9px 12px; border-radius: 12px; background: #f1f7f7; }

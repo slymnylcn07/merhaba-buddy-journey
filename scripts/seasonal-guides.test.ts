@@ -64,6 +64,7 @@ for (const slug of slugs) {
     const giftGuide = slug === "gifts-for-parents-with-knee-pain";
     if (giftGuide) {
       assert.doesNotMatch(body, /<ArticleTable\b/);
+      assert.doesNotMatch(source("src/components/PremiumCTA.tsx"), /gp-product-inset/);
       assert.doesNotMatch(body, /Saturday market|Three questions that keep the surprise intact/);
       const rows = [...body.matchAll(/<GuideProductRow articleSlug="([^"]+)" title="[^"]+" section="([^"]+)" products=\{(\[[^\]]+\])\}/g)];
       assert.deepEqual(rows.map(row => row[2]), ["mom", "dad"]);
@@ -74,7 +75,8 @@ for (const slug of slugs) {
         assert.equal(new Set(products).size, 4);
         for (const product of products) {
           const detail = giftRowDetails(slug, row[2], product);
-          assert.ok(detail?.image.startsWith("https://cdn.shopify.com/"));
+          assert.equal(detail?.portrait.split("?")[0], giftRowPortrait(slug, row[2], product));
+          assert.ok(detail && !("image" in detail));
           assert.equal(detail?.keywords.split(" · ").length, 2);
           assert.equal(giftRowDetails("other-guide", row[2], product), undefined);
           assert.equal(isGiftRow("other-guide", row[2]), false);

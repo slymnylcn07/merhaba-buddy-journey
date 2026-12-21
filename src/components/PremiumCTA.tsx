@@ -410,17 +410,12 @@ const PremiumCTA = ({
 
   if (tileProduct) {
     const gift = giftRowDetails(slug, tileSection, tileProduct);
-    const catalogImage = gift && liveImage?.startsWith("https://cdn.shopify.com/")
-      ? liveImage + (liveImage.includes("?") ? "&width=480" : "?width=480")
-      : gift?.image;
     return (
       <div ref={cardRef} className={tileProduct === "main" ? "gp-item gp-main" : "gp-item"}
         data-cta="guide-tile" data-cta-variant={ctaVariant}>
         <Link className="gp-link" to={offerProductPath} onClick={handleProductClick}>
           {gift ? (
-            <span aria-hidden="true" className="gp-lifestyle" style={{ backgroundImage: `url("${gift.portrait}")` }}>
-              <span className="gp-product-inset" style={{ backgroundImage: `url("${catalogImage}")` }} />
-            </span>
+            <span aria-hidden="true" className="gp-lifestyle" style={{ backgroundImage: `url("${gift.portrait}")` }} />
           ) : (
             <img src={rec.fallbackImage} alt="" width={240} height={208} loading="lazy" decoding="async"
               onError={event => {
