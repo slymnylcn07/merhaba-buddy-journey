@@ -18,12 +18,12 @@ export const spanishSquatPatellarTendon: ArticleExport = {
       "The Spanish squat has an unusual setup: a strong band pulls forward behind both knees while you sit backward with an upright trunk. For some athletes, that position creates a clear quadriceps effort without the balance demands of a free squat. It is often recommended for patellar tendon pain, especially as an isometric hold. The exercise can be useful, but its reputation has grown faster than its direct clinical evidence. A Spanish squat is one loading option within rehabilitation, not proof that pain comes from the tendon and not a complete return-to-sport plan.",
     quickAnswer:
       "To perform a Spanish squat, secure a strong band to an immovable anchor around knee height, place the band behind both knees, and step back until it is firmly tensioned. Keep both feet flat, sit the hips backward, and let the band support the shins while the torso stays mostly upright. Stop at a tolerable depth and either hold the position or rise slowly. Begin with shorter, easier holds rather than copying a universal 5-by-45-second prescription. Confirm patellar tendinopathy with a clinician when pain is persistent, focal, or limiting sport.",
-    metaTitle: "Spanish Squat for Patellar Tendon Pain: Setup and Use",
+    metaTitle: "Spanish Squat Hold: Band Setup and Tendon Loading",
     metaDescription:
-      "Learn Spanish squat band setup, isometric hold options, progressions, common mistakes, and its role in patellar tendon pain rehabilitation.",
+      "How do you set up a Spanish squat? See where the band goes, how a hold differs from repetitions and what to track when working with a clinician.",
     heroImage,
     publishedDate: "August 2, 2026",
-    lastUpdated: "August 2, 2026",
+    lastUpdated: "December 21, 2026",
     nextSlug: "step-down-exercise-knee-control",
     nextTitle: "Step-Down Exercise for Knee Control",
     seoTags:
@@ -124,6 +124,13 @@ export const spanishSquatPatellarTendon: ArticleExport = {
         <p>
           This distinction also explains why the Spanish squat is not a generic pain-free squat trick. It can create meaningful patellar tendon force and quadriceps demand. That may be useful when the goal is progressive tendon loading, but it may be too much during an irritable flare or inappropriate when pain comes from a different structure.
         </p>
+
+        <h3>How to do a Spanish squat: check the band first</h3>
+        <p>Before leaning back, check that the anchor is secure, the band is intact and both sides sit evenly behind the knees. Ask a coach to check the setup if the band slips or presses into one small spot. Stop if you feel numbness or sharp pain.</p>
+
+        <h3>Spanish squat hold or repeated squats?</h3>
+        <p>A hold keeps the knee angle relatively still. Repetitions move through a range. To compare two sessions, record the depth, number of holds, seconds per hold and how the knee felt the next morning. A longer hold at a different depth changes two variables at once.</p>
+        <p>Further reading: <a href="https://pubmed.ncbi.nlm.nih.gov/38050553/">Spanish squat case series</a>.</p>
 
         <h2>What the Spanish Squat Is Designed to Do</h2>
         <p>

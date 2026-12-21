@@ -18,17 +18,18 @@ export const kneeSleeveSizingGuide: ArticleExport = {
       "clothing size. Charts differ between brands, so check each one separately. A correct sleeve feels " +
       "firm, even and forgettable. If it slides down, leaves deep marks, or causes numbness, tingling or " +
       "colour change, the size or compression level is wrong.",
-    metaTitle: "Knee Compression Sleeve Size Guide: Measure & Fit",
-    metaDescription: "Measure your knee for a compression sleeve, compare size charts, choose between sizes, and check the fit before walking or exercise.",
+    metaTitle: "Knee Sleeve Size Chart: How to Measure for a Better Fit",
+    metaDescription: "Find the right measuring point for your compression knee sleeve. Work through a size chart example and see what to do if two measurements disagree.",
     heroImage: heroImage,
     publishedDate: "July 12, 2026",
+    lastUpdated: "December 21, 2026",
     nextSlug: "knee-tightness-without-pain",
     nextTitle: "Knee Tightness Without Pain",
     seoTags: "knee compression sleeve size chart, how to measure knee for compression sleeve, knee sleeve sizing guide, knee sleeve too tight, do knee compression sleeves work, knee sleeve size measurement, compression sleeve fit, what size knee sleeve do I need, knee brace vs sleeve",
     faqs: [
       { question: "How do I measure my knee for a compression sleeve?", answer: "Stand with your leg straight and relaxed. Measure the circumference of your thigh about 15 cm (6 inches) above the center of your kneecap, and your calf about 15 cm below it, using a flexible tape held snug but not compressing the skin. Most size charts use one or both of these numbers. Measure both legs if you are buying for both; legs are often slightly different sizes." },
       { question: "Should a knee compression sleeve be tight?", answer: "Snug, not tight. Correct fit feels like firm, even contact you notice for the first few minutes and then mostly forget. Warning signs of too tight: tingling, numbness, skin color changes below the sleeve, or deep grooves in the skin after removal. Signs of too loose: sliding down during walking or bunching behind the knee when you bend." },
-      { question: "What if I am between sizes on the chart?", answer: "For all-day comfort wear and if your discomfort increases with pressure, size up. For activity and sport where you want maximum support and the sleeve will warm and loosen slightly as you move, most people prefer the smaller of the two sizes. If your thigh and calf fall in different size rows, prioritize the thigh measurement, since the top of the sleeve does most of the staying-up work." },
+      { question: "What if I am between sizes on the chart?", answer: "Use the manufacturer’s guidance for that model. If your measurements fall in different rows, ask about another cut before sizing down." },
       { question: "Do knee compression sleeves actually work?", answer: "For what they are designed to do, yes: they improve joint awareness (proprioception), provide gentle warmth, support mild circulation, and give a stable, supported feeling that makes many activities more comfortable. They do not correct alignment, fix structural injuries, or replace strengthening. Think of a sleeve as support for the work, not a substitute for it." },
       { question: "How long can I wear a knee sleeve each day?", answer: "Wearing a sleeve during activity and for a few hours of demanding daily use is the intended pattern. Take it off during long rest periods and always at night, so circulation runs unrestricted. If you feel you need it every waking hour just to function, that is a signal to get the knee assessed rather than to buy a second sleeve." },
     ],
@@ -48,6 +49,13 @@ export const kneeSleeveSizingGuide: ArticleExport = {
         <p>
           Just as important is what a sleeve does not do. It does not hold your kneecap in a different track, correct leg alignment, stabilize a torn ligament, or fix the underlying reason your knee complains. A sleeve is support for comfort and confidence during movement. The lasting fixes still come from strength work like the routines in our <Link to="/guides/how-to-strengthen-knees" className="text-primary hover:underline">knee strengthening guide</Link>, sensible activity progression, and habits. If a knee feels unstable or gives way, that is assessment territory, not sleeve territory. And if your main sensation is stiffness rather than pain, our guide on <Link to="/guides/knee-tightness-without-pain" className="text-primary hover:underline">knee tightness without pain</Link> maps that pattern separately.
         </p>
+
+        <h3>How to measure for knee sleeves without mixing charts</h3>
+        <p>Find the drawing for your exact sleeve before picking up the tape. A measurement around the kneecap and one taken above it are not interchangeable. Mark the specified distance, keep the tape level and repeat once. If you are buying a pair, record each leg separately.</p>
+
+        <h3>Knee sleeve size chart example: what if two rows fit?</h3>
+        <p>Suppose the thigh entry points to medium and the calf entry points to large. Check the brand’s tie-break rule and confirm both measurements use the correct units. If neither size covers both points, ask the seller about a different cut instead of assuming the tighter size offers better support.</p>
+        <p>Further reading: <a href="https://my.clevelandclinic.org/health/treatments/21034-knee-brace">Cleveland Clinic knee sleeve guide</a>.</p>
 
         <h2>Step 1: Measure in the Right Places</h2>
         <p>
@@ -99,7 +107,7 @@ export const kneeSleeveSizingGuide: ArticleExport = {
           </table>
         </div>
         <p>
-          (Example values for illustration; always use the chart of the exact product you buy.) Three chart-reading rules cover nearly every situation. Rule one: if your thigh and calf land in different rows, follow the thigh, because the upper band determines whether the sleeve stays up, and a top that fits will tolerate a slightly loose calf far better than the reverse. Rule two, the between-sizes decision: size up for long comfortable daily wear or if pressure tends to aggravate your knee; stay with the smaller size for sport and activity, where fabric warms and relaxes slightly and you want the support to survive movement. Rule three: if the brand's chart measures directly at the kneecap instead, follow their instructions exactly, since mixing measurement systems is the fastest route to the wrong size.
+          These example values are illustrative. Follow the measuring points and sizing instructions for the exact model. Do not assume a tighter sleeve offers better support.
         </p>
 
         <h2>Step 3: The Four-Point Fit Check</h2>

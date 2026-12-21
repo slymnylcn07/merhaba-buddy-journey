@@ -11,10 +11,10 @@ export const giftsForParentsWithKneePain: ArticleExport = { cta: "", article: {
   title: "Practical Gifts for Parents With Knee Pain: Comfort, Easy Use, and Thoughtful Choices",
   intro: "A useful gift starts with the person, not the symptom. Your parent may appreciate an easier evening routine, footwear they can choose themselves, or help with a tiring task more than another device that needs charging and explaining.",
   quickAnswer: "Choose gifts around a parent's preferences and everyday tasks rather than promising knee-pain relief. Consider easy controls, comfortable fit, maintenance, return terms and whether the recipient actually wants the item. Help with errands or a flexible experience can be as useful as a product. Heated devices, compression and prescribed supports need individual suitability checks; a gift is not a treatment plan.",
-  metaTitle: "Gifts for Parents With Knee Pain: Practical Comfort Ideas",
-  metaDescription: "Choose thoughtful knee-comfort gifts for parents: compare easy-use devices, footwear choices, practical help and return checks without treatment promises.",
+  metaTitle: "Gifts for People With Bad Knees: Ideas for Parents",
+  metaDescription: "Choose a gift your parent can use comfortably. Compare help with everyday tasks, easy controls and footwear, with questions to ask before buying.",
   seoTags: "gifts for parents with knee pain, gifts for mom with knee pain, gifts for dad with knee pain, practical gifts for older parents, knee comfort gifts",
-  publishedDate: "October 6, 2026", lastUpdated: "October 6, 2026", medicalReviewPending: false, medicalReviewDate: "2026-10-06", heroImage,
+  publishedDate: "October 6, 2026", lastUpdated: "December 21, 2026", medicalReviewPending: false, medicalReviewDate: "2026-10-06", heroImage,
   nextSlug: "do-knee-massagers-work", nextTitle: "Do Knee Massagers Work?",
   faqs: [
     { question: "What is a thoughtful gift for a parent with knee pain?", answer: "Start with something the parent wants and can use easily. Practical help, a flexible outing, a footwear-shopping contribution or a suitable comfort product may be useful. Avoid presenting any gift as a cure or a substitute for assessment." },
@@ -37,7 +37,14 @@ export const giftsForParentsWithKneePain: ArticleExport = { cta: "", article: {
     <p>Be careful not to make the present an unsolicited comment about age, mobility or health. Someone may welcome practical support but dislike opening a medical-looking box in front of the family. Another person may have asked for exactly that item. Preferences matter more than whether a gift guide describes something as suitable for moms, dads or seniors.</p>
     <p>This is a selection guide, not a hands-on ranking of every product category. FlexiKnee sells knee-comfort products, including the device discussed below. That commercial connection should be clear while you compare options. Some of the most useful choices here involve no device purchase at all, and none should be presented as a treatment for the cause of unexplained knee pain.</p>
 
-    <h2>Match the gift to the task, not a diagnosis label</h2>
+    <h3>Gifts for people with bad knees who prefer practical help</h3>
+        <p>Ask which part of a regular errand takes the most effort. If it is carrying groceries upstairs, a few scheduled deliveries may be more welcome than another gadget. If standing to cook is the issue, offer a batch of meals they choose. Check the timing and any recurring fees first.</p>
+
+        <h3>How to choose a knee pain gift without guessing a size</h3>
+        <p>For footwear, arrange a fitting together or include a gift receipt. For a wrap, ask whether they can reach the fastening, read the buttons and use the charger from their usual chair. If you cannot check those details, let them choose the model.</p>
+        <p>Further reading: <a href="https://www.arthritis.org/partnership/ease-of-use">Arthritis Foundation Ease of Use</a>.</p>
+
+        <h2>Match the gift to the task, not a diagnosis label</h2>
     <ArticleTable caption="A starting shortlist based on what the recipient actually wants">
       <thead><tr><th scope="col">Everyday preference</th><th scope="col">Possible gift</th><th scope="col">Check before buying</th></tr></thead>
       <tbody>

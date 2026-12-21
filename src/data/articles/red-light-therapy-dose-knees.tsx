@@ -11,11 +11,11 @@ export const redLightTherapyDoseKnees: ArticleExport = {
     title: "Red Light for Knees: How Long, How Often?",
     subtitle: "A practical guide to session time, frequency, irradiance, dose, and safety",
     intro: "A ten-minute session on one red-light device can deliver a very different amount of light than ten minutes on another. That is why a useful knee protocol cannot be built from minutes alone. This guide explains dose in plain English, separates clinical laser studies from consumer LED wraps, and shows how to follow a cautious four-to-eight-week home routine without assuming that more light is always better.",
-    metaTitle: "Red Light for Knees: How Long and How Often?",
-    metaDescription: "How long should red light therapy be used on knees? Learn session time, frequency, irradiance, J/cm², device differences, safety, and a 4–8 week plan.",
+    metaTitle: "Red Light Therapy for Knees: How Long and How Often?",
+    metaDescription: "Check session time, frequency and device settings for knee use. Learn why a study schedule or the timer on another wrap may not fit your device.",
     heroImage,
     publishedDate: "July 18, 2026",
-    lastUpdated: "July 18, 2026",
+    lastUpdated: "December 21, 2026",
     nextSlug: "red-light-therapy-for-knees",
     nextTitle: "Red Light Therapy for Knees: What Studies Say",
     seoTags: "red light therapy knee how long, red light therapy knee how often, red light knee session time, photobiomodulation knee dose, red light therapy dosage, irradiance red light therapy, joules per square centimeter, red light knee wrap, knee red light frequency, near infrared knee therapy",
@@ -100,6 +100,13 @@ export const redLightTherapyDoseKnees: ArticleExport = {
         <p>
           Terminology is messy. Older papers use low-level laser therapy (LLLT), newer papers often use photobiomodulation therapy (PBMT), and retailers use red light, infrared, cold laser, LED therapy, or light therapy. A laser and an LED can share a wavelength but differ in coherence, beam profile, power, spot size, and how treatment is delivered. That is why a laser dose stated “per point” cannot be copied directly onto an LED knee wrap.
         </p>
+
+        <h3>How often can I use red light therapy on my knee?</h3>
+        <p>Find the instructions for the exact model and mode. Write down the session limit, how often the same area may be treated and whether a gap is required. An automatic shutoff tells you when a cycle ends. It does not tell you whether another cycle is appropriate.</p>
+
+        <h3>How long should I use red light therapy on my knee?</h3>
+        <p>Look for a duration tied to a particular distance or a wrap position. A panel instruction measured away from the skin cannot be transferred to a contact wrap. If you have had knee replacement surgery, ask your surgical team before using a device near the incision.</p>
+        <p>Further reading: <a href="https://pubmed.ncbi.nlm.nih.gov/31662383/">Review of laser therapy for knee osteoarthritis</a>.</p>
 
         <h2>Why Time Alone Is Not Dose</h2>
         <figure>
