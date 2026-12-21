@@ -47,6 +47,15 @@ export const giftsForParentsWithKneePain: ArticleExport = { cta: "", article: {
     </ArticleTable>
     <p>We sell the FlexiKnee products below. We’ve included other ways to spend the same budget, including ideas that cost only your time.</p>
 
+    <h3>Three questions that keep the surprise intact</h3>
+    <p>Try asking these while you’re already talking about weekend plans. You only need one good clue.</p>
+    <ul>
+      <li><strong>“What would you do with a completely free Saturday?”</strong> If the answer is a museum, look for a time slot with fewer crowds, check the seating map and find out whether tickets can move to another day. Put a postcard of their favorite painting in the envelope.</li>
+      <li><strong>“What’s the one thing you always leave in the car until someone visits?”</strong> If it’s a heavy bag of dog food, arrange the next delivery straight to the place they store it. Confirm how far the driver will carry it before you promise.</li>
+      <li><strong>“What have you borrowed lately that you wish you could keep?”</strong> A borrowed lap desk, book stand or pair of easy-on house shoes gives you a specific starting point. Ask the owner for the model and check whether your recipient liked the fit or simply the idea.</li>
+    </ul>
+    <p>If you’re buying as a group, have one person ask and one person organize. Five relatives separately asking about knee measurements can give away the surprise pretty quickly.</p>
+
     <h2>Best gifts for Mom with knee pain</h2>
     <p>If she brings home basil every spring, wrap a tabletop planter, potting mix and three seedlings. Set everything on a table where she can sit to plant them. Tuck a handwritten recipe for pesto into the pot and put the first pasta night on your calendars.</p>
     <p>If she loves browsing more than gardening, pick a bookstore with chairs and a café. Put a gift card inside a bookmark with the time you’ll pick her up.</p>
@@ -72,6 +81,10 @@ export const giftsForParentsWithKneePain: ArticleExport = { cta: "", article: {
     <p>The <Link to="/product/knee-massager-smart-red-light-and-massage-therapy">FlexiKnee Smart Heated Knee Massager</Link> ($79.99) adds optional vibration to adjustable warmth. Ask whether they would use that extra feature. If they just want warmth, the USB wrap leaves $45 in your budget for something you can do together.</p>
     <p>Keep expectations modest and explicit. A comfort product is not a replacement for assessment, rehabilitation or prescribed treatment. Read <Link to="/guides/do-knee-massagers-work">what knee massagers can and cannot do</Link> before treating a product description as a medical promise. Features involving warmth, vibration or light should not be combined into a claim that the device repairs joints or cures arthritis.</p>
     <p>Heat is not suitable in every situation. New injury, swelling, impaired sensation, circulation concerns or individual medical restrictions can change the decision. Follow the device instructions and ask the treating clinician if suitability is uncertain. Do not give a heated product on the assumption that a parent will simply tolerate the strongest setting or use it while asleep.</p>
+
+    <h3>How to split a $100 gift between siblings</h3>
+    <p>Imagine your parent has asked for a warm wrap and a quiet night together. One sibling could buy the $34.99 wrap, another could set aside $40 for dinner and a third could bring a $10 dessert. That leaves $15.01 for taxes or delivery. Check the final total before you commit.</p>
+    <p>If your parent specifically wants the massager, start with its $79.99 price and leave the remaining $20.01 unspent until checkout. Make the rest of the present a handwritten menu of movies you already own. Give them the deciding vote, even if it means watching the same detective story for the fourth time.</p>
 
     <h2>Gifts for people with arthritis in their knees</h2>
     <p>Ask which part of a favorite activity they would like to change. A family cook who wants to sit for prep might love a set of lightweight nesting bowls with nonslip bases and a printed copy of a family recipe. Bring the ingredients chopped and ready for the first meal.</p>
