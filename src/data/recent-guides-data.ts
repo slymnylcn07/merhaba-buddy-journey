@@ -60,7 +60,7 @@ export const recentGuidesData: PublishedGuideData[] = [
     description: "Compare recumbent and upright exercise bikes for knee comfort. Check seat support, pedal reach, step-through access, resistance and a practical trial ride.",
     readTime: 12,
     publishedDate: "2026-08-30",
-    lastModified: "2026-12-08",
+    lastModified: "2026-12-21",
   },
   {
     slug: "walking-cane-knee-pain",
@@ -228,7 +228,7 @@ export const recentGuidesData: PublishedGuideData[] = [
     description: "Choose slippers for knee comfort by checking heel security, fit, grip, and cushioning. Compare house-shoe styles with a practical indoor fit checklist.",
     readTime: 14,
     publishedDate: "2026-08-30",
-    lastModified: "2026-08-30",
+    lastModified: "2026-12-21",
   },
   {
     slug: "breaststroke-knee-pain",
@@ -474,7 +474,7 @@ export const recentGuidesData: PublishedGuideData[] = [
       "Compare knee bend, workout control, Zone 2 cardio, calorie estimates, technique, and a practical first test on both machines.",
     readTime: 18,
     publishedDate: "2026-08-01",
-    lastModified: "2026-08-01",
+    lastModified: "2026-12-21",
   },
   {
     slug: "incline-walking-knee-pain",
