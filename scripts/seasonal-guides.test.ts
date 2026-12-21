@@ -60,7 +60,16 @@ for (const slug of slugs) {
       assert.match(match[1], /\.webp$/);
     }
     assert.doesNotMatch(body, /<PremiumCTA|<svg\b|<table\b|<th>/);
-    assert.match(body, /<ArticleTable caption=/);
+    const giftGuide = slug === "gifts-for-parents-with-knee-pain";
+    if (giftGuide) {
+      assert.doesNotMatch(body, /<ArticleTable\b/);
+      const cards = [...body.matchAll(/<\/p>\s*<ArticleMidProductCTA articleSlug="([^"]+)"(?: compactProduct="([^"]+)")? \/>/g)];
+      assert.deepEqual(cards.map(m => [m[1], m[2] ?? "main"]), [
+        [slug, "sleeve"], [slug, "wrap"], [slug, "main"],
+      ]);
+    } else {
+      assert.match(body, /<ArticleTable caption=/);
+    }
     assert.match(body, /medicalReviewPending: false/);
     assert.match(body, /medicalReviewDate: "2026-10-06"/);
     for (const [field, max] of [["metaTitle", 60], ["metaDescription", 160]] as const) {
@@ -77,7 +86,6 @@ for (const slug of slugs) {
     assert.equal(registry.length, 1);
     assert.equal(registry[0].title, body.match(/title: "([^"]+)"/)?.[1]);
     assert.equal(registry[0].publishedDate, "2026-10-06");
-    const giftGuide = slug === "gifts-for-parents-with-knee-pain";
     assert.equal(registry[0].lastModified, giftGuide ? "2026-12-21" : "2026-10-06");
     if (giftGuide) assert.match(body, /lastUpdated: "December 21, 2026"/);
     assert.ok(source("src/data/recent-article-loaders.ts").includes(`"${slug}":`));

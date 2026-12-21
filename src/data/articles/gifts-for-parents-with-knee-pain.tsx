@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { ArticleTable } from "@/components/ArticleTable";
+import ArticleMidProductCTA from "@/components/ArticleMidProductCTA";
 import type { ArticleExport } from "./types";
 import heroImage from "@/assets/guide-thumbnails/seasonal-2026/gifts-for-parents-with-knee-pain-hero.webp";
 import photo1 from "@/assets/article-photos/seasonal-2026/gifts-for-parents-with-knee-pain-1.webp";
@@ -35,16 +35,8 @@ export const giftsForParentsWithKneePain: ArticleExport = { cta: "", article: {
   ],
   content: <>
     <h2>Gifts for people with knee pain, in their own words</h2>
-    <p>Listen for a sentence you recognize. Each one points to a different gift, even when two people describe their knees in exactly the same way.</p>
-    <ArticleTable caption="A quick way to narrow down knee pain gifts">
-      <thead><tr><th scope="col">If they say…</th><th scope="col">What to give</th><th scope="col">The detail that matters</th></tr></thead>
-      <tbody>
-        <tr><td>“I miss the Saturday market.”</td><td>A market morning together</td><td>Drop them at the entrance and carry the bags back.</td></tr>
-        <tr><td>“I like warming up while I read.”</td><td>A heated wrap or knee massager, if suitable</td><td>Check the fastening and controls from their reading chair.</td></tr>
-        <tr><td>“My running shoes are worn out.”</td><td>A fitting and a shoe budget</td><td>Let them try both shoes before you pay.</td></tr>
-        <tr><td>“I wish we could all get together.”</td><td>A family photo puzzle night</td><td>Bring dinner and stay to clear the table.</td></tr>
-      </tbody>
-    </ArticleTable>
+    <p>“I miss the Saturday market.” When someone says that, it’s tempting to bring them a basket of their favorite produce. But what if the part they miss is chatting with the baker and picking out their own peaches?</p>
+    <p>Ask what would make the trip easier. If it’s the walk from the parking lot, arrange a drop-off near the entrance. If it’s carrying the bags, take charge of the shopping cart. Tuck a handwritten invitation into a canvas tote and let them choose the Saturday.</p>
     <p>We sell the FlexiKnee products below. We’ve included other ways to spend the same budget, including ideas that cost only your time.</p>
 
     <h3>Three questions that keep the surprise intact</h3>
@@ -75,10 +67,15 @@ export const giftsForParentsWithKneePain: ArticleExport = { cta: "", article: {
     <h2>Best knee pain gifts under $50 and $100</h2>
     <p>These are US item prices in USD checked December 21, 2026, before shipping and tax. Check the current price and delivery options for your destination before ordering.</p>
     <h3>Under $50 for a familiar routine</h3>
-    <p>The <Link to="/product/flexiknee-compression-support-sleeve">FlexiKnee Compression Support Sleeve</Link> ($19.99) is a practical replacement if they already like wearing a sleeve. Use the <Link to="/guides/knee-compression-sleeve-sizing-guide">sizing guide</Link> with them. For someone who wants simple warmth and has a suitable power source nearby, consider the <Link to="/product/flexiknee-usb-heated-knee-wrap">USB Heated Knee Wrap</Link> ($34.99).</p>
+    <p>If they already like wearing a compression sleeve, check the size label on their favorite one. Use the <Link to="/guides/knee-compression-sleeve-sizing-guide">sizing guide</Link> together before choosing a FlexiKnee Compression Support Sleeve ($19.99). A spare means they can wash one and still have the other ready for tomorrow’s walk.</p>
+    <ArticleMidProductCTA articleSlug="gifts-for-parents-with-knee-pain" compactProduct="sleeve" />
+
+    <p>For someone who likes warmth while reading, picture their usual chair. Is there a suitable USB power source within easy reach, with room to keep the cable out of the walkway? If so, the FlexiKnee USB Heated Knee Wrap ($34.99) is the simpler of the two heated gifts.</p>
+    <ArticleMidProductCTA articleSlug="gifts-for-parents-with-knee-pain" compactProduct="wrap" />
     <p>Unsure about either? Put $30 toward a delivery from their favorite neighborhood restaurant and bring dessert yourself.</p>
     <h3>Under $100 for someone who wants warmth and vibration</h3>
-    <p>The <Link to="/product/knee-massager-smart-red-light-and-massage-therapy">FlexiKnee Smart Heated Knee Massager</Link> ($79.99) adds optional vibration to adjustable warmth. Ask whether they would use that extra feature. If they just want warmth, the USB wrap leaves $45 in your budget for something you can do together.</p>
+    <p>The FlexiKnee Smart Heated Knee Massager ($79.99) adds optional vibration to adjustable warmth. Ask whether they would use that extra feature. If they just want warmth, the USB wrap leaves $45 in your budget for something you can do together.</p>
+    <ArticleMidProductCTA articleSlug="gifts-for-parents-with-knee-pain" />
     <p>Keep expectations modest and explicit. A comfort product is not a replacement for assessment, rehabilitation or prescribed treatment. Read <Link to="/guides/do-knee-massagers-work">what knee massagers can and cannot do</Link> before treating a product description as a medical promise. Features involving warmth, vibration or light should not be combined into a claim that the device repairs joints or cures arthritis.</p>
     <p>Heat is not suitable in every situation. New injury, swelling, impaired sensation, circulation concerns or individual medical restrictions can change the decision. Follow the device instructions and ask the treating clinician if suitability is uncertain. Do not give a heated product on the assumption that a parent will simply tolerate the strongest setting or use it while asleep.</p>
 
@@ -110,20 +107,10 @@ export const giftsForParentsWithKneePain: ArticleExport = { cta: "", article: {
     <p>Slippers and house shoes can be thoughtful, but buying from a familiar size number alone is risky. Shape, depth, fastening and intended use matter. A thick lining may reduce internal room, while a loose heel can make an otherwise soft slipper feel insecure. The recipient should have a chance to try the pair with the socks and any approved inserts they actually use.</p>
     <p>For category comparisons, our <Link to="/guides/best-slippers-knee-pain">slipper guide</Link> covers fit considerations, while the <Link to="/guides/indoor-vs-outdoor-slippers-winter">indoor versus outdoor winter slipper guide</Link> focuses on surfaces and moisture. Avoid promising that a soft sole corrects knee mechanics or that an indoor-outdoor label makes footwear suitable for icy paths.</p>
     <figure><img src={photo2} alt="Practical footwear gift choices with socks, a measuring tape and a gift receipt on a table" width="1672" height="941" loading="lazy" decoding="async" /><figcaption>Leave room for the recipient to choose the fit, and keep clear exchange options.</figcaption></figure>
-    <h2>Check the purchase terms before the wrapping paper</h2>
-    <ArticleTable caption="A gift-buying checklist that protects the recipient's choice">
-      <thead><tr><th scope="col">Question</th><th scope="col">Why it matters</th><th scope="col">What to keep</th></tr></thead>
-      <tbody>
-        <tr><td>When does the return window begin?</td><td>A gift bought early may have less time left after it is opened</td><td>Order and delivery dates plus the current policy</td></tr>
-        <tr><td>Can the product be tried and returned?</td><td>Condition and hygiene rules may differ by category</td><td>Packaging and the seller's written requirements</td></tr>
-        <tr><td>Who pays return costs?</td><td>An unsuitable gift should not create an unexpected bill</td><td>Return instructions and relevant regional terms</td></tr>
-        <tr><td>What does the warranty cover?</td><td>Defect coverage is different from comfort or suitability</td><td>Receipt, warranty information and support details</td></tr>
-        <tr><td>Are there subscriptions or replacement parts?</td><td>Ongoing costs can turn a gift into an obligation</td><td>Any renewal, consumable and maintenance information</td></tr>
-      </tbody>
-    </ArticleTable>
+    <h2>Before you wrap an electronic gift</h2>
     <p>Read the policy that applies to the actual seller and destination, not a general statement from another marketplace listing. Shipping times, customs arrangements and return destinations can change the practicality of a present. Avoid making a last-minute order dependent on an arrival date that the seller has not confirmed.</p>
 
-    <h3>How to give an electronic gift without making returns difficult</h3>
+    <p>Ask the store one specific question before you pay. “If my parent opens this on their birthday and the strap doesn’t fit, what can we do?” A warranty may cover a faulty switch without covering a change of mind. Check who pays return postage and whether a gift receipt allows the recipient to arrange an exchange directly.</p>
     <p>Before opening a sealed package, look up any hygiene restrictions. Put the order number, seller’s contact details and the last return date in a separate envelope. If the seller requires the original purchaser to arrange an exchange, offer to handle it yourself.</p>
     <p>If they decide to keep it, agree on a setup time. Let them operate the controls while you read the instructions aloud. Ask where they want to store the charger and keep the manual there too. A five-minute demonstration on a crowded holiday morning can be hard to remember a week later.</p>
     <h2>A note to put inside the box</h2>
