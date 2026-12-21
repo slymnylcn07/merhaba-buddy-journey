@@ -418,8 +418,8 @@ const PremiumCTA = ({
         data-cta="guide-tile" data-cta-variant={ctaVariant}>
         <Link className="gp-link" to={offerProductPath} onClick={handleProductClick}>
           {gift ? (
-            <span aria-hidden="true" className="gp-catalog" style={{ backgroundImage: `url("${catalogImage}")` }}>
-              <span className="gp-face" style={{ backgroundImage: `url("${gift.portrait}")` }} />
+            <span aria-hidden="true" className="gp-lifestyle" style={{ backgroundImage: `url("${gift.portrait}")` }}>
+              <span className="gp-product-inset" style={{ backgroundImage: `url("${catalogImage}")` }} />
             </span>
           ) : (
             <img src={rec.fallbackImage} alt="" width={240} height={208} loading="lazy" decoding="async"
