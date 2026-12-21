@@ -69,10 +69,6 @@ export const giftsForParentsWithKneePain: ArticleExport = { cta: "", article: {
     <p>Keep expectations modest and explicit. A comfort product is not a replacement for assessment, rehabilitation or prescribed treatment. Read <Link to="/guides/do-knee-massagers-work">what knee massagers can and cannot do</Link> before treating a product description as a medical promise. Features involving warmth, vibration or light should not be combined into a claim that the device repairs joints or cures arthritis.</p>
     <p>Heat is not suitable in every situation. New injury, swelling, impaired sensation, circulation concerns or individual medical restrictions can change the decision. Follow the device instructions and ask the treating clinician if suitability is uncertain. Do not give a heated product on the assumption that a parent will simply tolerate the strongest setting or use it while asleep.</p>
 
-    <h3>How to split a $100 gift between siblings</h3>
-    <p>Imagine your parent has asked for a warm wrap and a quiet night together. One sibling could buy the $34.99 wrap, another could set aside $40 for dinner and a third could bring a $10 dessert. That leaves $15.01 for taxes or delivery. Check the final total before you commit.</p>
-    <p>If your parent specifically wants the massager, start with its $79.99 price and leave the remaining $20.01 unspent until checkout. Make the rest of the present a handwritten menu of movies you already own. Give them the deciding vote, even if it means watching the same detective story for the fourth time.</p>
-
     <h2>Gifts for people with arthritis in their knees</h2>
     <p>Ask which part of a favorite activity they would like to change. A family cook who wants to sit for prep might love a set of lightweight nesting bowls with nonslip bases and a printed copy of a family recipe. Bring the ingredients chopped and ready for the first meal.</p>
     <p>For a device, try a complete dry run together before committing. Can they open the box, reach the strap, read the settings and switch it off without help? The <a href="https://www.arthritis.org/partnership/ease-of-use" target="_blank" rel="noopener noreferrer">Arthritis Foundation’s Ease of Use program</a> is a useful reference when comparing designs. A diagnosis alone cannot tell you which product will suit them.</p>
@@ -90,10 +86,16 @@ export const giftsForParentsWithKneePain: ArticleExport = { cta: "", article: {
 
     <p>Another option is a small box of twelve envelopes, one for each month ahead. Put a specific invitation inside each one, from a January movie afternoon at home to a June picnic at a park with benches near the entrance. Leave the dates flexible so your parent can choose a day that works.</p>
 
+    <p>For someone who likes warmth on winter evenings, check where they usually sit. A USB wrap needs a power source within reach. A cordless knee massager makes more sense if they move between a reading chair and the sofa.</p>
+    <GuideProductRow articleSlug="gifts-for-parents-with-knee-pain" title="Christmas gift picks" section="christmas" products={["main", "wrap", "sleeve", "calf"]} />
+
     <h2>Birthday gifts for someone with bad knees</h2>
     <p>Book a seated pottery-painting session for two and pick a nearby spot for cake. When the pieces are ready, collect them yourself and deliver the finished mug with their favorite tea tucked inside.</p>
     <p>For a birthday that’s hard to plan in advance, slip two cards into one envelope. One says “Pottery and cake out.” The other says “Paint at home and I’ll bring the cake.” Let them decide that morning.</p>
     <figure><img src={photo3} alt="Adult child helping a parent arrange a comfortable reading area at home" width="1672" height="941" loading="lazy" decoding="async" /><figcaption>Time and practical help can be thoughtful gifts when the recipient chooses what would help.</figcaption></figure>
+
+    <p>For a birthday gift they’ll use on walks, take a look at their favorite shoes together. Before choosing insoles, check whether the existing pair lifts out and whether there’s enough room for a replacement. If they already wear a knee sleeve, a spare in their preferred size is an easy choice.</p>
+    <GuideProductRow articleSlug="gifts-for-parents-with-knee-pain" title="Birthday gift picks" section="birthday" products={["main", "insoles", "sleeve", "iceWrap"]} />
 
     <h2>Footwear gifts work better when the wearer chooses the fit</h2>
     <h3>What should I check before gifting running shoes to someone with knee or joint soreness?</h3>

@@ -67,7 +67,8 @@ for (const slug of slugs) {
       assert.doesNotMatch(source("src/components/PremiumCTA.tsx"), /gp-product-inset/);
       assert.doesNotMatch(body, /Saturday market|Three questions that keep the surprise intact/);
       const rows = [...body.matchAll(/<GuideProductRow articleSlug="([^"]+)" title="[^"]+" section="([^"]+)" products=\{(\[[^\]]+\])\}/g)];
-      assert.deepEqual(rows.map(row => row[2]), ["mom", "dad"]);
+      assert.deepEqual(rows.map(row => row[2]), ["mom", "dad", "christmas", "birthday"]);
+      assert.doesNotMatch(body, /How to split a \$100 gift|One sibling could buy|remaining \$20\.01/);
       for (const row of rows) {
         assert.equal(row[1], slug);
         const products = JSON.parse(row[3]);
@@ -81,7 +82,9 @@ for (const slug of slugs) {
           assert.equal(giftRowDetails("other-guide", row[2], product), undefined);
           assert.equal(isGiftRow("other-guide", row[2]), false);
           const path = giftRowPortrait(slug, row[2], product);
-          assert.equal(path, `/images/guides/${slug}/${row[2]}-${product}.webp`);
+          const model = row[2] === "christmas" ? (["main", "calf"].includes(product) ? "dad" : "mom")
+            : row[2] === "birthday" ? (["main", "insoles"].includes(product) ? "mom" : "dad") : row[2];
+          assert.equal(path, `/images/guides/${slug}/${model}-${product}.webp`);
           assert.ok(statSync(new URL(`../public${path}`, import.meta.url)).size < 80000);
           assert.equal(giftRowPortrait("other-guide", row[2], product), undefined);
           assert.equal(giftRowPortrait(slug, undefined, product), undefined);

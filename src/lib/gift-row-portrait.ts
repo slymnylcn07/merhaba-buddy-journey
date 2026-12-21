@@ -1,18 +1,21 @@
-// These portraits belong exclusively to the two horizontal gift rows.
-const portraits: Record<"mom" | "dad", readonly string[]> = {
-  mom: ["main", "wrap", "sleeve", "insoles"],
-  dad: ["main", "sleeve", "calf", "iceWrap"],
+// Only these gift guide sections may reuse the Mom and Dad portraits.
+const portraits: Record<string, Record<string, string>> = {
+  mom: { main: "mom", wrap: "mom", sleeve: "mom", insoles: "mom" },
+  dad: { main: "dad", sleeve: "dad", calf: "dad", iceWrap: "dad" },
+  christmas: { main: "dad", wrap: "mom", sleeve: "mom", calf: "dad" },
+  birthday: { main: "mom", insoles: "mom", sleeve: "dad", iceWrap: "dad" },
 };
 
-export function giftRowPortrait(slug: string | undefined, section: string | undefined, product: string) {
-  if (slug !== "gifts-for-parents-with-knee-pain") return undefined;
-  if (section !== "mom" && section !== "dad") return undefined;
-  if (!portraits[section].includes(product)) return undefined;
-  return `/images/guides/${slug}/${section}-${product}.webp`;
+export function isGiftRow(slug: string | undefined, section: string | undefined) {
+  return slug === "gifts-for-parents-with-knee-pain" && !!section &&
+    Object.prototype.hasOwnProperty.call(portraits, section);
 }
 
-export function isGiftRow(slug: string | undefined, section: string | undefined) {
-  return slug === "gifts-for-parents-with-knee-pain" && (section === "mom" || section === "dad");
+export function giftRowPortrait(slug: string | undefined, section: string | undefined, product: string) {
+  if (!section || !isGiftRow(slug, section)) return undefined;
+  const model = portraits[section][product];
+  if (model !== "mom" && model !== "dad") return undefined;
+  return `/images/guides/${slug}/${model}-${product}.webp`;
 }
 
 const catalog: Record<string, {keywords: string}> = {

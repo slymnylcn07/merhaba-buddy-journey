@@ -55,5 +55,6 @@
 .guide-picks .gp-lifestyle + .gp-info { gap: 6px; padding: 10px; }
 .guide-picks .gp-terms { font-size: 11px; line-height: 1.2; letter-spacing: -.015em; color: #50667a; }
 .guide-picks .gp-savings { display: grid; gap: 3px; padding: 9px 12px; border-radius: 12px; background: #f1f7f7; }
-.guide-picks .gp-savings div:nth-child(2) { color: #105d5b; font-size: 13px; }
+.guide-picks .gp-savings div:nth-child(2) { color: #105d5b; font-size: 12px; }
+.guide-picks .gp-savings div:last-child { font-size: 11px; line-height: 1.4; }
 .guide-picks .gp-savings span { padding: 0 4px; color: #91afae; }
