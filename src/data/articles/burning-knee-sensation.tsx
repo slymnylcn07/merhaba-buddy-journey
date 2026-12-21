@@ -65,7 +65,7 @@ export const burningKneeSensation: ArticleExport = {
       "Compare burning knee pain around the kneecap, inner or outer side, and back of the knee, including triggers, nerve-type symptoms, and warning signs.",
     heroImage,
     publishedDate: "March 8, 2026",
-    lastUpdated: "July 31, 2026",
+    lastUpdated: "December 21, 2026",
     nextSlug: "knee-weakness-without-pain",
     nextTitle: "Knee Weakness Without Pain",
     seoTags:
@@ -130,6 +130,16 @@ export const burningKneeSensation: ArticleExport = {
             The same word can describe symptoms coming from different tissues, so location and accompanying signs matter.
           </figcaption>
         </figure>
+
+        <h3>Burning knee pain with no swelling: what should you notice?</h3>
+        <p>Separate the sensation from what you can see. A useful note might say, “It burns under the kneecap after sitting, but I see no change in size or color.” A normal-looking knee does not establish the cause. Note when it started and whether it persists after changing position.</p>
+
+        <h3>What does burning nerve pain in the knee feel like?</h3>
+        <p>Burning can occur alongside tingling, numb patches or a shooting sensation. Describe whether clothing brushing the skin bothers you or whether the sensation feels deeper. Those details can guide an examination. Burning alone does not confirm nerve damage.</p>
+
+        <h3>Does it feel hot below the knee or is the skin warm?</h3>
+        <p>Point out whether you mean the area just below the kneecap or farther down the shin. Mention visible redness, swelling or warmth separately. A hot, red knee with fever or chills needs urgent medical attention. Do not try to reproduce the feeling with a heat wrap.</p>
+        <p>Further reading: <a href="https://www.nhs.uk/conditions/peripheral-neuropathy/symptoms/">NHS guide to nerve symptoms</a>.</p>
 
         <h2>Use Location and Trigger to Narrow the Pattern</h2>
         <div className="my-6 overflow-x-auto">

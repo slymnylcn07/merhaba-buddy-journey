@@ -303,7 +303,7 @@ export const recentGuidesData: PublishedGuideData[] = [
       "Map medial and lateral meniscus pain, joint-line clues, twisting and deep-bend triggers, common mimics and signs that need assessment.",
     readTime: 20,
     publishedDate: "2026-08-29",
-    lastModified: "2026-08-29",
+    lastModified: "2026-12-21",
   },
   {
     slug: "hip-to-knee-pain-location-chart",
@@ -312,7 +312,7 @@ export const recentGuidesData: PublishedGuideData[] = [
       "Compare hip, knee, nerve and lower-back clues when pain travels from the hip or thigh toward the knee, including urgent warning signs.",
     readTime: 19,
     publishedDate: "2026-08-29",
-    lastModified: "2026-08-29",
+    lastModified: "2026-12-21",
   },
   {
     slug: "seated-knee-exercises-limited-mobility",

@@ -254,7 +254,7 @@ export const guidesData: GuideData[] = [
     title: "Knee Pain Location Chart: A Visual Map of Where Your Knee Hurts",
     description: "Use an interactive knee pain map and labeled diagrams to compare front, inner, outer, back, kneecap, tendon, and joint-line locations.",
     readTime: 18,
-    lastModified: "2026-12-08",
+    lastModified: "2026-12-21",
   },
   {
     slug: "runners-knee-pain-location",
@@ -367,7 +367,7 @@ export const guidesData: GuideData[] = [
     title: "Sudden Knee Pain: Causes, Warning Signs, and What to Do",
     description: "Compare sudden knee pain patterns with or without injury, learn safe first steps, and recognize swelling, locking, fever, and other urgent warning signs.",
     readTime: 16,
-    lastModified: "2026-07-13",
+    lastModified: "2026-12-21",
   },
   {
     slug: "knee-pain-at-night-after-40",

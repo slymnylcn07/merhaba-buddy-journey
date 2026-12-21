@@ -18,7 +18,7 @@ export const suddenKneePainGuide: ArticleExport = {
     metaDescription: "Sudden knee pain with or without injury: compare common patterns, learn safe first steps, and recognize swelling, locking, fever, and other urgent signs.",
     heroImage: heroImage,
     publishedDate: "March 2, 2026",
-    lastUpdated: "July 13, 2026",
+    lastUpdated: "December 21, 2026",
     nextSlug: "intermittent-knee-pain-guide",
     nextTitle: "Sharp Knee Pain Patterns",
     seoTags: "sudden knee pain, sudden knee pain no injury, sharp sudden knee pain, sudden knee pain behind knee, sudden inner knee pain, sudden stabbing knee pain, sudden knee pain walking, sudden knee pain stairs, knee pain flare-ups, activity-triggered knee pain, knee pain that comes and goes suddenly, sudden knee pain causes, sudden pain in one knee, when sudden knee pain is serious",
@@ -118,6 +118,16 @@ export const suddenKneePainGuide: ArticleExport = {
         <p>
           Chest pain, sudden shortness of breath, coughing blood, fainting, or severe illness is an emergency, particularly when it follows one-sided leg swelling or pain. Call emergency services rather than driving yourself.
         </p>
+
+        <h3>Sudden knee pain without injury: what changed before it started?</h3>
+        <p>Start with the last moment your knee felt usual. Did pain begin during a single step, after sitting or when you woke up? Record any recent change in activity and when swelling appeared. No remembered accident does not rule out a problem that needs prompt care.</p>
+
+        <h3>Sudden knee pain when walking: which part of the step?</h3>
+        <p>If you remember, describe whether it happened as your foot landed, while the leg supported you or as you pushed off. Include whether you could continue walking afterward. Do not repeat a painful step to test it.</p>
+
+        <h3>What if sharp, stabbing pain in the knee comes and goes?</h3>
+        <p>Record how long each episode lasts and what happens between episodes. A brief jab followed by normal movement and a knee that remains stuck are different experiences. Seek urgent care for severe pain, a locked knee, major swelling or inability to bear weight, even if earlier episodes passed.</p>
+        <p>Further reading: <a href="https://www.nhs.uk/symptoms/knee-pain/">NHS guide to knee pain and urgent symptoms</a>.</p>
 
         <h2>What Does "Sudden Knee Pain" Actually Mean?</h2>
         <p>

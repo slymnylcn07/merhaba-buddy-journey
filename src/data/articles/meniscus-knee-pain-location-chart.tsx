@@ -23,7 +23,7 @@ export const meniscusKneePainLocationChart: ArticleExport = {
       "Use a meniscus knee pain location chart to compare medial, lateral and back joint-line pain, swelling, catching, locking and common mimics.",
     heroImage,
     publishedDate: "August 29, 2026",
-    lastUpdated: "August 29, 2026",
+    lastUpdated: "December 21, 2026",
     nextSlug: "hip-to-knee-pain-location-chart",
     nextTitle: "Hip-to-Knee Pain Location Chart",
     seoTags:
@@ -117,6 +117,16 @@ export const meniscusKneePainLocationChart: ArticleExport = {
             </tbody>
           </table>
         </div>
+
+        <h3>Where is the meniscus located in each knee?</h3>
+        <p>Each knee contains both a medial and lateral meniscus between the thighbone and shinbone. Medial means toward the other knee, even when a diagram shows the left leg. Lateral means toward the outside. The lines in the chart show surface landmarks for structures deeper inside the joint.</p>
+
+        <h3>How to describe medial joint line pain</h3>
+        <p>Imagine a horizontal line through the gap between the thighbone and shinbone on the inner side. Is the sore area level with that line, several finger widths below it or closer to the edge of the kneecap? Describe the spot without pressing hard or twisting to reproduce pain.</p>
+
+        <h3>Does a meniscus tear pain location tell you which part tore?</h3>
+        <p>A dot on a diagram cannot identify the shape of a tear or whether a tear explains your symptoms. Compare “I heard a click but could still straighten my knee” with “my knee stopped short and stayed stuck.” A knee that remains locked needs urgent assessment.</p>
+        <p>Further reading: <a href="https://orthoinfo.aaos.org/en/diseases--conditions/meniscus-tears/">AAOS guide to meniscus tears</a>.</p>
 
         <h2>What Is the Knee Joint Line?</h2>
         <p>
