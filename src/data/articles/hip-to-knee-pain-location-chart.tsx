@@ -18,9 +18,9 @@ export const hipToKneePainLocationChart: ArticleExport = {
       "Knee pain does not always begin in the knee. Hip-joint pain can travel through the groin and front of the thigh to the knee, and some people notice the knee more than the hip. Lateral-hip tissues, the lower back, and nerves can create different routes. A location chart helps you describe that route, but the source is identified by comparing hip, spine, and knee movement rather than following a colored line alone.",
     quickAnswer:
       "Hip-related referred pain is often felt in the groin, front of the hip, front or inner thigh, and sometimes at the knee. Hip osteoarthritis may present as knee pain, especially when hip rotation is restricted or activities such as walking, putting on shoes, getting into a car, or turning provoke symptoms. Lateral hip pain usually stays around the outer hip and upper outer thigh, while nerve-related pain may include back pain, tingling, numbness, weakness, or symptoms extending below the knee. A normal-looking knee does not prove the hip is responsible. Both joints and the lower back may need examination.",
-    metaTitle: "Hip-to-Knee Pain Location Chart: Referred Pain Map",
+    metaTitle: "Hip Pain Location Chart: Referred Pain From Hip to Knee",
     metaDescription:
-      "Use a hip-to-knee pain location chart to compare referred hip pain, hip arthritis, lateral hip pain, sciatica and local knee symptoms.",
+      "Use the hip pain map to trace groin, outer thigh and knee symptoms. Compare pain that travels with two separate sore spots and see what to tell a clinician.",
     heroImage,
     publishedDate: "August 29, 2026",
     lastUpdated: "December 21, 2026",

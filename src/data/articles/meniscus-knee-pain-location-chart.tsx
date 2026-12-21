@@ -20,7 +20,7 @@ export const meniscusKneePainLocationChart: ArticleExport = {
       "Meniscus pain is commonly felt along the joint line, the narrow gap between the thighbone and shinbone. A medial meniscus pattern is usually felt at the inner joint line, while a lateral meniscus pattern is felt at the outer joint line. Pain may also feel deeper or extend toward the back of the joint. Twisting on a planted foot, pain with deep bending or rotation, delayed swelling and stiffness, catching, or true locking make a meniscus injury more plausible, but no location or self-test confirms it. Seek prompt assessment for a physically locked knee, significant swelling after injury, repeated giving way, or inability to bear weight.",
     metaTitle: "Meniscus Pain Location Chart: Inner vs Outer Knee",
     metaDescription:
-      "Use a meniscus knee pain location chart to compare medial, lateral and back joint-line pain, swelling, catching, locking and common mimics.",
+      "Where is the meniscus in your knee? Find the medial and lateral joint lines on the chart and learn how to describe pain, catching or a knee that locks.",
     heroImage,
     publishedDate: "August 29, 2026",
     lastUpdated: "December 21, 2026",

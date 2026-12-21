@@ -62,7 +62,7 @@ export const burningKneeSensation: ArticleExport = {
       "A knee that burns can feel hot, stinging, prickly, or unusually sensitive even when the skin is not warmer than the other side. The word burning does not identify one condition. What matters more is whether it sits around the kneecap, along the inner or outer side, behind the knee, or follows a line with tingling or numbness. This guide helps you sort those patterns without treating every burning feeling as the same problem.",
     metaTitle: "Burning Knee Pain: Causes by Location & Warning Signs",
     metaDescription:
-      "Compare burning knee pain around the kneecap, inner or outer side, and back of the knee, including triggers, nerve-type symptoms, and warning signs.",
+      "Burning sensation in your knee without swelling? Compare pain below the kneecap or at night, and learn when warmth or redness needs urgent care.",
     heroImage,
     publishedDate: "March 8, 2026",
     lastUpdated: "December 21, 2026",
