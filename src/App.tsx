@@ -12,6 +12,7 @@ import { useGoogleAnalytics } from "./hooks/use-google-analytics";
 import { useMetaTracking } from "./hooks/use-meta-tracking";
 import { useMicrosoftClarity } from "./hooks/use-microsoft-clarity";
 import { Analytics } from "@vercel/analytics/react";
+import { preparePreviewEvents } from "./lib/vercel-events";
 import { SpeedInsights } from "@vercel/speed-insights/react";
 import { useCartStore } from "./stores/cartStore";
 import { getPublicProductHandle } from "./lib/product-config";
@@ -76,13 +77,20 @@ const FullAnalyticsProvider = ({ children }: { children: React.ReactNode }) => {
 
 const App = () => {
   const [queryClient] = useState(() => new QueryClient());
+  useEffect(() => {
+    if (import.meta.env.FLEXIKNEE_PREVIEW) void preparePreviewEvents();
+  }, []);
 
   return (
     <QueryClientProvider client={queryClient}>
       <TooltipProvider>
         <Toaster />
         <Sonner position="top-center" />
-        <Analytics />
+        <Analytics beforeSend={import.meta.env.FLEXIKNEE_PREVIEW ? (event) => {
+          if (event.type !== "event") return event;
+          const url = new URL(event.url, window.location.origin);
+          return { ...event, url: url.origin + url.pathname };
+        } : undefined} />
         <SpeedInsights />
         <BrowserRouter>
           <ScrollToTop />
