@@ -30,12 +30,12 @@ export const canRunningShoesCauseKneePain: ArticleExport = {
       "The timing can feel too neat to ignore. You change running shoes, complete two or three ordinary runs, and a knee that had been quiet begins to complain. Sometimes the shoe is a meaningful part of that story. Sometimes the new pair arrived in the same week as faster sessions, longer mileage, hills, or a return from time off. The useful task is not to declare the shoe good or bad. It is to separate the variables and see which explanation survives a fair test.",
     quickAnswer:
       "Running shoes can contribute to knee pain when the fit, heel-to-toe drop, platform geometry, stiffness, or support differs enough from what your body is used to. They are rarely the only possible cause. A shoe link becomes more convincing when pain starts soon after the change, repeats in that pair on comparable easy runs, is absent or clearly lower in a familiar pair, and cannot be explained by a simultaneous jump in distance, pace, hills, or strength work. Do not force a painful break-in period. Return to a comfortable baseline, change one variable at a time, and seek assessment for swelling, locking, giving way, inability to bear weight, or pain that keeps worsening.",
-    metaTitle: "Can Running Shoes Cause Knee Pain? Fit, Drop & Load",
+    metaTitle: "Can Running Shoes Cause Knee Pain? New Shoes and Buckling",
     metaDescription:
-      "Learn how new or worn running shoes may affect knee pain. Compare fit, heel drop, cushioning and stability, then use a simple shoe test.",
+      "Knees sore in a new pair of running shoes? Compare fit, stability and training changes, and see why a knee that gives way needs prompt attention.",
     heroImage,
     publishedDate: "August 29, 2026",
-    lastUpdated: "December 8, 2026",
+    lastUpdated: "December 22, 2026",
     nextSlug: "best-running-shoes-knee-pain",
     nextTitle: "Best Running Shoes for Bad Knees and Knee Pain",
     seoTags:
@@ -103,6 +103,7 @@ export const canRunningShoesCauseKneePain: ArticleExport = {
       }
     ],
     sources: [
+      { title: "Knee pain", publisher: "NHS", url: "https://www.nhs.uk/symptoms/knee-pain/" },
       {
         title: "Running Shoes for Preventing Lower-Limb Running Injuries in Adults",
         publisher: "Cochrane Database of Systematic Reviews via PubMed",
@@ -262,6 +263,9 @@ export const canRunningShoesCauseKneePain: ArticleExport = {
         <p>
           A shoe does not need to hurt during the first five minutes to be a mismatch. Feet can swell and running form can change with fatigue. Record how the knee feels during the run, later that day, and the next morning. Do not keep extending a test when the pattern is clearly worsening.
         </p>
+
+        <h3>Should I keep running to break in shoes if my knees hurt?</h3>
+        <p>You may notice an unfamiliar feel underfoot, but finishing a painful run tells you little about whether the shoe will suit you. Stop and note when symptoms began. If the first outing also included hills or extra miles, record those changes alongside the shoe model before deciding what to return.</p>
 
         <h2>Fit Comes Before Cushioning and Technology</h2>
         <p>
@@ -571,6 +575,9 @@ export const canRunningShoesCauseKneePain: ArticleExport = {
             </tbody>
           </table>
         </div>
+
+        <h3>Can running shoes cause knee buckling?</h3>
+        <p>A shoe that rocks beneath your foot and a knee that suddenly gives way can both feel like losing your footing. Tell the clinician whether you slipped on the surface or felt the leg collapse under you. If the knee gives way, stop running and seek urgent assessment. Do not use another run in your old pair as a test.</p>
 
         <h2>A Safer A/B Test: Change One Variable at a Time</h2>
         <p>

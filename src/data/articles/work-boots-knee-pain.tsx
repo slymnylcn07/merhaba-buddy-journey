@@ -14,14 +14,14 @@ export const workBootsKneePain: ArticleExport = {
     title: "Work Boots and Knee Pain: Protective Fit, Concrete Floors, and Long Shifts",
     intro: "If your knees ache by the end of a shift, work boots are an obvious suspect. Sometimes the fit or an added insole is part of the story. Sometimes the bigger change is more concrete-floor time, stairs, lifting, or overtime. The useful approach checks both without sacrificing the protection your job requires.",
     quickAnswer: "Work boots can contribute to knee discomfort when fit, stiffness, weight, wear, or added insoles change how you move. Long shifts and constrained standing may also be important. Keep required PPE, check toe room and heel hold with work socks, confirm insert compatibility with the manufacturer, and review tasks and floor conditions. Seek assessment for persistent pain, a limp, swelling, locking, or instability.",
-    metaTitle: "Work Boots Knee Pain: Fit, Insoles & Concrete Floors",
-    metaDescription: "Troubleshoot knee pain in work boots while keeping required PPE. Check toe room, insoles, worn soles, concrete-floor standing and long-shift workload.",
+    metaTitle: "Work Boots and Knee Pain: Fit, Kneeling and Heel Wear",
+    metaDescription: "Do your knees ache after a shift? Check how safety boots bend when you kneel, what a worn heel lining means and when to ask for a PPE fit review.",
     seoTags: "work boots knee pain, work boots hurt knees, steel toe boots knee pain, knee pain work boots concrete, safety boots knee pain, insoles work boots knee pain, men's steel toe work boots, women's work boots fit, waterproof work boots knee pain, leather work boots knee pain, knee pain after long shifts, work boot arch support",
     nextSlug: "knee-pain-after-standing",
     nextTitle: "Knee Pain After Standing",
     heroImage,
     publishedDate: "August 30, 2026",
-    lastUpdated: "August 30, 2026",
+    lastUpdated: "December 22, 2026",
     faqs: [
   {
     "question": "Can work boots cause knee pain?",
@@ -126,6 +126,9 @@ export const workBootsKneePain: ArticleExport = {
         <p>If a heavy or stiff pair makes you shorten your steps unusually, lift your feet differently, or feel fatigued early, record that observation. It is a reason to review fit and job suitability, not proof of a specific knee injury. A lighter approved model may be worth discussing, but any change must preserve the required protection and stability for the task.</p>
         <p>Avoid numerical claims that a certain reduction in boot weight will remove a predictable amount of force from the knee. Real walking and work tasks are more complicated than that. Comfort during a controlled trial and the later shift response provide more useful information than an unsupported calculation from a product description.</p>
 
+        <h3>Which safety toe boots are comfortable for frequent kneeling?</h3>
+        <p>Bring your work socks to a fitting. If the fitter has a safe place to try a kneeling position, notice whether the cap edge presses across your toes as the boot bends. A roomier toe shape may help more than extra length. Check that the heel still holds when you stand and walk. Keep the protection rating your job requires.</p>
+
         <h2>Concrete floors and standing still are a separate problem</h2>
         <p>Replacing boots may not solve discomfort caused by hours in one constrained position. A fixed workstation can limit opportunities to change stance, sit, or move. CCOHS standing-work guidance emphasizes the importance of work design and position changes, rather than treating footwear as the only intervention.</p>
         <p>Ask what can change in the task: the height of a work surface, the location of frequently used items, opportunities to alternate tasks, or a suitable seated option during parts of the shift. These are workplace decisions, not instructions to leave a safety-critical station unattended. Bring specific examples, such as pain that starts during a long fixed-position task but not during ordinary walking.</p>
@@ -149,6 +152,9 @@ export const workBootsKneePain: ArticleExport = {
         <p>Uneven wear is worth recording, but it does not by itself diagnose overpronation, leg-length inequality, or the source of knee pain. Work tasks can also create asymmetry: repeated pivoting, operating pedals, climbing, or carrying on one side may leave distinctive wear. Use the pattern to ask better questions, not to prescribe yourself a wedge.</p>
         <p>Follow manufacturer and workplace replacement guidance after a significant impact, puncture, or other event that may compromise protection, even when damage is not obvious. Do not use a damaged old pair as the “comfortable control” in a boot comparison. A fair comparison requires another sound, approved option.</p>
         <figure className="my-8"><img src={photo3} width={1536} height={1024} alt="Work boots on a bench with the outsole and removable footbed exposed for inspection" className="h-auto w-full rounded-3xl" loading="lazy" decoding="async" /><figcaption className="mt-3 text-sm text-muted-foreground">Inspect the outsole, fastening, upper, and footbed. Wear patterns provide clues but do not diagnose the knee.</figcaption></figure>
+
+        <h3>What if the lining inside one heel is wearing through?</h3>
+        <p>Compare the two heel pockets. A hole in the lining shows where rubbing occurred, but cannot tell you how your knee moves. Tell the fitter whether that heel lifts on stairs or slips only late in the shift. Have damaged safety footwear checked before you rely on it again.</p>
 
         <h2>Make a shift log that separates boots from workload</h2>
         <p>Write down the boot pair, socks, insert, shift length, main tasks, and symptom timing. Add whether you were standing in place, walking, climbing, or kneeling when the problem became noticeable. This is more useful than simply recording “boots hurt” because it identifies the conditions that need comparison.</p>

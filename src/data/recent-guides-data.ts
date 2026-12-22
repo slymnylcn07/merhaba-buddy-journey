@@ -44,7 +44,7 @@ export const recentGuidesData: PublishedGuideData[] = [
     description: "Considering a massage gun for knee pain? Learn about thigh-muscle use, areas to avoid, evidence limits, attachments, and when symptoms need assessment.",
     readTime: 12,
     publishedDate: "2026-08-30",
-    lastModified: "2026-08-30",
+    lastModified: "2026-12-22",
   },
   {
     slug: "knee-pads-for-kneeling",
@@ -124,7 +124,7 @@ export const recentGuidesData: PublishedGuideData[] = [
     description: "Understand pes anserine bursitis below the inner knee: location, symptom overlap, assessment, activity changes, exercise questions and treatment evidence.",
     readTime: 11,
     publishedDate: "2026-08-30",
-    lastModified: "2026-08-30",
+    lastModified: "2026-12-22",
   },
   {
     slug: "gout-vs-pseudogout-knee",
@@ -156,7 +156,7 @@ export const recentGuidesData: PublishedGuideData[] = [
     description: "Prepare for knee aspiration: why fluid is removed, what to tell the clinical team, discomfort, test results, aftercare and when swelling needs urgent review.",
     readTime: 12,
     publishedDate: "2026-08-30",
-    lastModified: "2026-08-30",
+    lastModified: "2026-12-22",
   },
   {
     slug: "walking-pad-knee-pain",
@@ -172,7 +172,7 @@ export const recentGuidesData: PublishedGuideData[] = [
     description: "New knee pain after insoles? Check shoe volume, arch pressure, insert placement and break-in response, plus when to stop and contact your podiatrist.",
     readTime: 13,
     publishedDate: "2026-08-30",
-    lastModified: "2026-08-30",
+    lastModified: "2026-12-22",
   },
   {
     slug: "leg-extension-knee-pain",
@@ -188,7 +188,7 @@ export const recentGuidesData: PublishedGuideData[] = [
     description: "Troubleshoot knee pain in work boots while keeping required PPE. Check toe room, insoles, worn soles, concrete-floor standing and long-shift workload.",
     readTime: 13,
     publishedDate: "2026-08-30",
-    lastModified: "2026-08-30",
+    lastModified: "2026-12-22",
   },
   {
     slug: "rowing-machine-knee-pain",
@@ -285,7 +285,7 @@ export const recentGuidesData: PublishedGuideData[] = [
       "Test whether new or worn running shoes are contributing to knee pain by comparing fit, heel drop, cushioning, stability, wear, and training load.",
     readTime: 22,
     publishedDate: "2026-08-29",
-    lastModified: "2026-12-08",
+    lastModified: "2026-12-22",
   },
   {
     slug: "knee-injury-symptom-chart",
@@ -465,7 +465,7 @@ export const recentGuidesData: PublishedGuideData[] = [
       "Build single-leg knee control with forward and lateral step-downs, a low heel tap, practical alignment cues, and gradual height, repetition, and load progressions.",
     readTime: 18,
     publishedDate: "2026-08-02",
-    lastModified: "2026-08-02",
+    lastModified: "2026-12-22",
   },
   {
     slug: "stairmaster-vs-incline-treadmill-knees",
@@ -573,7 +573,7 @@ export const recentGuidesData: PublishedGuideData[] = [
       "How compression at the fibular head can cause outer-shin numbness, top-of-foot tingling, weakness, foot slap, and foot drop.",
     readTime: 19,
     publishedDate: "2026-07-30",
-    lastModified: "2026-08-29",
+    lastModified: "2026-12-22",
   },
   {
     slug: "saphenous-nerve-knee-pain",

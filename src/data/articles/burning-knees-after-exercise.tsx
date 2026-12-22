@@ -61,12 +61,12 @@ export const burningKneesAfterExercise: ArticleExport = {
     subtitle: "How the exercise, exact burning zone, and during-versus-after timing narrow the pattern",
     intro:
       "Burning knees after exercise are different from a general post-workout ache. The useful clues are whether the sensation began during the activity or after it, which exercise produced it, where the burning is located, and whether the knee is swollen, red, objectively hot, unstable, numb, or losing motion. This guide is limited to running, strength training, walking, hiking, cycling, tai chi, and other physical activity so it does not compete with the broader guide to knee pain after exercise or the general guide to burning knee sensations.",
-    metaTitle: "Burning Knees After Exercise: Location & Timing",
+    metaTitle: "Burning Knees After a Workout: Warmth and Warning Signs",
     metaDescription:
-      "Why do knees burn after exercise, running or leg day? Compare during-vs-after timing, activity triggers, next-workout changes and warning signs.",
+      "Knees burning after running or lifting? Compare a muscle burn with a hot, swollen knee and learn which changes mean you should stop and seek care.",
     heroImage,
     publishedDate: "March 19, 2026",
-    lastUpdated: "August 29, 2026",
+    lastUpdated: "December 22, 2026",
     nextSlug: "knee-pain-after-exercise",
     nextTitle: "Knee Pain After Exercise or a Workout (But Not During)",
     seoTags:
@@ -171,6 +171,9 @@ export const burningKneesAfterExercise: ArticleExport = {
             </tbody>
           </table>
         </div>
+
+        <h3>Should I stop exercising if my knee starts burning?</h3>
+        <p>Stop the set if a new burning pain centers on the joint or makes you change your stride. A tired thigh during the last few repetitions is a different experience from pain that stays at the kneecap when you sit down. Note which movement brought it on. You do not need to repeat it to give a useful account.</p>
 
         <h2>Why Knees Can Burn After Physical Activity</h2>
         <p>
@@ -278,6 +281,9 @@ export const burningKneesAfterExercise: ArticleExport = {
             Running-related burning should be mapped against distance, pace, terrain, and the point in the run when it begins.
           </figcaption>
         </figure>
+
+        <h3>What if my knees feel warm after running but only one hurts?</h3>
+        <p>Notice whether both knees cool as you rest and whether one becomes swollen or difficult to bend. Compare how you walk now with how you walked before the run. A very painful knee, inability to bear weight, or a hot or red knee with fever or chills needs urgent assessment.</p>
 
         <h2>Burning After Leg Day, Squats, or Lifting</h2>
         <p>

@@ -14,14 +14,14 @@ export const canInsolesCauseKneePain: ArticleExport = {
     title: "Can Insoles Cause Knee Pain? Fit, Break-In, and Orthotic Troubleshooting",
     intro: "You added an insole to make walking more comfortable, then your knee started hurting. That deserves a closer look, especially if the shoe now feels tighter or your stride feels different. The answer is not automatically to buy a stronger support or keep wearing it until the pain disappears.",
     quickAnswer: "Insoles can contribute to knee pain if they fit poorly, crowd the shoe, move inside it, or introduce a change you do not tolerate. Mild unfamiliar pressure is different from definite joint pain, numbness, skin damage, or a limp. Check placement and shoe volume, follow the supplied wearing-in instructions, and contact the prescriber if a prescribed orthosis causes pain. Do not alter wedges or lifts yourself.",
-    metaTitle: "Can Insoles Cause Knee Pain? Fit & Orthotic Problems",
-    metaDescription: "New knee pain after insoles? Check shoe volume, arch pressure, insert placement and break-in response, plus when to stop and contact your podiatrist.",
+    metaTitle: "Can Orthotics Cause Knee Pain? New Insoles and Inner Pain",
+    metaDescription: "Inner knee pain after new orthotics? Check when symptoms start, how the insert sits in each shoe and what to bring to an orthotics review.",
     seoTags: "can insoles cause knee pain, orthotics causing knee pain, new insoles knee pain, arch support knee pain, custom orthotics knee pain, insoles hurt knees, insole break in knee pain, orthotic overcorrection knee pain, too much arch support knee pain, knee pain after shoe inserts, insoles shoe too tight, arch support orthotics",
     nextSlug: "best-insoles-for-knee-pain-2026",
     nextTitle: "Choosing Insoles for Knee Pain",
     heroImage,
     publishedDate: "August 30, 2026",
-    lastUpdated: "August 30, 2026",
+    lastUpdated: "December 22, 2026",
     faqs: [
   {
     "question": "Can insoles cause knee pain?",
@@ -146,6 +146,9 @@ export const canInsolesCauseKneePain: ArticleExport = {
         <p>A new swelling, locking sensation, loss of motion, or history of a twist needs its own assessment. Do not diagnose a leg-length difference by looking in a mirror or add a heel lift to the painful side. Small-looking changes under one foot can alter the setup in ways that are difficult to evaluate without the original clinical context.</p>
         <p>Location can help describe the complaint. Pain around the kneecap differs from a pressure mark under the arch, and a symptom at the back of the knee may deserve different questions. Our <Link to="/guides/knee-pain-locations-visual-guide" className={linkClass}>knee pain location guide</Link> can help you communicate clearly, but it cannot confirm that the insert caused a specific condition.</p>
 
+        <h3>Can new orthotics cause inner knee pain that feels like a meniscus problem?</h3>
+        <p>Pain along the inside of the knee can appear after a footwear change. The location alone cannot identify a meniscus injury or prove the insert caused it. Tell the clinician if the pain started with a twist, appeared only after longer walks or continued without the insert. Seek urgent care if the knee locks or gives way.</p>
+
         <h2>Work boots, sports shoes, and switching between pairs</h2>
         <p>If your next footwear change is a pair for home, compare the fit and fastening options in our <Link to="/guides/best-slippers-knee-pain">slippers for knee pain guide</Link> before assuming the same insert will suit them.</p>
         <p>An insert that fits a roomy walking shoe may not fit a narrow work boot or a low-volume dress shoe. Changing footwear while keeping the orthosis does not preserve the whole setup: the shoe's interior shape, heel hold, and flexibility change too. Assess each pair rather than assuming a comfortable device will feel identical everywhere.</p>
@@ -157,6 +160,9 @@ export const canInsolesCauseKneePain: ArticleExport = {
         <p>For osteoarthritis, NICE does not recommend routinely offering insoles or supports to everyone. Its guidance reserves them for particular circumstances involving instability or abnormal loading when a device is likely to improve movement and function. That is different from assuming knee arthritis always requires a wedge or that an insert can reverse joint changes.</p>
         <p>If shopping becomes appropriate after the cause of discomfort is clearer, our <Link to="/guides/best-insoles-for-knee-pain-2026" className={linkClass}>insole selection guide</Link> covers practical features and limitations. The decision should follow a defined need. Repeatedly buying stronger, softer, or more expensive inserts without identifying the failed feature often produces more variables than answers.</p>
         <figure className="my-8"><img src={photo3} width={1536} height={1024} alt="Clinician and patient reviewing a contoured insole and the shoe used with it" className="h-auto w-full rounded-3xl" loading="lazy" decoding="async" /><figcaption className="mt-3 text-sm text-muted-foreground">Bring the device and the shoes you actually wear to a review. Compatibility is part of the assessment.</figcaption></figure>
+
+        <h3>What should I bring if my knees hurt after wearing orthotics?</h3>
+        <p>Bring both inserts, the shoes you wore when the pain began and a pair you previously found comfortable. Include the original sockliners if you removed them. A fitter can compare heel depth and arch contact across pairs. If the new devices cause pain, pause wear and contact the prescribing team instead of trimming them yourself.</p>
 
         <h2>When to Get Medical Help</h2>
         <div className="my-8 rounded-3xl border border-amber-200 bg-amber-50 px-6 py-5 text-slate-800"><p>Seek prompt care for major swelling, inability to bear weight, locking, significant injury, or a hot red knee with fever. Stop the device and seek advice for numbness, skin injury, or worsening joint pain. People with diabetes, reduced sensation, circulation problems, or prescribed offloading should contact their clinical team early rather than relying on a home wearing-in test.</p></div>
