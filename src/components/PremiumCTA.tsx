@@ -13,6 +13,7 @@ import { articleCTAs, type ArticleCtaCopy } from "@/data/article-ctas";
 import { estimatePercentagePrice } from "@/lib/offer-pricing";
 import { recentArticleCTAs } from "@/data/recent-article-ctas";
 import { getArticleProductDemo } from "@/data/article-product-demos";
+import { guideCtaLabels } from "@/data/guide-cta-labels";
 import { ArticleProductDemo } from "@/components/ArticleProductDemo";
 import { NEWSLETTER_DISCOUNT_CODE, NEWSLETTER_DISCOUNT_PCT } from "@/lib/newsletter-config";
 import {
@@ -263,6 +264,7 @@ const PremiumCTA = ({
   const rec: ProductRec = tileProduct ? PRODUCT_RECS[tileProduct] : compactProduct ? PRODUCT_RECS[compactProduct] : pickProductForSlug(slug);
   const demo = getArticleProductDemo(slug, placement, rec.handle);
   const path = slug ? readerPaths[slug] : undefined;
+  const labels = path ?? (slug ? guideCtaLabels[slug] : undefined);
   const isMidArticle = placement === "mid_article";
   const pathButton = (isMidArticle ? undefined : path?.end?.button) || path?.button;
   const ctaVariant = tileProduct ? `row-${tileSection}-${tileProduct}` : compactProduct ? "gift-" + compactProduct : path ? "reader-fit-v1" : demo?.variant || mappedCopy?.variant || "guide-product-card-v3";
@@ -465,9 +467,10 @@ const PremiumCTA = ({
     ? "30-day returns · 2-year limited warranty"
     : "30-day returns · Secure Shopify checkout";
   const shippingCopy = "Shipping calculated at checkout";
+  const showKneeCloseup = isMidArticle && !demo && rec.handle === PRODUCT_RECS.main.handle;
   const objectPositionStyle = {
-    "--cta-object-mobile": demo?.mobileObjectPosition || presentation.mobileObjectPosition,
-    "--cta-object-desktop": demo?.desktopObjectPosition || presentation.desktopObjectPosition,
+    "--cta-object-mobile": showKneeCloseup ? "50% 72%" : demo?.mobileObjectPosition || presentation.mobileObjectPosition,
+    "--cta-object-desktop": showKneeCloseup ? "74% 50%" : demo?.desktopObjectPosition || presentation.desktopObjectPosition,
   } as CSSProperties;
 
   return (
@@ -481,14 +484,14 @@ const PremiumCTA = ({
     >
       <div className="bg-slate-950 px-4 py-1.5 sm:px-5">
         <p className="!m-0 !text-[9px] font-semibold uppercase !leading-4 tracking-[0.13em] !text-slate-200 sm:!text-[10px]">
-          {path ? (isMidArticle ? path.midLabel : path.endLabel) : "From the FlexiKnee shop"}
+          {labels ? (isMidArticle ? labels.midLabel : labels.endLabel) : "From the FlexiKnee shop"}
         </p>
       </div>
 
       <div className={`grid grid-cols-1 ${isMidArticle ? "min-[860px]:grid-cols-[38%_62%]" : "min-[860px]:grid-cols-[40%_60%]"}`}>
         <div className={`relative overflow-hidden bg-slate-100 min-[860px]:h-auto min-[860px]:aspect-auto min-[860px]:self-stretch ${demo ? "aspect-[5/4]" : isMidArticle ? "aspect-[16/7]" : "aspect-video"}`}>
           <img
-            src={demo?.poster || presentation.lifestyleImage}
+            src={showKneeCloseup ? "/images/product-stories/flexiknee-mid.webp" : demo?.poster || presentation.lifestyleImage}
             alt={demo ? "Knee massager secured around a knee, showing the wrap and top control panel" : `${rec.title} in use during a comfort routine`}
             loading="lazy"
             data-article-image-zoom={demo ? "false" : undefined}

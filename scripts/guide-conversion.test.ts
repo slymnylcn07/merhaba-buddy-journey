@@ -10,6 +10,9 @@ import { StaticRouter } from "react-router-dom/server";
 import { articleCTAs } from "../src/data/article-ctas";
 import { recentArticleCTAs } from "../src/data/recent-article-ctas";
 import { readerPaths } from "../src/data/guide-reader-paths";
+import { guideCtaLabels } from "../src/data/guide-cta-labels";
+import { guidesData } from "../src/data/guides";
+import { recentGuidesData } from "../src/data/recent-guides-data";
 import { articleSearchNextSteps } from "../src/data/article-search-next-steps";
 import { estimatePercentagePrice, estimateProductOffer, isGuideOfferReady } from "../src/lib/offer-pricing";
 
@@ -312,6 +315,21 @@ test("guide articles always insert a middle product card and render an end card"
   assert.match(page, /articleContentWithMidCTA = insertMidArticleProductCTA\(\s*quickAnswer\.content,\s*<ArticleMidProductCTA/);
   assert.match(page, /data-article-end-block="cta"[^>]*>\s*<PremiumCTA[^>]*placement="article_end"/);
   assert.match(source("src/components/ArticleMidProductCTA.tsx"), /<PremiumCTA[^>]*placement="mid_article"/);
+});
+
+test("every guide has a distinct short heading for each product card", () => {
+  const slugs = [...guidesData, ...recentGuidesData].map(({ slug }) => slug);
+  assert.deepEqual([...Object.keys(readerPaths), ...Object.keys(guideCtaLabels)].sort(), slugs.sort());
+  const headings = new Set<string>();
+  for (const slug of slugs) {
+    const pair = readerPaths[slug] ?? guideCtaLabels[slug];
+    assert.ok(pair, slug);
+    for (const heading of [pair.midLabel, pair.endLabel]) {
+      const key = heading.trim().toUpperCase();
+      assert.ok(key && key.length <= 40 && !headings.has(key), slug + " / " + heading);
+      headings.add(key);
+    }
+  }
 });
 
 test("reader-path cards have distinct placement labels and identify the product", () => {
