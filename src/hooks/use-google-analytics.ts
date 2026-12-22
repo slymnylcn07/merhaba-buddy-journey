@@ -11,6 +11,7 @@ import { getMarketCountry } from "@/lib/market";
 import { PRIMARY_PRODUCT_PATH } from "@/lib/product-config";
 import { captureOrderAttribution } from "@/lib/order-attribution";
 import { shouldMeasureCheckout, waitForAnalyticsDispatch } from "@/lib/checkout-navigation";
+import { trackPreviewEvent } from "@/lib/vercel-events";
 
 declare global {
   interface Window {
@@ -194,6 +195,7 @@ export const trackEvent = (
     ...normalizeEventContext(),
     ...eventParams,
   });
+  if (import.meta.env.FLEXIKNEE_PREVIEW) void trackPreviewEvent(eventName, eventParams?.placement);
 };
 
 // Track ecommerce events

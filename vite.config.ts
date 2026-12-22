@@ -26,6 +26,9 @@ function cssPreloadPlugin(): Plugin {
 
 // https://vitejs.dev/config/
 export default defineConfig(({ mode }) => ({
+  define: {
+    "import.meta.env.FLEXIKNEE_PREVIEW": JSON.stringify(process.env.VERCEL_ENV === "preview"),
+  },
   server: {
     host: "::",
     port: 8080,
