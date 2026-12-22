@@ -17,12 +17,12 @@ export const stepDownExerciseKneeControl: ArticleExport = {
       "The first few inches of a step-down can reveal more than a full flight of stairs. One side may lower smoothly while the other side wobbles, drops quickly, or runs out of comfortable range. That does not automatically mean the knee is damaged or that one muscle has failed. A step-down is a scalable single-leg exercise. Its value comes from choosing a height you can control, noticing the whole leg and trunk, and building the task gradually instead of treating a high box as the goal.",
     quickAnswer:
       "For a controlled step-down exercise, stand on a low, stable step with one foot near the edge and hold a rail or wall if needed. Slowly bend the stance knee and lower the free heel toward the floor, then return without pushing off the tapping foot. Use a height and depth that keep the movement steady and symptoms tolerable. A lateral step-down, forward step-down, and heel tap are related but not identical tasks. Progress height, repetitions, tempo, or external load one at a time. Stop for sharp or escalating pain, swelling, locking, giving way, or loss of normal walking.",
-    metaTitle: "Step-Down Exercise: Form, Heel Tap, Progression",
+    metaTitle: "Step-Down Exercise Form: Heel Tap Progression and Height",
     metaDescription:
-      "Learn step-down exercise form, lateral and forward variations, heel tap setup, load adjustments, common mistakes, and a gradual knee-control progression.",
+      "How high should a step-down box be? Learn to spot a push from the tapping foot, adjust the height and compare forward and lateral step-downs.",
     heroImage,
     publishedDate: "August 2, 2026",
-    lastUpdated: "August 2, 2026",
+    lastUpdated: "December 22, 2026",
     nextSlug: "knee-pain-going-down-stairs",
     nextTitle: "Knee Pain Going Down Stairs",
     seoTags:
@@ -157,6 +157,9 @@ export const stepDownExerciseKneeControl: ArticleExport = {
           A slow lowering phase can make the exercise easier to observe but harder for the muscles. Start with roughly two to three controlled seconds only if that pace remains smooth. Longer is not automatically better. If the leg shakes mildly near the end of a set but the knee remains comfortable and the movement stays safe, reduce repetitions before assuming the exercise is wrong.
         </p>
 
+        <h3>How light should a lateral heel tap be?</h3>
+        <p>Think of touching a doorbell with the free heel. The standing leg lowers you and brings you back up. If you have to rock onto the tapping foot to start the return, try a shorter reach with a hand on a rail. The goal is to finish the movement with the same leg that started it.</p>
+
         <h2>What Good Knee Control Actually Means</h2>
         <p>
           Aim for the knee to move in the same general direction as the middle toes while the heel stays supported. Some inward or outward motion is not automatic evidence of injury. The pelvis, trunk, hip, knee, ankle, and foot all contribute, and people use different workable strategies. A mirror or phone video can provide feedback, but it should not turn normal variation into a pass-or-fail test.
@@ -216,6 +219,9 @@ export const stepDownExerciseKneeControl: ArticleExport = {
         <p>
           Direction is a sixth dial. Changing from lateral to forward is not merely a cosmetic variation. Change one main variable at a time so the next-day response can be interpreted. A higher box, slower lowering, more repetitions, and a dumbbell added together make it impossible to know which demand exceeded capacity.
         </p>
+
+        <h3>What step height should I use for a step-down?</h3>
+        <p>A useful starting height lets you lower slowly, touch lightly and reverse without dropping the last inch. Keep the direction the same when comparing heights. In a study of young adults, stepping forward required more knee bend and ankle motion than stepping sideways. Even on the same box, changing direction can change the challenge.</p>
 
         <h2>A Practical Step-Down Progression</h2>
         <figure className="my-8">

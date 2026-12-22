@@ -55,12 +55,12 @@ export const kneePainClimbingStairs: ArticleExport = {
     subtitle: "Why stair ascent can hurt even when level walking feels fine",
     intro:
       "Knee pain when climbing stairs often appears because stair ascent combines a deeper knee bend with the effort of lifting your body to the next step. The exact meaning depends on where the pain is felt, when it appears during the step, whether the knee swells, and whether the pattern began after an injury or a sudden increase in activity. This guide focuses specifically on going upstairs, not stair descent.",
-    metaTitle: "Knee Pain Climbing Stairs: Causes & What Helps",
+    metaTitle: "Knee Pain Climbing Stairs: Causes and High Step Pain",
     metaDescription:
-      "Learn why knees hurt going upstairs, how pain location and step phase change the likely pattern, practical stair adjustments, and warning signs.",
+      "Why do your knees hurt going upstairs? Compare kneecap pain on the first step with soreness after several flights and learn when to get it checked.",
     heroImage,
     publishedDate: "March 4, 2026",
-    lastUpdated: "July 28, 2026",
+    lastUpdated: "December 22, 2026",
     nextSlug: "knee-pain-going-down-stairs",
     nextTitle: "Knee Pain Going Down Stairs: Causes and What Helps",
     seoTags:
@@ -160,6 +160,9 @@ export const kneePainClimbingStairs: ArticleExport = {
           Location narrows the possibilities but does not confirm a diagnosis. The <Link to="/guides/knee-pain-locations-visual-guide" className="text-primary hover:underline">knee pain location map</Link> can help you describe the area more precisely. For a symptom centered under or behind the patella, see the main guide to <Link to="/guides/pain-behind-kneecap" className="text-primary hover:underline">pain behind the kneecap and patellofemoral pain</Link>.
         </p>
 
+        <h3>Why does it hurt behind my kneecap when I go upstairs?</h3>
+        <p>As the front leg raises your body, the thigh muscles pull through the kneecap while the knee is bent. Pain around or behind the kneecap during that push can fit patellofemoral pain. Tell the clinician whether getting out of a low chair produces a similar feeling. That comparison is more useful than guessing which tissue hurts.</p>
+
         <h2>Notice When the Pain Appears During the Step</h2>
         <h3>As you place the foot on the next stair</h3>
         <p>
@@ -219,6 +222,9 @@ export const kneePainClimbingStairs: ArticleExport = {
         <p>
           These are temporary ways to keep the task manageable. They are not a permanent rule and do not mean the painful leg should never be used. As symptoms settle, gradually return to alternating steps.
         </p>
+
+        <h3>Why does one tall step hurt more than a flight of shallow stairs?</h3>
+        <p>A high doorstep usually starts you with a deeper bend and asks the leading leg to lift you farther in one go. If the first high step hurts but ordinary stairs feel fine, record the height and which leg leads. Use a rail or a shallower route where available. Avoid testing this on a ladder.</p>
 
         <h2>A Gradual Return-to-Stairs Progression</h2>
         <p>

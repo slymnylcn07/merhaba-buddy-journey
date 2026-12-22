@@ -21,6 +21,6 @@ export const guideDateOverrides: Record<string, GuideDateOverride> = {
     lastModified: "2026-12-21",
   },
   "burning-knees-after-exercise": {
-    lastModified: "2026-08-29",
+    lastModified: "2026-12-22",
   },
 };

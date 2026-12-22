@@ -14,12 +14,12 @@ export const peronealNerveCompressionKnee: ArticleExport = {
     subtitle: "How pressure at the fibular head can affect the outer shin, top of the foot, ankle strength, and walking",
     intro:
       "The common peroneal nerve passes so close to the surface at the outside of the knee that a hard chair edge, tight brace, long period with crossed legs, rapid weight loss, or a knee injury can put it under pressure. Symptoms may begin as pins and needles over the outer shin or top of the foot. If the motor fibers are affected, the foot may slap, the toes may catch, or lifting the ankle may become difficult. That weakness changes the priority: new foot drop is not a routine outer-knee ache.",
-    metaTitle: "Peroneal Nerve Compression: Knee Pain, Numbness & Foot Drop",
+    metaTitle: "Peroneal Nerve Compression: Knee Pain and Foot Drop",
     metaDescription:
-      "Peroneal nerve compression near the fibular head can cause outer-leg numbness, top-of-foot tingling and foot drop. Learn causes, tests and treatment.",
+      "What can press on the peroneal nerve near the outer knee? Learn how a tight strap, a cyst or new difficulty lifting your toes changes the next step.",
     heroImage,
     publishedDate: "July 30, 2026",
-    lastUpdated: "August 29, 2026",
+    lastUpdated: "December 22, 2026",
     nextSlug: "saphenous-nerve-knee-pain",
     nextTitle: "Saphenous Nerve Knee Pain",
     seoTags:
@@ -80,6 +80,9 @@ export const peronealNerveCompressionKnee: ArticleExport = {
         <p>
           Rapid weight loss can reduce the normal cushion around the fibular head. Diabetes and broader neuropathy can also make nerve symptoms more likely, but they do not prove that the compression site is at the knee.
         </p>
+
+        <h3>What can press on the nerve on the outside of the knee?</h3>
+        <p>The nerve passes close to the surface beside the bony bump just below the outer knee. A strap crossing that spot or a long period of kneeling can matter. Mention whether symptoms began after a new brace or a change in work posture. If a prescribed brace or cast feels tight and sensation changes, contact the treating team promptly.</p>
 
         <h2>Peroneal Nerve Symptom Map</h2>
         <figure className="my-8">
@@ -181,6 +184,9 @@ export const peronealNerveCompressionKnee: ArticleExport = {
           These tests do not replace the history or imaging. A ganglion cyst may need ultrasound or MRI even when electrodiagnostic testing confirms nerve dysfunction. Likewise, test abnormalities can remain after symptoms improve. Results should be interpreted by someone who can integrate the timeline, examination, and structural cause.
         </p>
 
+        <h3>What does an intraneural ganglion mean on a scan?</h3>
+        <p>It means a fluid-filled cyst sits within the nerve. The important question is whether its position matches the changes in feeling or strength on examination. Ask which part of the nerve is involved and whether the muscles that lift the foot are affected. New foot weakness needs prompt medical assessment, even if the knee barely hurts.</p>
+
         <h2>Common Peroneal Nerve Injury Symptoms During Walking</h2>
         <p>
           Mild motor dysfunction may appear before a person describes full foot drop. The foot can slap after heel strike because the ankle-lifting muscles cannot lower it smoothly. Toes may catch on rugs, curbs, or uneven ground. Some people lift the knee higher than usual to clear the foot, producing a steppage gait. Others notice that one shoe scuffs at the toe.
@@ -243,6 +249,7 @@ export const peronealNerveCompressionKnee: ArticleExport = {
       </>
     ),
     sources: [
+      { title: "Peroneal nerve: Normal anatomy and pathologic findings on routine MRI of the knee", publisher: "Insights into Imaging", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3675257/" },
       {
         title: "Knee Neuropathies",
         publisher: "PM&R KnowledgeNow, American Academy of Physical Medicine and Rehabilitation",

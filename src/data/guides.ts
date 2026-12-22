@@ -409,7 +409,7 @@ export const guidesData: GuideData[] = [
     title: "Knee Pain When Climbing Stairs: Causes by Location & What Helps",
     description: "Learn why knees hurt going upstairs, how pain location and step phase change the pattern, practical stair adjustments, and warning signs.",
     readTime: 15,
-    lastModified: "2026-07-28",
+    lastModified: "2026-12-22",
   },
   {
     slug: "knee-pain-going-down-stairs",
@@ -549,7 +549,7 @@ export const guidesData: GuideData[] = [
     title: "Burning Knees After Exercise: Activity, Location & Timing",
     description: "Why do knees burn after exercise, running, lifting, walking, cycling, or tai chi? Compare during-vs-after timing, activity triggers, and warning signs.",
     readTime: 14,
-    lastModified: "2026-08-29",
+    lastModified: "2026-12-22",
   },
   {
     slug: "home-remedies-knee-pain",
