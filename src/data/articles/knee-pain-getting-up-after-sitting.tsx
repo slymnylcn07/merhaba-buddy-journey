@@ -17,17 +17,17 @@ export const kneePainGettingUpAfterSitting: ArticleExport = {
     subtitle: "Why the first stand or first few steps can hurt after a chair, desk, sofa, car ride, or another period of rest",
     intro:
       "Knee pain after sitting can show up as stiff knees, a dull ache, pressure behind the kneecap, or pain when standing up that eases after a few steps. The useful clues are not just how long you sat, but whether the knee hurts while resting or only when movement begins, how quickly it loosens, where the discomfort sits, and whether swelling, locking, or instability is present. This guide brings knee stiffness after sitting, chair and desk triggers, sit-to-stand pain, and first-movement patterns into one clear framework.",
-    metaTitle: "Knee Pain After Sitting: Why Standing Up Hurts",
-    metaDescription:
-      "Why do knees hurt or feel stiff after sitting? Learn about standing from a chair, first-step pain, symptoms that ease with walking, tips, and warning signs.",
+    metaTitle: "Stiff Knees After Sitting: Why Standing Up Hurts",
+    metaDescription: "Does your knee hurt as you leave the chair or after standing for a while? Compare the first few steps, seat height and stiffness after a long drive.",
     heroImage,
     publishedDate: "March 2, 2026",
-    lastUpdated: "July 29, 2026",
+    lastUpdated: "December 22, 2026",
     nextSlug: "knee-tightness-without-pain",
     nextTitle: "Knee Tightness Without Pain",
     seoTags:
       "knee pain after sitting,knee stiffness after sitting,knee pain when standing up from sitting,knee pain when getting up from sitting,knee pain when getting up,knees hurt after sitting,stiff knees from sitting,first step knee pain,knee pain after resting,knees hurt after being still,knee gets stiff after sitting,knee pain getting up from chair,pain in knees when standing up,knee pain that goes away after a few steps,back of knee tightness after sitting,sit to stand knee pain",
     sources: [
+      { title: "Good posture at a workstation", publisher: "Health and Safety Executive", url: "https://www.hse.gov.uk/msd/dse/good-posture.htm" },
       {
         title: "Osteoarthritis",
         publisher: "National Institute of Arthritis and Musculoskeletal and Skin Diseases",
@@ -140,6 +140,12 @@ export const kneePainGettingUpAfterSitting: ArticleExport = {
           </figcaption>
         </figure>
 
+        <h3>Stiff knees from sitting or from standing still?</h3>
+        <p>Use three moments to describe the pattern. Does it hurt while you are still seated, just as your weight leaves the chair, or only after several minutes in a queue? Note how long the stiffness lasts once you walk. A single phrase like “pain when standing” can describe all three, and each gives a clinician different information.</p>
+
+        <h3>Why does getting out of the car feel harder than standing from a chair?</h3>
+        <p>A low seat can combine a long period with the knee bent and a turn as you stand. With the car parked, compare turning to face the open door and placing both feet on stable ground before rising. Use secure support if needed. If the knee catches or gives way, stop the comparison and seek assessment.</p>
+
         <h2>Why Standing Up Can Hurt After Sitting</h2>
 
         <h3>The Knee Has Been Held in a Bent Position</h3>
@@ -244,6 +250,9 @@ export const kneePainGettingUpAfterSitting: ArticleExport = {
         <p>
           Do not forcefully stretch an unexplained lump behind the knee. A Baker&apos;s cyst, joint swelling, or another condition may create fullness in that area. Unexplained calf swelling, redness, warmth, or one-sided leg enlargement requires prompt medical assessment.
         </p>
+
+        <h3>Can an office chair press on the back of your knee?</h3>
+        <p>Sit back against the backrest with your feet supported. Check the space between the front edge of the seat and the crease behind each knee. If the edge presses into your legs, shorten the seat depth if possible. If your feet dangle at the height you need for your desk, try a footrest. Persistent swelling or a new lump needs assessment even if the chair feels better.</p>
 
         <h2>A Gentle First-Movement Sequence</h2>
         <p>

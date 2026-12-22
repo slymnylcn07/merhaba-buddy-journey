@@ -9,15 +9,14 @@ export const cyclingKneePainBikeFit: ArticleExport = {
   article: {
     slug: "cycling-knee-pain-bike-fit",
     title: "Cycling Knee Pain: Location, Bike Fit, and What to Adjust",
-    subtitle: "A location chart for front, back, inner and outer knee pain, and the setup change that fixes each one",
+    subtitle: "A location chart for front, back, inner and outer knee pain with bike fit checks",
     intro:
-      "Cycling is one of the most knee friendly forms of exercise there is. There is no impact, the joint moves through a controlled range, and the saddle carries your body weight instead of your legs. Which makes it genuinely frustrating when your knees start hurting anyway. The explanation is almost always repetition rather than damage: at ninety revolutions a minute, an hour on the bike is more than five thousand nearly identical knee bends. A setup error that would be invisible in one pedal stroke becomes five thousand small errors. The useful news is that where your knee hurts usually points directly at what to change, and most of the fixes are millimetres of adjustment rather than months of rehabilitation.",
-    metaTitle: "Cycling Knee Pain: Location Chart & Bike Fit Fixes (2026)",
-    metaDescription:
-      "Front, back, inner or outer knee pain from cycling? Use the location chart to find the likely cause, then the exact saddle, cleat and gearing changes that fix it.",
+      "A rider can feel comfortable on a short spin and develop knee pain on the first long climb. Start with the last thing that changed, whether that was a new pair of shoes, a higher saddle or a longer route. Use the chart to choose one check at a time.",
+    metaTitle: "Cycling Knee Pain Chart: Saddle, Cleats and Knee Tracking",
+    metaDescription: "Use a cycling knee pain chart to compare front, back and side pain. Check saddle height, cleat rotation and knee tracking before changing your fit.",
     heroImage,
     publishedDate: "July 27, 2026",
-    lastUpdated: "July 27, 2026",
+    lastUpdated: "December 22, 2026",
     nextSlug: "pain-behind-kneecap",
     nextTitle: "Pain Behind the Kneecap",
     seoTags:
@@ -31,12 +30,12 @@ export const cyclingKneePainBikeFit: ArticleExport = {
       {
         question: "Why does the front of my knee hurt when cycling?",
         answer:
-          "Front of knee pain is the most common cycling complaint and usually reflects pressure between the kneecap and the thigh bone. The three usual culprits are a saddle that is too low, a saddle that is too far forward, and pushing heavy gears at a low cadence. All three increase the load on the front of the joint at the top of the pedal stroke. Raise the saddle in three millimetre steps, consider sliding it back slightly, and spin a lighter gear before changing anything else."
+          "A heavier gear or a low saddle can affect the demands on the front of the knee. Compare your recent riding load with your usual route and check for a change in saddle position before altering the fit."
       },
       {
         question: "Why does the back of my knee hurt after cycling?",
         answer:
-          "Pain behind the knee usually means the leg is reaching. A saddle that is too high, or too far back, forces the knee close to full extension at the bottom of the stroke and puts the hamstring attachments and the back of the joint capsule under repeated strain. Lower the saddle in three millimetre increments and check that your hips are not rocking side to side as you pedal, since rocking is a reliable sign the saddle is too high."
+          "Reaching for the bottom of the pedal stroke may be a clue to check saddle height and setback. Pain location alone does not establish the cause. A new lump or swelling needs medical assessment."
       },
       {
         question: "What saddle height should I use to avoid knee pain?",
@@ -65,6 +64,7 @@ export const cyclingKneePainBikeFit: ArticleExport = {
       }
     ],
     sources: [
+      { title: "Cycling biomechanics and bike fit, a systematic review", publisher: "International Journal of Sports Physical Therapy", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5717478/" },
       { title: "Knee pain", publisher: "NHS", url: "https://www.nhs.uk/conditions/knee-pain/" },
       { title: "Patellofemoral Pain Syndrome", publisher: "OrthoInfo, American Academy of Orthopaedic Surgeons", url: "https://orthoinfo.aaos.org/en/diseases--conditions/patellofemoral-pain-syndrome/" },
       { title: "Iliotibial Band Syndrome", publisher: "OrthoInfo, American Academy of Orthopaedic Surgeons", url: "https://orthoinfo.aaos.org/en/diseases--conditions/iliotibial-band-syndrome/" },
@@ -78,7 +78,7 @@ export const cyclingKneePainBikeFit: ArticleExport = {
         <div className="my-8 rounded-2xl border border-blue-200 bg-blue-50 p-6">
           <p className="mb-2 text-sm font-semibold uppercase tracking-[0.16em] text-blue-700">Quick Answer</p>
           <p className="mb-0 text-slate-700">
-            <strong>Where the knee hurts tells you what to adjust.</strong> Front of the knee usually means the saddle is too low, too far forward, or the gear is too heavy. Back of the knee usually means the saddle is too high or too far back. Inner and outer knee pain usually trace to cleat position and stance width. Change one thing at a time, move the saddle in three millimetre steps, and ride twice before judging. Cycling itself is good for knees; a badly set up bike is not.
+            <strong>Start with the last change.</strong> Front knee pain can prompt a check of gearing and saddle height. For pain behind the knee, look for reaching at the bottom of the stroke. For side pain, check whether a cleat restricts your natural foot angle. Stop if pain increases.
           </p>
         </div>
 
@@ -86,7 +86,7 @@ export const cyclingKneePainBikeFit: ArticleExport = {
           Cycling occupies an unusual position in the world of knee pain. It is recommended by clinicians for arthritis, used in rehabilitation after knee surgery, and generally regarded as one of the safest ways for an aching joint to get exercise. It is also, according to survey after survey of riders, the sport where knee complaints are most common. Both of those things are true at once, and the reason is worth understanding before you change anything.
         </p>
         <p>
-          Running loads your knees hard but with variety: no two strides are identical, the surface changes, your foot lands slightly differently every time. Cycling does the opposite. Your foot is fixed to a pedal, your hips are fixed to a saddle, and the knee traces almost exactly the same arc every single revolution. At a normal cadence of eighty to ninety revolutions per minute, a one hour ride is around five thousand repetitions. If the arc is slightly wrong, you do not get one bad movement. You get five thousand.
+          At 80 revolutions per minute each knee moves through about 4,800 cycles in an hour. That is why the duration of the ride matters alongside the bike setup.
         </p>
         <p>
           That is why cycling knee pain responds so well to setup changes and so poorly to rest alone. Rest lets the tissue calm down. It does not change the arc.
@@ -94,7 +94,7 @@ export const cyclingKneePainBikeFit: ArticleExport = {
 
         <h2>The Cycling Knee Pain Location Chart</h2>
         <p>
-          This is the fastest way to narrow down what is happening. Find where your pain sits, then work through the corresponding adjustment before touching anything else.
+          Use these possibilities to guide a fit check. The same location can have several causes.
         </p>
 
         <div className="my-8 overflow-x-auto rounded-3xl border border-slate-200 bg-white shadow-sm">
@@ -102,9 +102,9 @@ export const cyclingKneePainBikeFit: ArticleExport = {
             <thead className="bg-slate-950 text-white">
               <tr>
                 <th className="px-5 py-4 font-semibold">Where it hurts</th>
-                <th className="px-5 py-4 font-semibold">Most likely structure</th>
-                <th className="px-5 py-4 font-semibold">Usual bike cause</th>
-                <th className="px-5 py-4 font-semibold">First adjustment</th>
+                <th className="px-5 py-4 font-semibold">Possible area involved</th>
+                <th className="px-5 py-4 font-semibold">Fit or load to review</th>
+                <th className="px-5 py-4 font-semibold">First check</th>
               </tr>
             </thead>
             <tbody className="divide-y divide-slate-200">
@@ -112,7 +112,7 @@ export const cyclingKneePainBikeFit: ArticleExport = {
                 <td className="px-5 py-4 font-semibold text-slate-950">Front, around or under the kneecap</td>
                 <td className="px-5 py-4 text-slate-600">Patellofemoral joint, quadriceps tendon</td>
                 <td className="px-5 py-4 text-slate-600">Saddle too low, too far forward, or gears too heavy</td>
-                <td className="px-5 py-4 text-slate-600">Raise saddle 3 mm, lighten the gear, raise cadence</td>
+                <td className="px-5 py-4 text-slate-600">Compare effort in an easier gear</td>
               </tr>
               <tr>
                 <td className="px-5 py-4 font-semibold text-slate-950">Just below the kneecap</td>
@@ -124,19 +124,19 @@ export const cyclingKneePainBikeFit: ArticleExport = {
                 <td className="px-5 py-4 font-semibold text-slate-950">Back of the knee</td>
                 <td className="px-5 py-4 text-slate-600">Hamstring attachments, joint capsule</td>
                 <td className="px-5 py-4 text-slate-600">Saddle too high or too far back, leg over reaching</td>
-                <td className="px-5 py-4 text-slate-600">Lower saddle 3 mm, check hips for rocking</td>
+                <td className="px-5 py-4 text-slate-600">Check for hip rocking and reaching</td>
               </tr>
               <tr>
                 <td className="px-5 py-4 font-semibold text-slate-950">Inner side of the knee</td>
                 <td className="px-5 py-4 text-slate-600">Medial structures, pes anserine area</td>
                 <td className="px-5 py-4 text-slate-600">Feet too far apart, cleats angled wrongly, knees tracking out</td>
-                <td className="px-5 py-4 text-slate-600">Narrow the stance, move cleats out slightly on the shoe</td>
+                <td className="px-5 py-4 text-slate-600">Check shoe spacing and foot angle</td>
               </tr>
               <tr>
                 <td className="px-5 py-4 font-semibold text-slate-950">Outer side of the knee</td>
                 <td className="px-5 py-4 text-slate-600">Iliotibial band, lateral joint line</td>
                 <td className="px-5 py-4 text-slate-600">Saddle too high, cleats too toe in, weak hip control</td>
-                <td className="px-5 py-4 text-slate-600">Lower saddle slightly, free the cleat rotation, add hip work</td>
+                <td className="px-5 py-4 text-slate-600">Compare cleat rotation and recent ride length</td>
               </tr>
               <tr>
                 <td className="px-5 py-4 font-semibold text-slate-950">Deep, with swelling, locking or giving way</td>
@@ -155,7 +155,13 @@ export const cyclingKneePainBikeFit: ArticleExport = {
           <Link to="/guides/it-band-pain-location-diagram">IT band pain</Link> go deeper than a chart row can.
         </p>
 
-        <h2>Saddle Height: The Single Biggest Lever</h2>
+        <h3>How do you use a cycling knee pain chart after a cleat change?</h3>
+        <p>If the pain started with new shoes, photograph both cleats and compare their angle and forefoot position with the old pair. Check whether one foot feels trapped at the edge of the pedal’s free rotation. If a fitter marked the previous setup, bring those measurements along. A pain location alone cannot tell you which way to rotate a cleat.</p>
+
+        <h3>Should your knees track straight forward while cycling?</h3>
+        <p>Watch a short front-view recording on a stable trainer. Compare the easy first minute with the point where you usually shift gears. Does one knee drift only under heavier resistance? Record that observation before moving the saddle. Avoid forcing both kneecaps onto identical paths. A fitter can assess foot angle and stance width together if the movement feels restricted.</p>
+
+        <h2>How to check saddle height</h2>
         <p>
           If you only change one thing, change this, because saddle height drives both of the most common complaints and it does so in opposite directions.
         </p>
@@ -172,7 +178,7 @@ export const cyclingKneePainBikeFit: ArticleExport = {
           A saddle that is <strong>too high</strong> forces the leg to reach at the bottom of the stroke, straightening the knee close to lock out and pulling on the structures behind it. The tell is hip rocking: if your hips sway side to side as you pedal, especially when you look down or watch a video from behind, you are reaching for the pedals.
         </p>
         <p>
-          The target is a knee angle of roughly 25 to 35 degrees from straight at the bottom of the pedal stroke. For a home check, sit on the bike with a wall or a helper for balance, put your heel on the pedal at its lowest point, and your leg should be nearly straight with your hips level. Returning the foot to its normal position on the pedal then leaves the small bend you want. Whatever you do, change it in <strong>three millimetre steps</strong> and mark the original position with tape first. Anything larger and you simply trade one problem for the other.
+          The target is a knee angle of roughly 25 to 35 degrees from straight at the bottom of the pedal stroke. For a home check, sit on the bike with a wall or a helper for balance, put your heel on the pedal at its lowest point, and your leg should be nearly straight with your hips level. Returning the foot to its normal position on the pedal then leaves the small bend you want. Mark the original position before any small adjustment.
         </p>
 
         <h2>Saddle Position, Cleats and Stance Width</h2>
@@ -180,13 +186,13 @@ export const cyclingKneePainBikeFit: ArticleExport = {
           Once the height is close, the remaining adjustments handle the side to side complaints and the stubborn cases.
         </p>
         <p>
-          <strong>Fore and aft position</strong> changes how far in front of the pedal your knee sits. Sliding the saddle back a few millimetres reduces load on the front of the knee, which makes it the natural partner to raising the height when the kneecap is the problem. Sliding it forward brings the knee over the pedal and can ease back of knee strain. Move it in five millimetre steps, and remember that changing fore and aft slightly changes your effective saddle height too.
+          <strong>Fore and aft position</strong> affects your reach to the pedals. Check the saddle rail marks against your previous setup and avoid changing height and setback together.
         </p>
         <p>
-          <strong>Cleat position</strong> is the most under appreciated variable on the bike. Cleats mounted too far forward, so the ball of the foot sits well ahead of the pedal axle, increase leverage through the calf and load through the front of the knee. Moving them rearward, toward the middle of the foot, often settles anterior knee pain that saddle changes alone did not fix. Rotation matters just as much: your knee needs a few degrees of float to find its own path, and a cleat that locks your heel in an unnatural angle creates inner or outer knee strain within a single ride.
+          <strong>Cleat position</strong> affects where your foot sits over the pedal. A different shoe can change the effective position even when the mounting marks look identical.
         </p>
         <p>
-          <strong>Stance width</strong>, the distance between your feet, should roughly match how your legs naturally hang. Feet held too far apart tend to produce inner knee complaints; too close together tends to produce outer knee complaints. Pedal spacers or a different cleat position on the shoe can adjust this. If your inner knee is the problem, our guide on{" "}
+          <strong>Stance width</strong> is the distance between your feet. Ask a fitter to check clearance before changing pedal hardware. If your inner knee is the problem, our guide on{" "}
           <Link to="/guides/side-knee-pain-comfort-guide">side of knee pain</Link> explains what those medial structures are actually doing.
         </p>
 
@@ -215,7 +221,7 @@ export const cyclingKneePainBikeFit: ArticleExport = {
         </figure>
 
         <p>
-          The discipline here matters more than the specific numbers. Mark your starting position with a piece of tape or a marker so you can always return to it. Make one adjustment. Ride at least twice, on rides similar to your usual ones, before deciding whether it helped. Write down what you changed and what happened, because in three weeks you will not remember.
+          The discipline here matters more than the specific numbers. Mark your starting position with a piece of tape or a marker so you can always return to it. Make one adjustment. Only repeat a short easy ride if it was comfortable and symptoms did not worsen afterward. Write down what you changed and what happened, because in three weeks you will not remember.
         </p>
         <p>
           Riders who change saddle height, cleat position and gearing in the same week almost always end up more confused than when they started, and frequently worse off, because two changes can pull in opposite directions. Slow is faster here.
@@ -267,7 +273,7 @@ export const cyclingKneePainBikeFit: ArticleExport = {
           Cycling deserves its reputation as a knee friendly sport, and the answer to knee pain from riding is almost never to stop riding. It is to stop repeating the same slightly wrong movement five thousand times an hour.
         </p>
         <p>
-          Use the location chart to work out what your pain is pointing at. Start with saddle height, because it drives both of the most common patterns and it is the fastest thing to test. Move it three millimetres at a time from a marked position, then look at fore and aft, then at cleats, and keep your cadence up around 80 to 95 while you do it. Change one variable, ride twice, then decide. If two rounds of that have not settled things, a professional bike fitter will see in twenty minutes what you cannot see from the saddle, and it is money well spent for anyone riding regularly. Save the clinician for the symptoms that are not about the bike at all: swelling, locking, giving way, or pain that follows you off the bike and into the rest of your day.
+          Use the location chart to choose one reversible check. Stop if pain worsens. Persistent pain, locking, swelling or giving way calls for medical assessment.
         </p>
       </>
     ),

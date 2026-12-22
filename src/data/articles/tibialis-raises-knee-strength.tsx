@@ -17,12 +17,11 @@ export const tibialisRaisesKneeStrength: ArticleExport = {
       "Tib raises look almost too simple to deserve their current popularity: keep the heels down and lift the toes. The first set may confirm otherwise when the front of the shins starts burning. That sensation tells you the ankle dorsiflexors are working, but it does not prove that the exercise is rebuilding a painful knee. Tibialis raises can be a useful lower-leg accessory. Their value becomes clearer when we separate direct ankle strength from the broader claims made about knee health.",
     quickAnswer:
       "Tibialis raises directly train the ankle dorsiflexors, especially the tibialis anterior. They may improve local shin strength or endurance and can support foot clearance and controlled ankle motion. Their effect on knee strength is indirect: they do not replace quadriceps, hip, calf, or task-specific training, and direct evidence that wall tib raises reduce knee pain is limited. Start with controlled heel-down repetitions and progress range or resistance gradually.",
-    metaTitle: "Tibialis Raises for Knee Strength: Benefits, Form and Progression",
-    metaDescription:
-      "Learn what tibialis raises train, how to do wall tib raises correctly, whether they help knee strength, and how to progress without overloading the shins.",
+    metaTitle: "Tibialis Raises: How to Do Tib Raises and When to Stop",
+    metaDescription: "Learn wall and seated tibialis raises, how to spot a shortened rep and how to choose a starting set without training to failure.",
     heroImage,
     publishedDate: "August 2, 2026",
-    lastUpdated: "August 2, 2026",
+    lastUpdated: "December 22, 2026",
     nextSlug: "banded-tke-knee-exercise",
     nextTitle: "Banded TKE for Knee Strength",
     seoTags:
@@ -122,6 +121,12 @@ export const tibialisRaisesKneeStrength: ArticleExport = {
         <p>
           The tibialis anterior is the largest muscle in the front compartment of the lower leg and is the main target. Other dorsiflexors assist. During walking, this muscle helps lift the foot for toe clearance in swing and controls the foot as it lowers after contact. A small laboratory study using ultrasound and motion analysis in 12 healthy adults documented both roles. That describes normal function, not proof that one exercise prevents knee injury.
         </p>
+
+        <h3>How to do tib raises if the wall version feels too hard</h3>
+        <p>Sit on a firm chair with the soles flat. Keep the heels down and lift the fronts of both feet toward the shins. Lower them quietly. Watch the ball of each foot. If only the toes curl upward and the forefoot stays on the floor, make the movement smaller and concentrate on moving at the ankle.</p>
+
+        <h3>How many tibialis raises should I do before stopping?</h3>
+        <p>Use the first comfortable repetition as your reference. End the set when the forefoot barely lifts, the feet slap down or you have to rock at the hips. Write down the number of smooth repetitions and the distance from the wall. Next time, keep that distance the same so you can tell whether control improved. There is no need to test failure.</p>
 
         <h2>What Tib Raises Actually Train</h2>
         <h3>Active ankle dorsiflexion</h3>

@@ -346,7 +346,7 @@ export const guidesData: GuideData[] = [
     title: "Knee Pain and Stiffness After Sitting: Why Standing Up Hurts",
     description: "Learn why knees feel stiff after sitting, why standing up or the first few steps can hurt, and which chair, movement, and warning signs matter.",
     readTime: 18,
-    lastModified: "2026-07-29",
+    lastModified: "2026-12-22",
   },
   {
     slug: "knee-pain-after-long-walks",
@@ -402,7 +402,7 @@ export const guidesData: GuideData[] = [
     title: "Knee Pain After Exercise or a Workout (But Not During)",
     description: "Why do knees hurt after exercise but not during? Compare delayed soreness, pain after workouts, the 24-hour response, practical adjustments, and warning signs.",
     readTime: 14,
-    lastModified: "2026-07-29",
+    lastModified: "2026-12-22",
   },
   {
     slug: "knee-pain-climbing-stairs",
@@ -598,7 +598,7 @@ export const guidesData: GuideData[] = [
     title: "Do Air Compression Leg Massagers Work? Evidence & Safety",
     description: "Compare compression boots, calf wraps, soreness, performance, swelling, heat, pressure settings, and contraindications without recovery hype.",
     readTime: 13,
-    lastModified: "2026-08-29",
+    lastModified: "2026-12-22",
   },
   {
     slug: "knee-compression-sleeve-sizing-guide",
@@ -647,7 +647,7 @@ export const guidesData: GuideData[] = [
     title: "Cycling Knee Pain: Location, Bike Fit, and What to Adjust",
     description: "Use knee-pain location to identify likely cycling setup problems, then adjust saddle height, saddle position, cleats, cadence, and training load.",
     readTime: 15,
-    lastModified: "2026-07-27",
+    lastModified: "2026-12-22",
   },
   {
     slug: "tight-calves-knee-pain",

@@ -14,12 +14,11 @@ export const osgoodSchlatterAdults: ArticleExport = {
     subtitle: "Persistent tibial tubercle pain, ossicles, kneeling discomfort, imaging, and treatment options",
     intro:
       "That hard bump below the kneecap may have been there since school sports and caused no trouble for years. Then kneeling on a hard floor, returning to running, or increasing squat volume makes the same spot tender again. Osgood-Schlatter disease starts while the tibial tubercle is still growing, but a prominent bump, residual ossicle, irritated bursa, or sensitive patellar tendon can remain relevant in adulthood. The location matters: adult pain at the bump is not automatically active Osgood-Schlatter disease, and pain beside or behind it may come from a different structure.",
-    metaTitle: "Osgood-Schlatter in Adults: Bump, Pain & Treatment",
-    metaDescription:
-      "Why can an old Osgood-Schlatter bump hurt in adults? Compare tibial tubercle pain, ossicles, patellar tendon symptoms, imaging and treatment options.",
+    metaTitle: "Osgood-Schlatter Disease in Adults: Why the Bump Hurts",
+    metaDescription: "Explore pain at the tibial tuberosity in adults, why kneeling can irritate an old bump and when a new lump below the kneecap needs assessment.",
     heroImage,
     publishedDate: "July 30, 2026",
-    lastUpdated: "July 30, 2026",
+    lastUpdated: "December 22, 2026",
     nextSlug: "peroneal-nerve-compression-knee",
     nextTitle: "Peroneal Nerve Compression Near the Knee",
     seoTags:
@@ -81,6 +80,12 @@ export const osgoodSchlatterAdults: ArticleExport = {
         <p>
           Pain below the kneecap can also come from the patellar tendon, a deep infrapatellar bursa, the fat pad, or the upper tibia. Our broader guide to <Link to="/guides/below-knee-discomfort-teens-adults" className={linkClass}>below-knee discomfort in teens and adults</Link> compares these locations without treating every bump as Osgood-Schlatter disease.
         </p>
+
+        <h3>Can Osgood-Schlatter disease affect adults years later?</h3>
+        <p>An adult can still have a prominent bump where the patellar tendon meets the shin after symptoms in adolescence have settled. An old bump that hurts only when pressed against a hard floor tells a different story from a newly enlarging lump. Bring a timeline to the appointment, especially if you have no history of symptoms during growth.</p>
+
+        <h3>Is tibial tuberosity pain the same as pain in the tendon?</h3>
+        <p>The tuberosity is the hard point on the upper shin. The tendon runs from the lower edge of the kneecap to that point. Describe where you can point with one finger and whether direct contact, stairs or jumping brings on the pain. These clues help guide an examination. Even a small bone fragment seen on an X-ray may be incidental.</p>
 
         <h2>Adult Osgood-Schlatter Symptoms vs. Similar Problems</h2>
         <div className="my-8 overflow-x-auto rounded-3xl border border-slate-200 bg-white shadow-sm">
@@ -228,6 +233,7 @@ export const osgoodSchlatterAdults: ArticleExport = {
       </>
     ),
     sources: [
+      { title: "Unresolved Osgood-Schlatter disease in adults", publisher: "PubMed", url: "https://pubmed.ncbi.nlm.nih.gov/21141687/" },
       {
         title: "Osgood-Schlatter Disease (Knee Pain)",
         publisher: "American Academy of Orthopaedic Surgeons",

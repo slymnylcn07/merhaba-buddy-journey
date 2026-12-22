@@ -14,12 +14,11 @@ export const varicoseVeinsKneePain: ArticleExport = {
     subtitle: "How venous aching differs from joint pain, Baker’s cyst, superficial thrombophlebitis, and a possible blood clot",
     intro:
       "Varicose veins can appear directly behind the knee, where aching, pressure, swelling, and a visible blue or rope-like vein are easy to mistake for a knee-joint problem. They can contribute to discomfort around the knee, but they are not the only explanation for pain behind the knee, and sudden one-sided swelling must never be dismissed as ordinary varicose-vein pain. This guide compares the patterns, explains what venous symptoms feel like, shows when duplex ultrasound is useful, and separates safe self-care from situations that need urgent medical attention.",
-    metaTitle: "Varicose Veins Behind Knee: Pain, Swelling & Warning Signs",
-    metaDescription:
-      "Can varicose veins cause knee pain? Compare venous aching, Baker's cyst, joint pain and DVT, plus symptoms, treatment, compression and urgent warning signs.",
+    metaTitle: "Varicose Veins Behind the Knee: Treatment and Red Flags",
+    metaDescription: "Can varicose veins cause knee pain? See what a vein scan checks, how treatment is chosen and which changes behind the knee need urgent care.",
     heroImage,
     publishedDate: "July 28, 2026",
-    lastUpdated: "August 4, 2026",
+    lastUpdated: "December 22, 2026",
     nextSlug: "knee-osteoarthritis-vs-rheumatoid-arthritis",
     nextTitle: "Knee Osteoarthritis vs Rheumatoid Arthritis",
     seoTags:
@@ -92,6 +91,12 @@ export const varicoseVeinsKneePain: ArticleExport = {
         <p>
           Age, family history, pregnancy, previous blood clots, obesity, and occupations involving long periods of standing are associated with varicose veins, although no single factor explains every case. Visible veins become more common with age, but a young active person can also develop them. Exercise does not cause varicose veins; calf movement generally helps venous return.
         </p>
+
+        <h3>What determines varicose vein treatment behind the knee?</h3>
+        <p>The most visible vein may be only one branch of the problem. A duplex ultrasound can show which veins allow blood to flow backward. If a specialist confirms reflux in a main superficial vein, NICE recommends considering heat-based closure first, then foam treatment if heat is unsuitable, and surgery if neither option fits. This sequence does not apply to every visible vein.</p>
+
+        <h3>Can varicose veins cause knee pain without a visible lump?</h3>
+        <p>Vein-related aching can extend around the knee. A photograph cannot establish whether a deeper ache comes from a vein, a cyst or the joint. Tell the clinician whether the discomfort builds while standing or occurs specifically when bending. New one-sided swelling or calf pain needs urgent assessment even if the visible veins have looked the same for years.</p>
 
         <h2>What Varicose Vein Pain Feels Like</h2>
         <p>
